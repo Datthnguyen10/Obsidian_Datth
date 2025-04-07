@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Obsidian_Datth/README.md",
+                "file": "Colorgrading/Justin Võ, Cullen Kelly.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "Justin Võ, Cullen Kelly"
             }
           }
         ]
@@ -94,9 +94,9 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Obsidian_Datth/README.md",
+                "file": "Colorgrading/Justin Võ, Cullen Kelly.md",
                 "collapseAll": false,
-                "extraContext": false,
+                "extraContext": true,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
                 "searchQuery": "",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": false
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for README"
+              "title": "Backlinks for Justin Võ, Cullen Kelly"
             }
           },
           {
@@ -143,18 +143,21 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "Colorgrading/Justin Võ, Cullen Kelly.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links"
+              "title": "Outgoing links from Justin Võ, Cullen Kelly"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -169,6 +172,7 @@
   },
   "active": "b54b4f67e63e663e",
   "lastOpenFiles": [
+    "Obsidian_Datth/README.md",
     "README.md",
     "Untitled.canvas",
     "Untitled",
