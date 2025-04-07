@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "0133bc9741e3441f",
+        "id": "4d8f6ae4ed204236",
         "type": "tabs",
         "children": [
           {
-            "id": "b54b4f67e63e663e",
+            "id": "904843a4a19ed147",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -170,10 +170,11 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "b54b4f67e63e663e",
+  "active": "904843a4a19ed147",
   "lastOpenFiles": [
-    "Obsidian_Datth/README.md",
     "Colorgrading/Justin Võ, Cullen Kelly.md",
+    "conflict-files-obsidian-git.md",
+    "Obsidian_Datth/README.md",
     "README.md",
     "Untitled.canvas",
     "Untitled",
