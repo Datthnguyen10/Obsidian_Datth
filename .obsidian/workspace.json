@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Hợp đồng.md",
+                "file": "VAULT Test/Note - Braindump.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Hợp đồng"
+              "title": "Note - Braindump"
             }
           }
         ],
@@ -93,8 +93,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "eadebd7c45978599",
@@ -188,17 +187,17 @@
   },
   "active": "ad1caf7a974499ad",
   "lastOpenFiles": [
-    "Obsidian_Datth/README.md",
+    "VAULT Test/7.4 Dump.md",
+    "VAULT Test/Note - Braindump.md",
+    "VAULT Test/Note linking.md",
+    "A man called ove.md",
     "Hợp đồng.md",
+    "README.md",
+    "Obsidian_Datth/README.md",
     "Colorgrading/Justin Võ, Cullen Kelly.md",
     "conflict-files-obsidian-git.md",
-    "README.md",
     "Untitled.canvas",
     "Untitled",
-    "A man called ove.md",
-    "VAULT Test/Note linking.md",
-    "VAULT Test/Note - Braindump.md",
-    "VAULT Test/7.4 Dump.md",
     "OBSIDIAN",
     "Untitled 1.md",
     "2025-04-07.md",
