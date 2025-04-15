@@ -1,6 +1,4 @@
-NOTE - Đọc  [[A man called ove]]
+NOTE - Đọc  [[system thinking ]]
 Bullet journal 
 	-Note bình thường 
 	= Action 
-TODO
- Q
