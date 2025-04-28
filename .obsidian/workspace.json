@@ -27,7 +27,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "Obsidian_Datth/README.md",
                 "mode": "source",
                 "source": false
               },
@@ -143,13 +143,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Untitled.canvas",
+                "file": "Obsidian_Datth/README.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Untitled"
+              "title": "Outline of README"
             }
           },
           {
@@ -177,11 +177,12 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -194,15 +195,15 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "76ba90dd61b594c7",
+  "active": "ad1caf7a974499ad",
   "lastOpenFiles": [
     "Hợp đồng.md",
+    "Obsidian_Datth/README.md",
+    "README.md",
     "VAULT Test/Note - Braindump.md",
     "VAULT Test/7.4 Dump.md",
     "VAULT Test/Note linking.md",
     "A man called ove.md",
-    "README.md",
-    "Obsidian_Datth/README.md",
     "Colorgrading/Justin Võ, Cullen Kelly.md",
     "conflict-files-obsidian-git.md",
     "Untitled.canvas",
