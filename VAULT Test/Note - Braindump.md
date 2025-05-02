@@ -3,4 +3,4 @@ Bullet journal
 	-Note bình thường 
 	= Action 
 
-dkfnkasdnfoiqweurvaskvnlaskdfjioqurofjkavnakjsdbkhdfiqh
+dkfnkasdnfoiqweurvaskvnlaskdfjioqurofjkavnakjsdbkhdfiqhp
