@@ -39,10 +39,14 @@
             "id": "b6fe6c08c60a6b01",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "2025-05-02.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2025-05-02"
             }
           }
         ],
@@ -205,13 +209,13 @@
   },
   "active": "b6fe6c08c60a6b01",
   "lastOpenFiles": [
-    "Untitled 1.canvas",
-    "2025-05-02.md",
-    "Obsidian_Datth/README.md",
-    "Colorgrading/Justin Võ, Cullen Kelly.md",
-    "Hợp đồng.md",
-    "README.md",
     "VAULT Test/Note - Braindump.md",
+    "Hợp đồng.md",
+    "README 1.md",
+    "2025-05-02.md",
+    "Untitled 1.canvas",
+    "Colorgrading/Justin Võ, Cullen Kelly.md",
+    "README.md",
     "VAULT Test/7.4 Dump.md",
     "VAULT Test/Note linking.md",
     "A man called ove.md",
