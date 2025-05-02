@@ -15,3 +15,5 @@ mấy hôm nay không chạy, đầu óc tiêu cực dễ trigger, xem điện t
 bỏ bê plan, chán nản, nhiều lúc suy nghĩ vẩn vơ, khá bế tắc trong cách giải quyết vấn đề, lại postpone công việc, làm không đến nơi đến chốn. 
 get your ass up, focus vào 1 thứ để mọi thứ tốt hơn
 máy lap
+
+sync ddee day la lap top
