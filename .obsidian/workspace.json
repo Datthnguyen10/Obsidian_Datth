@@ -25,32 +25,14 @@
             "id": "ad1caf7a974499ad",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Obsidian_Datth/README.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "README"
-            }
-          },
-          {
-            "id": "b6fe6c08c60a6b01",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "VAULT Test/Note - Braindump.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Note - Braindump"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -207,16 +189,16 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "b6fe6c08c60a6b01",
+  "active": "ad1caf7a974499ad",
   "lastOpenFiles": [
-    "Colorgrading/Justin Võ, Cullen Kelly.md",
-    "VAULT Test/Note - Braindump.md",
+    "Untitled 1.canvas",
+    "Untitled.canvas",
+    "Hợp đồng.md",
     "README 1.md",
     "README.md",
     "2025-05-02.md",
-    "Hợp đồng.md",
-    "Untitled 1.canvas",
-    "Untitled.canvas",
+    "VAULT Test/Note - Braindump.md",
+    "Colorgrading/Justin Võ, Cullen Kelly.md",
     "VAULT Test/7.4 Dump.md",
     "VAULT Test/Note linking.md",
     "A man called ove.md",
