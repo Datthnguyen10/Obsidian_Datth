@@ -1,3 +1,6 @@
 NOTE - Đọc  [[system thinking ]]
 UNI
-	Document cho baf
+	Document cho bài thi QTKDKS DL tối t7
+	Bài QTDuthuyen_tieng viet tối t3
+Thể thao  
+Lịch cố định chạy 
