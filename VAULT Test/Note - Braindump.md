@@ -4,7 +4,12 @@ UNI
 	Bài QTDuthuyen_tieng viet tối t3
 Thể thao  
 Lịch cố định chạy 3 5 7 cn
+Setup lai Tasks Notion - Day lich calendar len truoc - tat auto note - chuyen note sang obsi + apple note - he thong lai task , phan chia vao calendar - coloring 
+
 VID
 	Davinci bai 1 - note lai 
+	Setup
 	
 ELT
+	Sua vid a Trung 
+	Tim them 2 vid ref dang documentary
