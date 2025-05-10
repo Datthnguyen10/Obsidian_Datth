@@ -1,4 +1,6 @@
 NOTE - Đọc  [[system thinking ]]
+Todo list 10/5
+
 UNI
 	Document cho bài thi QTKDKS DL tối t7
 	Bài QTDuthuyen_tieng viet tối t3
