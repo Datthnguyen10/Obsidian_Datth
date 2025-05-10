@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AI Research.md",
+                "file": "VAULT Test/Note - Braindump.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "AI Research"
+              "title": "Note - Braindump"
             }
           }
         ],
@@ -194,7 +194,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -209,8 +210,8 @@
   },
   "active": "78c26a495ace7703",
   "lastOpenFiles": [
-    "VAULT Test/Note - Braindump.md",
     "AI Research.md",
+    "VAULT Test/Note - Braindump.md",
     "Hợp đồng.md",
     "Untitled 1.canvas",
     "Untitled.canvas",
