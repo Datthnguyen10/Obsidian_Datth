@@ -13,8 +13,10 @@ VID
 	Setup
 	
 ELT
-	Sua vid a Trung 
+	Sua vid a Trung theo ref
 	Tim them 2 vid ref dang documentary
-	Dinh huong tuyen moi - motion giong GON Berlin - (reseearch AE VFX + AI)
+	Dinh huong tuyen moi - motion giong GON Berlin - (reseearch 
+	phat trien them milnote - idea ads - chi tiet hon ve noi dung
+	AE VFX + AI)
 	Anh khach posing
-	Done anh a Soi
+	
