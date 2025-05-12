@@ -4,7 +4,7 @@ Document
 - nghe đth khi nói chuyện với người khác 
 - disrupt công việc của ng khác 
 - thiếu định hướng trong bức tranh toàn cảnh, persona của TA, tạo ra guideline cho một 
-- tiếp cận với genz qua tiktok và phát triển 
+- tiếp cận với genz qua tiktok và phát triểntrên ig 
 UNI
 	Bài QTDuthuyen_tieng viet tối t3
 Thể thao  
