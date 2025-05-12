@@ -6,7 +6,7 @@ Document
 - thiếu định hướng trong bức tranh toàn cảnh, persona của TA, tạo ra guideline cho một 
 - tiếp cận với genz qua tiktok và phát triểntrên ig 
 UNI
-	Bài QTDuthuyen_tieng viet tối t3
+	Bài QTDuthuyen_tieng viet tối t3 triển khai theo CLO đê cương
 Thể thao  
 Lịch cố định chạy 3 5 7 cn
 Setup lai Tasks Notion - Day lich calendar len truoc - tat auto note - chuyen note sang obsi + apple note - he thong lai task , phan chia vao calendar - coloring 
