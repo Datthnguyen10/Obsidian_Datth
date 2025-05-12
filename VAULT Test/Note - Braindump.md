@@ -1,5 +1,8 @@
 NOTE - Đọc  [[system thinking ]]
-Todo list 10/5D
+Todo list 10/5
+Document
+- nghe đth khi nói chuyện với người khác 
+- 
 UNI
 	Bài QTDuthuyen_tieng viet tối t3
 Thể thao  
