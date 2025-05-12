@@ -22,4 +22,4 @@ ELT
 	phat trien them milnote - idea ads - chi tiet hon ve noi dung
 	AE VFX + AI)
 	Anh khach posing
-	
+	T5 DL bản draft plan
