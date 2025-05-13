@@ -23,4 +23,3 @@ ELT
 	AE VFX + AI)
 	Anh khach posing
 	T5 DL bản draft plan
-VIết CV 
