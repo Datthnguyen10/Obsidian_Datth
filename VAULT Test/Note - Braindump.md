@@ -16,10 +16,15 @@ VID
 	Setup
 	
 ELT
-	Sua vid a Trung theo ref
-	Tim them 2 vid ref dang documentary
+	13.5
+		phat trien them milnote - idea ads - chi tiet hon ve noi dung
+		Sua vid a Trung theo ref
+	14.5
+		
 	Dinh huong tuyen moi - motion giong GON Berlin - (reseearch 
-	phat trien them milnote - idea ads - chi tiet hon ve noi dung
 	AE VFX + AI)
 	Anh khach posing
 	T5 DL bản draft plan
+Sửa Notion 
+	sync lại calendar - task 
+	sync project - task lặp lại mỗi ngày (routine)
