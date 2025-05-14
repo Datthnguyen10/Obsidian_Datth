@@ -22,7 +22,7 @@ ELT
 	14.5
 	15.5 
 		Review cv dl plan tháng tới 
-		T5 DL bản draft plan
+		T5 DL bản draft planc
 		Dinh huong tuyen moi - motion giong GON Berlin - (reseearch AE VFX + AI)
 	Anh khach posing
 	
