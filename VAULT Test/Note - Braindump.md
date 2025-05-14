@@ -20,11 +20,12 @@ ELT
 		phat trien them milnote - idea ads - chi tiet hon ve noi dung
 		Sua vid a Trung theo ref
 	14.5
-		
-	Dinh huong tuyen moi - motion giong GON Berlin - (reseearch 
-	AE VFX + AI)
+	15.5 
+		Review cv dl plan tháng tới 
+		T5 DL bản draft plan
+		Dinh huong tuyen moi - motion giong GON Berlin - (reseearch AE VFX + AI)
 	Anh khach posing
-	T5 DL bản draft plan
+	
 Sửa Notion 
 	sync lại calendar - task 
 	sync project - task lặp lại mỗi ngày (routine)
