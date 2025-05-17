@@ -9,7 +9,7 @@ UNI
 	Bài QTDuthuyen_tieng viet tối t3 triển khai theo CLO đê cương
 Thể thao  
 Lịch cố định chạy 3 5 7 cn
-Setup lai Tasks Notion - Day lich calendar len truoc - tat auto note - chuyen note sang obsi + apple note - he thong lai task , phan chia vao calendar - coloring 
+Setup lai Tasks Notion - Day lich calendar len truoc - tat auto note - chuyen note sang obsi + apple note - 
 
 VID
 	Davinci bai 1 - note lai 
@@ -29,5 +29,6 @@ ELT
 Sửa Notion 
 	sync lại calendar - task 
 	sync project - task lặp lại mỗi ngày (routine)
+
 Tối chạy long run 
 sáng mai recovery done lịch
