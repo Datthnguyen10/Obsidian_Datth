@@ -30,4 +30,4 @@ Sửa Notion
 	sync lại calendar - task 
 	sync project - task lặp lại mỗi ngày (routine)
 Tối chạy long run 
-sáng mai recovery
+sáng mai recovery done lịch
