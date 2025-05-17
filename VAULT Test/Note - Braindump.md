@@ -23,10 +23,11 @@ ELT
 	15.5 
 		T5 DL bản draft plan
 		Mood and tone 
-		quay vid ảnh nhiều 
 		Dinh huong tuyen moi - motion giong GON Berlin - (reseearch AE VFX + AI)
 	Anh khach posing
 	
 Sửa Notion 
 	sync lại calendar - task 
 	sync project - task lặp lại mỗi ngày (routine)
+Tối chạy long run 
+sáng mai recovery
