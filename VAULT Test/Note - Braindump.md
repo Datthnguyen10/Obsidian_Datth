@@ -21,8 +21,9 @@ ELT
 		Sua vid a Trung theo ref
 	14.5
 	15.5 
-		Review cv dl plan tháng tới 
 		T5 DL bản draft plan
+		Mood and tone 
+		quay vid ảnh nhiều 
 		Dinh huong tuyen moi - motion giong GON Berlin - (reseearch AE VFX + AI)
 	Anh khach posing
 	
