@@ -1,5 +1,6 @@
 Davinci T2F
 kshmr sound pack 
 getmp3pro
-asdqweqwefasf
 darryn most
+
+B1- color correction - secondary color correction - color grading
