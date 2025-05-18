@@ -8,3 +8,7 @@ B1- color correction - secondary color correction - color grading(tone màu) mat
 https://www.instagram.com/coloristshub/?hl=en
 https://www.instagram.com/company_3/?hl=en
 https://www.instagram.com/p/DFs8QDCTH7e/?hl=en
+
+B2 
+Test corection film cưới 
+Tìm ref cưới desitnation wedding...
