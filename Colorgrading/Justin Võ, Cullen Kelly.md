@@ -15,3 +15,4 @@ Tìm ref cưới desitnation wedding...
     Primary 
 		Color wheel linear 
 		Contrast - nghich dao ti le thuan 
+		Pivot 
