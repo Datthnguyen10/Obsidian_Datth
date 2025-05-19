@@ -14,3 +14,4 @@ Test corection film cưới
 Tìm ref cưới desitnation wedding...
     Primary 
 		Color wheel linear 
+		Contrast - nghich dao ti le thuan 
