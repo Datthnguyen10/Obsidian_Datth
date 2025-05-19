@@ -18,3 +18,4 @@ Tìm ref cưới desitnation wedding...
 		Pivot  - diem trung tam cua contrast - tang thi pivot la sang hon, giam thi pivot ve vung toi hon 
 		Lift Gamma Gain Offset
 		Brightness vs exposure trong rgb va anh sang white
+		Log wheel - khoong bi can thiep shadow midtone
