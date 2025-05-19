@@ -20,4 +20,4 @@ Tìm ref cưới desitnation wedding...
 		Brightness vs exposure trong rgb va anh sang white
 		Log wheel - khoong bi can thiep shadow midtone
 		**colorboost** ~ vibrance - Lets you raise the saturation of low saturation regions more quickly, and high saturation regions more slowly,
-		saturation
+		saturation 
