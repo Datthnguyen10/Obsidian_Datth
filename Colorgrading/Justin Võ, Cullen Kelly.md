@@ -21,3 +21,4 @@ Tìm ref cưới desitnation wedding...
 		Log wheel - khoong bi can thiep shadow midtone
 		**colorboost** ~ vibrance - Lets you raise the saturation of low saturation regions more quickly, and high saturation regions more slowly,
 		saturation 
+		https://www.youtube.com/watch?v=GiqzRXeOloQ&t=35s 
