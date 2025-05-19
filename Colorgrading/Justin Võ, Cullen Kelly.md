@@ -12,3 +12,5 @@ https://www.instagram.com/p/DFs8QDCTH7e/?hl=en
 B2 
 Test corection film cưới 
 Tìm ref cưới desitnation wedding...
+    Primary 
+		Color

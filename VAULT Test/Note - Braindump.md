@@ -5,7 +5,7 @@ Document
 - disrupt công việc của ng khác 
 - thiếu định hướng trong bức tranh toàn cảnh, persona của TA, tạo ra guideline cho một 
 - tiếp cận với genz qua tiktok và phát triểntrên ig 
-
+ 
 Thể thao  
 Lịch cố định chạy 3 5 7 cn
 Setup lai Tasks Notion - Day lich calendar len truoc - tat auto note - chuyen note sang obsi + apple note - 
