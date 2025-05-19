@@ -15,4 +15,4 @@ Tìm ref cưới desitnation wedding...
     Primary 
 		Color wheel linear 
 		Contrast - nghich dao ti le thuan 
-		Pivot 
+		Pivot  - diem trung tam cua contrast - tang thi pivot la sang hon, giam thi pivot ve vung toi hon 
