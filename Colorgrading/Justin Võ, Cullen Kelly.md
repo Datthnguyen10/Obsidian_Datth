@@ -19,4 +19,5 @@ Tìm ref cưới desitnation wedding...
 		Lift Gamma Gain Offset
 		Brightness vs exposure trong rgb va anh sang white
 		Log wheel - khoong bi can thiep shadow midtone
-		colorboost ~ vibrance - tang va saturation
+		**colorboost** ~ vibrance - Lets you raise the saturation of low saturation regions more quickly, and high saturation regions more slowly,
+		saturation
