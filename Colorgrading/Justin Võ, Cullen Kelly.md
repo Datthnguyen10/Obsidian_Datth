@@ -16,4 +16,4 @@ Tìm ref cưới desitnation wedding...
 		Color wheel linear 
 		Contrast - nghich dao ti le thuan 
 		Pivot  - diem trung tam cua contrast - tang thi pivot la sang hon, giam thi pivot ve vung toi hon 
-		Lift 
+		Lift Gamma Gain Offset
