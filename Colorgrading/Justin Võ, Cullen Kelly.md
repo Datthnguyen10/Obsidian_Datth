@@ -19,3 +19,4 @@ Tìm ref cưới desitnation wedding...
 		Lift Gamma Gain Offset
 		Brightness vs exposure trong rgb va anh sang white
 		Log wheel - khoong bi can thiep shadow midtone
+		colorboost va saturation
