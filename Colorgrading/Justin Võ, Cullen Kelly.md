@@ -17,4 +17,4 @@ Tìm ref cưới desitnation wedding...
 		Contrast - nghich dao ti le thuan 
 		Pivot  - diem trung tam cua contrast - tang thi pivot la sang hon, giam thi pivot ve vung toi hon 
 		Lift Gamma Gain Offset
-		Brightness 
+		Brightness vs exposure trong rgb va anh sang don sac
