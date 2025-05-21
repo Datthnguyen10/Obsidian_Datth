@@ -1,0 +1,7 @@
+Viết và tạo [[MỤC TIÊU]] cho bản thân 
+Biết mình không biết gì - luôn trao đổi và sẵn sàng lắng nghe
+Take notes khi có thể  
+	note k lấy số lượng - mà là active thinking
+	note k phụ thuộc vào hệ thống - vì thông tin liên kết tùm lum theo dots
+	note cần sự lặp lại những thông tin qtr
+[Biết rộng] đề sáng tạo và nắm bắt cơ hội
