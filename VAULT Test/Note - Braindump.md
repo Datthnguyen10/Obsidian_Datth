@@ -32,6 +32,7 @@ Documenting
 - 3 lesson ngày hôm nay 
 - 1. Biết mình đang ở đâu 
 	- Luôn đặt tâm thế không biết gì 
+	- LUÔN HỎI CÁI NÀY ĐANG LÀM CÓ ĐÚNG KHÔNG, HỢP LÍ KHÔNG
 - 2 Đặt mục tiêu cho bản thân, 3 điều mình luôn muốn phát triển trong 6 tháng tới 
 	- [[MỤC TIÊU]] 1: Có sản phẩm thật tốt để viết CV Có personal project: Để up social/cho vào Portfolio
 	- 2: Update skill post production - colorist, vfx cơ bản ae cơ bản camera 3d, dựng 3d nhẹ, cut dựng giật giật 
