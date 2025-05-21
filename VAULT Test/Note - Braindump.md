@@ -37,5 +37,5 @@ Documenting
 	- 2: Update skill post production - colorist, vfx cơ bản ae cơ bản camera 3d, dựng 3d nhẹ, cut dựng giật giật 
 	- 3: Join vào 1 crew làm quảng cáo/ production house để học thêm và đi sâu vào công việc production -> network kéo job cho liveview 
 - 3 Những gì mình biết không bao giờ là tất cả, hãy giao tiếp về plan trước khi làm 
-	- 
+	- sau hôm nay t hiểu được tầm quan trọng của việc giữ giao tiếp rồi đấy, nếu m đéo nói ra và tham khảo ý kiến người khác trước ấy, thì chỉ có ăn cứt 1 mình thôi, kéo ae đi lên là cách của ae yangho, băng đảng m phải 
 - Nói thật thì nhiều lúc đ muốn nghĩ về tương lai luôn, dis cụ nó cứ mơ hồ mà tăm tối vãi l, đéo có lối ra
