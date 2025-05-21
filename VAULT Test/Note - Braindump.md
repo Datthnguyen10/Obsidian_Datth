@@ -28,3 +28,8 @@ ELT
 Sửa Notion 
 	sync lại calendar - task 
 	sync project - task lặp lại mỗi ngày (routine)
+Documenting 
+- 3 lesson ngày hôm nay 
+- 1. Biết mình đang ở đâu 
+- 2 Đặt mục tiêu cho bản thân, 3 điều mình luôn muốn phát triển trong 6 tháng tới
+- 3 Những gì mình biết không bao giờ là tất cả, hãy giao tiếp về plan trước khi làm 
