@@ -31,5 +31,7 @@ Sửa Notion
 Documenting 
 - 3 lesson ngày hôm nay 
 - 1. Biết mình đang ở đâu 
+	- Luôn đặt tâm thế không biết gì 
 - 2 Đặt mục tiêu cho bản thân, 3 điều mình luôn muốn phát triển trong 6 tháng tới
 - 3 Những gì mình biết không bao giờ là tất cả, hãy giao tiếp về plan trước khi làm 
+- Nói thật thì nhiều lúc đ muốn nghĩ về tương lai luôn, dis cụ nó cứ mơ hồ mà tăm tối vãi l, đéo có lối ra
