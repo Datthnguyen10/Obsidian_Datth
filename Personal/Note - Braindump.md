@@ -35,3 +35,4 @@ Documenting
 - 3 Những gì mình biết không bao giờ là tất cả, hãy giao tiếp về plan trước khi làm 
 	- sau hôm nay t hiểu được tầm quan trọng của việc giữ giao tiếp rồi đấy, nếu m đéo nói ra và tham khảo ý kiến người khác trước ấy, thì chỉ có ăn cứt 1 mình thôi, kéo ae đi lên là cách của ae yangho, băng đảng m phải khiến cho ae tin tưởng m có thể làm cùng 
 - Nói thật thì nhiều lúc đ muốn nghĩ về tương lai luôn, dis cụ nó cứ mơ hồ mà tăm tối vãi l, đéo có lối ra
+Ngủ muộn dậy muộn vkl
