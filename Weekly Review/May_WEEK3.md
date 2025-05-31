@@ -5,3 +5,6 @@ Take notes khi có thể
 	note k phụ thuộc vào hệ thống - vì thông tin liên kết tùm lum theo dots
 	note cần sự lặp lại những thông tin qtr
 [Biết rộng] đề sáng tạo và nắm bắt cơ hội
+
+https://www.youtube.com/watch?v=5LX39wwUTSM&t=14s 
+REVIEW GOOGLE I/O
