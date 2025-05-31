@@ -8,3 +8,4 @@ Take notes khi có thể
 
 https://www.youtube.com/watch?v=5LX39wwUTSM&t=14s 
 REVIEW GOOGLE I/O
+Google sở hữu data assets - youtube gmail drive,... khổng lồ số 1. nhưng luôn đi sau trong cuộc đua về AI 
