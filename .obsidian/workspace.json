@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Personal/Untitled.md",
+                "file": "Personal/NOTE brainstorm.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Untitled"
+              "title": "NOTE brainstorm"
             }
           }
         ],
@@ -121,7 +121,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "eadebd7c45978599",
@@ -225,7 +226,7 @@
   "active": "b893114ca16c1d30",
   "lastOpenFiles": [
     "Weekly Review/May_WEEK3.md",
-    "Personal/Untitled.md",
+    "Personal/NOTE brainstorm.md",
     "Personal/Note - Braindump.md",
     "Personal/MỤC TIÊU.md",
     "KINH TÀI - ĐỜI SỐNG TÂM SINH LÝ/KINH TẾ.md",
