@@ -9,6 +9,113 @@ Todo 2/6
 	Tạo AI Agent/Automation - cho việc phân chia task cá nhân 
 	Tạo DL cho dự án cá nhân -> CV port update. Port cần có kỹ năng gì_colorgrading_dựng event_treatment_shotlist_preproduction 
 	
+### 🎯 **Chiều nay:**
+
+- ✅ Tiếp tục video mới
+    
+- ✅ Nghiên cứu kỹ camera 3D Volumax (tập trung tìm hiểu các case study cụ thể của bên Gon hoặc đối thủ mạnh)
+    
+- 🔄 _Bonus_: Ghi chú lại insight hoặc idea cá nhân sau khi xem → dùng làm nguyên liệu cho treatment cá nhân
+    
+
+### 🌙 **Tối nay:**
+
+- ✅ Hoàn thiện draft 1, copy file
+    
+- ✅ Nghiên cứu tiếp
+    
+- 🔍 Tìm lại Notion tuts (nếu chưa có workspace cá nhân → tạo bản mới luôn)
+    
+- 🧠 _Bonus nhẹ_: Xem 1 video ngắn về DaVinci (15-20p), gắn link vào Notion để dần hoàn thiện khóa học
+    
+
+---
+
+## 📅 **Kế hoạch tuần – Bổ sung và phân bố cụ thể hơn**
+
+### 🎥 **1. Học DaVinci Resolve**
+
+- Mục tiêu: Hoàn thành 1 buổi học lớn (hoặc 2 phần nhỏ)
+    
+- ⏰ Thời gian: Chia 2 buổi (tối Thứ 3 & Thứ 5)
+    
+- 📌 Ghi chú vào Notion từng phần đã học, đính kèm clip, preset test nếu có
+    
+
+---
+
+### 💼 **2. Update kỹ năng ngắn hạn**
+
+- Liệt kê kỹ năng cần update:
+    
+    - Color grading (DaVinci)
+        
+    - Dựng event (narrative structure + nhạc)
+        
+    - Treatment writing
+        
+    - Shotlist kỹ hơn
+        
+    - Preproduction (timeline, budget mock)
+        
+- → Bổ sung task nhỏ kèm deadline cụ thể trong tuần:
+    
+    -  Viết 1 sample treatment (Thứ 4)
+        
+    -  Làm 1 shotlist cho clip cá nhân (Thứ 6)
+        
+    -  Gắn link clip tham khảo + học hỏi pre-prod (Chủ Nhật)
+        
+
+---
+
+### 🤖 **3. Tạo AI Agent / Tự động hóa cá nhân**
+
+- Thay vì làm hết trong 1 lần, bạn có thể:
+    
+    -  Tạo file Notion riêng: "Automation Hub"
+        
+    -  Ghi lại luồng công việc cá nhân hiện tại
+        
+    -  Chia task làm 3 phần:
+        
+        1. Ý tưởng (mindmap cơ bản)
+            
+        2. Tool khảo sát (Zapier / Notion AI / GPT + API)
+            
+        3. Test thử auto 1 task nhỏ (e.g. daily summary task → Telegram Bot hoặc email)
+            
+
+---
+
+### 🎯 **4. Portfolio / Dự án cá nhân**
+
+- Bổ sung chi tiết kỹ năng cần có vào một mục riêng:
+    
+    -  Liệt kê 5-7 kỹ năng chính (theo nhóm: tiền kỳ, hậu kỳ, sáng tạo)
+        
+    -  Đối chiếu với sản phẩm đã có → cái nào thiếu, bổ sung (hoặc tạo mock project ngắn)
+        
+    -  Cập nhật CV cuối tuần (Chủ Nhật tối)
+        
+    -  Ghi checklist “cần có” cho mỗi project: tên, role, skill thể hiện, link drive hoặc reel
+        
+
+---
+
+## 🔧 **Công cụ & Hành động hỗ trợ**
+
+- Google Calendar hoặc Notion calendar để chia rõ:
+    
+    - Task sáng / chiều / tối
+        
+    - Ngày nào “nặng” / ngày nào “hồi sức”
+        
+- Pomodoro + nhật ký ngắn sau mỗi ngày (trên Notion hoặc app như Flocus)
+    
+
+---
+
 Todo list 10/5
 Document
 - thiếu định hướng trong bức tranh toàn cảnh, persona của TA, tạo ra guideline cho một 
