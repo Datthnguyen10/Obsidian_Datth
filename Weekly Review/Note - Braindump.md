@@ -100,17 +100,6 @@ Todo 2/6
         
     -  Ghi checklist “cần có” cho mỗi project: tên, role, skill thể hiện, link drive hoặc reel
         
-
----
-
-## 🔧 **Công cụ & Hành động hỗ trợ**
-
-- Google Calendar hoặc Notion calendar để chia rõ:
-    
-    - Task sáng / chiều / tối
-        
-    - Ngày nào “nặng” / ngày nào “hồi sức”
-        
 - Pomodoro + nhật ký ngắn sau mỗi ngày (trên Notion hoặc app như Flocus)
     
 
