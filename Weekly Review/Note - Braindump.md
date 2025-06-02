@@ -1,6 +1,7 @@
 NOTE - Đọc  [[system thinking ]]
 Todo 2/6
-
+	Sáng nay dậy muộn quá, 7r dậy còn ngủ tiếp đến 11h, miss hết kế hoạch cho tuần này rồi
+	
 	TỐITìm lại notion tuts
 Todo list 10/5
 Document
