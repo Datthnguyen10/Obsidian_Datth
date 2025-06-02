@@ -1,7 +1,8 @@
 NOTE - Đọc  [[system thinking ]]
 Todo 2/6
 	Sáng nay dậy muộn quá, 7r dậy còn ngủ tiếp đến 11h, miss hết kế hoạch cho tuần này rồi
-	
+	Plan chiều tiếp tục video mới, nghiên cứu kỹ camera 3d volumax của các bên gon 
+	hoàn thiện draft 1 cái cop file tối về nghiên cứu nốt
 	TỐITìm lại notion tuts
 Todo list 10/5
 Document
