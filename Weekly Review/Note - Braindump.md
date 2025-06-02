@@ -7,7 +7,7 @@ Todo 2/6
 	Kê hoạch trong tuần hoàn thiện buổi học davinci
 	Task cho việc update skill trong ngắn hạn_liệt kê và bổ task theo thời gian 
 	Tạo AI Agent/Automation - cho việc phân chia task cá nhân 
-	Tạo DL cho dự án cá nhân -> CV port update. Port cần có kỹ năng gì
+	Tạo DL cho dự án cá nhân -> CV port update. Port cần có kỹ năng gì_colorgrading_dựng event_treatment_shotlist_
 Todo list 10/5
 Document
 - thiếu định hướng trong bức tranh toàn cảnh, persona của TA, tạo ra guideline cho một 
