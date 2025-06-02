@@ -9,14 +9,6 @@ Todo 2/6
 	Tạo AI Agent/Automation - cho việc phân chia task cá nhân 
 	Tạo DL cho dự án cá nhân -> CV port update. Port cần có kỹ năng gì_colorgrading_dựng event_treatment_shotlist_preproduction 
 	
-### 🎯 **Chiều nay:**
-
-- ✅ Tiếp tục video mới
-    
-- ✅ Nghiên cứu kỹ camera 3D Volumax (tập trung tìm hiểu các case study cụ thể của bên Gon hoặc đối thủ mạnh)
-    
-- 🔄 _Bonus_: Ghi chú lại insight hoặc idea cá nhân sau khi xem → dùng làm nguyên liệu cho treatment cá nhân
-    
 
 ### 🌙 **Tối nay:**
 
