@@ -1,4 +1,4 @@
-Viết và tạo [[MỤC TIÊU]] cho bản thân 
+Viết và tạo [[Goalll AcaraMESSII]] cho bản thân 
 Biết mình không biết gì - luôn trao đổi và sẵn sàng lắng nghe
 Take notes khi có thể  
 	note k lấy số lượng - mà là active thinking

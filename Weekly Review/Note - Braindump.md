@@ -32,7 +32,7 @@ Sửa Notion
 		- Luôn đặt tâm thế không biết gì 
 		- LUÔN HỎI CÁI NÀY ĐANG LÀM CÓ ĐÚNG KHÔNG, HỢP LÍ KHÔNG
 	- 2 Đặt mục tiêu cho bản thân, 3 điều mình luôn muốn phát triển trong 6 tháng tới 
-		- [[MỤC TIÊU]] 1: Có sản phẩm thật tốt để viết CV Có personal project: Để up social/cho vào Portfolio
+		- [[Goalll AcaraMESSII]] 1: Có sản phẩm thật tốt để viết CV Có personal project: Để up social/cho vào Portfolio
 		- 2: Update skill post production - colorist, vfx cơ bản ae cơ bản camera 3d, dựng 3d nhẹ, cut dựng giật giật 
 		- 3: Join vào 1 crew làm quảng cáo/ production house để học thêm và đi sâu vào công việc production -> network kéo job cho liveview 
 	- 3 Những gì mình biết không bao giờ là tất cả, hãy giao tiếp về plan trước khi làm 
