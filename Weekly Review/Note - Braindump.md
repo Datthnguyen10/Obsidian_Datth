@@ -1,6 +1,7 @@
 NOTE - Đọc  [[system thinking ]]
 Todo 2/6
-	Tìm lại 
+
+	TỐITìm lại notion tuts
 Todo list 10/5
 Document
 - thiếu định hướng trong bức tranh toàn cảnh, persona của TA, tạo ra guideline cho một 
