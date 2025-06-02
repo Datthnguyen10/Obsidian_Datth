@@ -4,6 +4,8 @@ Todo 2/6
 	Plan chiều tiếp tục video mới, nghiên cứu kỹ camera 3d volumax của các bên gon 
 	hoàn thiện draft 1 cái cop file tối về nghiên cứu nốt
 	TỐITìm lại notion tuts
+	Kê hoạch trong tuần hoàn thiện buổi học davinci
+	
 Todo list 10/5
 Document
 - thiếu định hướng trong bức tranh toàn cảnh, persona của TA, tạo ra guideline cho một 
