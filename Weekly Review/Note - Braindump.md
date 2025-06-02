@@ -1,13 +1,10 @@
 NOTE - Đọc  [[system thinking ]]
+Todo 2/6
+	Tìm lại 
 Todo list 10/5
 Document
 - thiếu định hướng trong bức tranh toàn cảnh, persona của TA, tạo ra guideline cho một 
 - tiếp cận với genz qua tiktok và phát triểntrên ig 
- 
-Thể thao  
-Lịch cố định chạy 3 5 7 cn
-Setup lai Tasks Notion - Day lich calendar len truoc - tat auto note 
-
 
 ELT
 	13.5
@@ -22,7 +19,6 @@ ELT
 	
 Sửa Notion 
 	sync project - task lặp lại mỗi ngày (routine)
-Documenting 
 - 3 lesson ngày hôm nay 
 	- 1. Biết mình đang ở đâu 
 		- Luôn đặt tâm thế không biết gì 
