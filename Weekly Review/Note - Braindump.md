@@ -5,8 +5,8 @@ Todo 2/6
 	hoàn thiện draft 1 cái cop file tối về nghiên cứu nốt
 	TỐITìm lại notion tuts
 	Kê hoạch trong tuần hoàn thiện buổi học davinci
-	Task cho việc update skill ở nhà 
-	Các
+	Task cho việc update skill trong ngắn hạn_liệt kê và bổ task theo thời gian 
+	Tạo AI Agent/Automation - cho việc phân chia task cá nhân 
 Todo list 10/5
 Document
 - thiếu định hướng trong bức tranh toàn cảnh, persona của TA, tạo ra guideline cho một 
