@@ -1,25 +1,14 @@
 NOTE - Đọc  [[system thinking ]]
 Todo 2/6
 	Sáng nay dậy muộn quá, 7r dậy còn ngủ tiếp đến 11h, miss hết kế hoạch cho tuần này rồi
-	Plan chiều tiếp tục video mới, nghiên cứu kỹ camera 3d volumax của các bên gon 
-	hoàn thiện draft 1 cái cop file tối về nghiên cứu nốt
+	
 	TỐITìm lại notion tuts
 	Kê hoạch trong tuần hoàn thiện buổi học davinci
 	Task cho việc update skill trong ngắn hạn_liệt kê và bổ task theo thời gian 
 	Tạo AI Agent/Automation - cho việc phân chia task cá nhân 
 	Tạo DL cho dự án cá nhân -> CV port update. Port cần có kỹ năng gì_colorgrading_dựng event_treatment_shotlist_preproduction 
-	
 
-### 🌙 **Tối nay:**
 
-- ✅ Hoàn thiện draft 1, copy file
-    
-- ✅ Nghiên cứu tiếp
-    
-- 🔍 Tìm lại Notion tuts (nếu chưa có workspace cá nhân → tạo bản mới luôn)
-    
-- 🧠 _Bonus nhẹ_: Xem 1 video ngắn về DaVinci (15-20p), gắn link vào Notion để dần hoàn thiện khóa học
-    
 
 ---
 
@@ -91,10 +80,8 @@ Todo 2/6
     -  Cập nhật CV cuối tuần (Chủ Nhật tối)
         
     -  Ghi checklist “cần có” cho mỗi project: tên, role, skill thể hiện, link drive hoặc reel
-        
-- Pomodoro + nhật ký ngắn sau mỗi ngày (trên Notion hoặc app như Flocus)
-    
 
+Quy trình văn tư tu
 ---
 
 Todo list 10/5
