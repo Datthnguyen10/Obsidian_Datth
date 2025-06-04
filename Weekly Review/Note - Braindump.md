@@ -87,19 +87,11 @@ Quy trình văn tư tu
 Todo list 10/5
 Document
 - thiếu định hướng trong bức tranh toàn cảnh, persona của TA, tạo ra guideline cho một 
-- tiếp cận với genz qua tiktok và phát triểntrên ig 
+- tiếp cận với genz qua tiktok và phát triển trên ig 
 
 ELT
-	13.5
-		phat trien them milnote - idea ads - chi tiet hon ve noi dung
-		Sua vid a Trung theo ref
-	14.5
-	15.5 
-		T5 DL bản draft plan
-		Mood and tone 
 		Dinh huong tuyen moi - motion giong GON Berlin - (reseearch AE VFX + AI)
 	Anh khach posing
-	
 Sửa Notion 
 	sync project - task lặp lại mỗi ngày (routine)
 - 3 lesson ngày hôm nay 
