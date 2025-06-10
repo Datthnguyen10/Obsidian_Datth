@@ -8,21 +8,6 @@ Todo 2/6
 	Tạo AI Agent/Automation - cho việc phân chia task cá nhân 
 	Tạo DL cho dự án cá nhân -> CV port update. Port cần có kỹ năng gì_colorgrading_dựng event_treatment_shotlist_preproduction 
 
-
-
----
-
-## 📅 **Kế hoạch tuần – Bổ sung và phân bố cụ thể hơn**
-
-### 🎥 **1. Học DaVinci Resolve**
-
-- Mục tiêu: Hoàn thành 1 buổi học lớn (hoặc 2 phần nhỏ)
-    
-- ⏰ Thời gian: Chia 2 buổi (tối Thứ 3 & Thứ 5)
-    
-- 📌 Ghi chú vào Notion từng phần đã học, đính kèm clip, preset test nếu có
-    
-
 ---
 
 ### 💼 **2. Update kỹ năng ngắn hạn**
