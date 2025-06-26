@@ -12,8 +12,10 @@ https://www.instagram.com/p/DFs8QDCTH7e/?hl=en
 B2 
 Test corection film cưới 
 Tìm ref cưới desitnation wedding...
+PRI v LOG v HDR
     Primary 
-		Color wheel linear 
+    ![[Pasted image 20250626095044.png]]
+		**Color wheel linear** 
 		- Contrast - nghich dao ti le thuan 
 		- Pivot  - diem trung tam cua contrast - tang thi pivot la sang hon, giam thi pivot ve vung toi hon 
 		Lift Gamma Gain Offset
@@ -24,3 +26,4 @@ Tìm ref cưới desitnation wedding...
 		https://www.youtube.com/watch?v=4viJBMPmvkg
 		 **colorboost** ~ vibrance - Lets you raise the saturation of low saturation regions more quickly, and high saturation regions more slowly,
 		saturation - raise all regions same amount 
+		
