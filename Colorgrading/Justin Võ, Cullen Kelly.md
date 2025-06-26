@@ -26,4 +26,4 @@ PRI v LOG v HDR
 		https://www.youtube.com/watch?v=4viJBMPmvkg
 		 **colorboost** ~ vibrance - Lets you raise the saturation of low saturation regions more quickly, and high saturation regions more slowly,
 		saturation - raise all regions same amount 
-		
+	LOG - no overlap btw each
