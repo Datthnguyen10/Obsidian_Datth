@@ -5,7 +5,8 @@ darryn most
 
 Workflow-grading
 	duplicate timeline - backup
-	collapse clips - few video trácks 
+	flatten clips - collapse clips - few video trácks 
+	replace proxy - original sources 
 
 B1- color correction - secondary color correction - color grading(tone màu) matching tone/shots
 
