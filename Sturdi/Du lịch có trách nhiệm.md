@@ -1,7 +1,6 @@
 Cách tiếp cận trong quản lý và làm du lịch nhằm giảm thiểu các tác động tiêu cực và tăng ường tác động tích cực 
 - cốt lõi du lịch có trách nhiệm - du lịch bền vững nhưng DL có trách nhiệm không chỉ bền vững nó còn đòi hỏi các bên hữu quan tham gia tích cực trong việc tạo ra các thay đổi tích cực
 [[du lịch bền vững]] - 3 trụ cột kinh tế môi trường xã hội E E S
-
 ---
 
 **Sự phát triển ngành du lịch** 
