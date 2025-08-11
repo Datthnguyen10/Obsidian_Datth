@@ -8,5 +8,6 @@
 - cc - chien luoc
 [[Chuong 1 Tong quan.pdf#page=33&selection=0,2,16,2|Chuong 1 Tong quan, page 33]]
 
+“Một ngày trong cuộc sống của nhà Quản lý công” Trang 76 – Giáo trình Quản lý học Trả lời câu hỏi tại trang 80
 
 
