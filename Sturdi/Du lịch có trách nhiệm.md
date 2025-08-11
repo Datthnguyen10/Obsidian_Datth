@@ -17,3 +17,5 @@ Cách tiếp cận trong quản lý và làm du lịch nhằm giảm thiểu cá
 	 - Tăng giá đất chi phí sinh hoạt
 Tích cực
 	Trực tiếp gián tiếp - doanh nghiệp địa phương phát triển việc làm 
+	Đầu tư cs hạ tầng
+	Tăng thuế
