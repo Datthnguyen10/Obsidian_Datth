@@ -31,5 +31,5 @@ Cách tiếp cận trong quản lý và làm du lịch nhằm giảm thiểu cá
 		- Làm hỏng cảnh quan, phá hủy những gá trị không pan khi xây dựng với biển trúc bắt hợp lí
 		- Gây xáo trộn cuộc sống của các loài động vật họang đã
 		- Tạo Áp lực lên nguồn điện, nguồn nước
-		- Gây Ô nhiễm nguòn nước, không kN, tiếng ăn, ảnh hưởng tới người dẫn địa phương và động vật hoàng da
+		- Gây Ô nhiễm nguòn nước, không khí, tiếng ăn, ảnh hưởng tới người dẫn địa phương và động vật hoàng dã
 		- 
