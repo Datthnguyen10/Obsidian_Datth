@@ -23,7 +23,7 @@ Cách tiếp cận trong quản lý và làm du lịch nhằm giảm thiểu cá
 	MÔI TRƯỜNG
 		Tích cực
 		- Các kế hoạch quản lý chật chế hơn để báo vệ các hệ sinh thái
-		- Các tiêu chuẩn về bảo vệ mỗi trường được thiết Rập
+		- Các tiêu chuẩn về bảo vệ mỗi trường được thiết lập
 		- Năng cao nhận thức của các bên hữo quan vỡ giá trị của tự nhiễn và sy nhay cảm của các hộ sinh thái.
 		- Đảo tạo giúp hình thành thối quen bảo vệ môi trường của ngưới tao động và người dẫn
 	Tiêu cực
