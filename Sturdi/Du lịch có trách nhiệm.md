@@ -21,4 +21,15 @@ Cách tiếp cận trong quản lý và làm du lịch nhằm giảm thiểu cá
 			Đầu tư cs hạ tầng
 			Tăng thuế
 	MÔI TRƯỜNG
-		
+		Tích cực
+		- Các kế hoạch quản lý chật chế hơn để báo vệ các hệ sinh thái
+		- Các tiêu chuẩn về bảo vệ mỗi trường được thiết Rập
+		- Năng cao nhận thức của các bên hữo quan vỡ giá trị của tự nhiễn và sy nhay cảm của các hộ sinh thái.
+		- Đảo tạo giúp hình thành thối quen bảo vệ môi trường của ngưới tao động và người dẫn
+	Tiêu cực
+		- Phá hủy hệ sinh thải khi cơ sở bạ lăng ngành du lịch không theo quy định ở những hệ sinh thải nhay cảm
+		- Làm hỏng cảnh quan, phá hủy những gá trị không pan khi xây dựng với biển trúc bắt hợp lí
+		- Gây xáo trộn cuộc sống của các loài động vật họang đã
+		- Tạo Áp lực lên nguồn điện, nguồn nước
+		- Gây Ô nhiễm nguòn nước, không kN, tiếng ăn, ảnh hưởng tới người dẫn địa phương và động vật hoàng da
+		- 
