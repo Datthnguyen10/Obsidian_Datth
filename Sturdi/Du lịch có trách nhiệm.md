@@ -15,4 +15,4 @@ Cách tiếp cận trong quản lý và làm du lịch nhằm giảm thiểu cá
 ***Tác động tiêu cực của DL 
 	KINH TẾ 
 	 - Chỉ doanh nghiệp, locals k hưởng lợi ích 
-	 - 
+	 - Tăng giá đất chi phí sinh hoạt
