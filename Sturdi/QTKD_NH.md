@@ -3,19 +3,14 @@ Hàng hóa
  [[dịch vụ]] - giá trị ẩn(chưa sd)/hiện(khi sd) + dv bán kèm/
 	 - sản xuất tiêu thụ đồng thời
 	 - bản chất thỏa mãn như cầu
-
-Vô hình🡪 ko đo lường, cân đo
-
-S=P-E ( Hệ hống TCCLDV)
-
-PV NC ăn uống tại chỗ
-
-CLDV phụ thuốc vào con ng ( cả 2 phía- khách- nhà hang)
-
-Cao cấp- thỏa mãn nc ăn uống thiết yếu và cao cấp cỉa KDL tại điêm đến và tại chỗ
-
-Hưởng thụ- tính personalized
-
-Dễ hỏng: ví dụ : mất điện ( yếu tố ngoài khác) 🡪 ko thể lwuu trũ🡪 thách thức lớn
-
-**
+**TÍnh chất sản phẩm nhà hàng**
+	Vô hình🡪 ko đo lường, cân đo
+	
+	S=P-E ( Hệ hống TCCLDV)
+	PV NC ăn uống tại chỗ
+	CLDV phụ thuốc vào con ng ( cả 2 phía- khách- nhà hang)
+	Cao cấp- thỏa mãn nc ăn uống thiết yếu và cao cấp cỉa KDL tại điêm đến và tại chỗ
+	
+	Hưởng thụ- tính personalized
+	
+	Dễ hỏng: ví dụ : mất điện ( yếu tố ngoài khác) 🡪 ko thể lwuu trũ🡪 thách thức lớn
