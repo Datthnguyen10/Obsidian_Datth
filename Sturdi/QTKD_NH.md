@@ -3,5 +3,4 @@ Hàng hóa
  [[dịch vụ]] 
 	 - sản xuất tiêu thụ đồng thời
 	 - bản chất thỏa mãn như cầu
-	 - 
  
