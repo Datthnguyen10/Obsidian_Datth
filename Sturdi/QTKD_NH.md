@@ -14,3 +14,6 @@ Hàng hóa
 	Hưởng thụ- tính personalized
 	
 	Dễ hỏng: ví dụ : mất điện ( yếu tố ngoài khác) 🡪 ko thể lwuu trũ🡪 thách thức lớn
+
+
+[[Nhà hàng]] Khái niệm 
