@@ -4,53 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "6331ba74a68cf9a5",
+        "id": "1c601dd6c3ba887a",
         "type": "tabs",
         "children": [
           {
-            "id": "06386d206dce46b8",
+            "id": "b3becf76ebb49803",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sturdi/Quản lý.md",
+                "file": "Sturdi/Destination Management.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Quản lý"
-            }
-          },
-          {
-            "id": "bb48d966ce8fe268",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Sturdi/Du lịch có trách nhiệm.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Du lịch có trách nhiệm"
-            }
-          },
-          {
-            "id": "ca7cc7449e6efca8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Sturdi/QTKD_NH.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "QTKD_NH"
+              "title": "Destination Management"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -107,8 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "eadebd7c45978599",
@@ -209,12 +179,12 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "ca7cc7449e6efca8",
+  "active": "b3becf76ebb49803",
   "lastOpenFiles": [
-    "Sturdi/Du lịch có trách nhiệm.md",
     "Sturdi/QTKD_NH.md",
-    "Untitled.md",
+    "Sturdi/Du lịch có trách nhiệm.md",
     "Sturdi/Quản lý.md",
+    "Sturdi/Destination Management.md",
     "Chuong 1 Tong quan.pdf",
     "Untitled 1/KINH TÀI/KINH TẾ.md",
     "AI Research.md",
