@@ -38,3 +38,6 @@ Cách tiếp cận trong quản lý và làm du lịch nhằm giảm thiểu cá
 # **NGUYÊN TẮC DL CÓ TRÁCH NHIỆM**
 ![[Pasted image 20250818161942.png]] *kết quả của Du lịch có trách nhiệm là nơi tốt hơn cho mọi người để sống, cho mọi người đến tham quan*
 
+Du lịch cho mọi người
+Một khía cạnh cụ thể của trách nhiệm trong du lịch liên quan đến việc đảm bảo cho mọi người đều có cơ hội để đi du lịch đến các quốc gia, trong nước, hay bất cứ nơi nào, với những sự kiện thu hút họ đến tham quan. Để đảm bảo du lịch có thể dễ dàng tiếp cận đến tất cả mọi người, Tổ chức Du lịch Thế giới của Liên Hiệp Quốc đã xây dựng một bộ tiêu chí về các thực tiễn tốt cho các nhà điều hành du lịch và các điểm đến
+
