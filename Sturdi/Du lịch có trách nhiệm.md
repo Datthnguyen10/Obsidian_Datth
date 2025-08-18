@@ -11,7 +11,7 @@ Cách tiếp cận trong quản lý và làm du lịch nhằm giảm thiểu cá
 - Cạnh tranh nguồn lực hạn chế 
 	- (Cạnh tranh giữa nhu cầu của ngành du lịch và nhu cầu của cộng đồng dân cư (ví dụ: thiếu nước mùa cao điểm, giá nhà đất tăng do đầu tư bất động sản du lịch) 
 -  Phá hủy môi trường tự nhiên
-***Tác động tiêu cực của DL 
+## ***Tác động tiêu cực của DL 
 	KINH TẾ 
 		Tiêu
 		 - Chỉ doanh nghiệp, locals k hưởng lợi ích 
@@ -21,7 +21,7 @@ Cách tiếp cận trong quản lý và làm du lịch nhằm giảm thiểu cá
 			Đầu tư cs hạ tầng
 			Tăng thuế
 	MÔI TRƯỜNG
-		Tích cực
+	Tích cực
 		- Các kế hoạch quản lý chật chế hơn để báo vệ các hệ sinh thái
 		- Các tiêu chuẩn về bảo vệ mỗi trường được thiết lập
 		- Năng cao nhận thức của các bên hữo quan vỡ giá trị của tự nhiễn và sy nhay cảm của các hộ sinh thái.
@@ -32,4 +32,5 @@ Cách tiếp cận trong quản lý và làm du lịch nhằm giảm thiểu cá
 		- Gây xáo trộn cuộc sống của các loài động vật họang đã
 		- Tạo Áp lực lên nguồn điện, nguồn nước
 		- Gây Ô nhiễm nguòn nước, không khí, tiếng ăn, ảnh hưởng tới người dẫn địa phương và động vật hoàng dã
-		-
+		
+# **NGUYÊN TẮC DL CÓ TRÁCH NHIỆM**
