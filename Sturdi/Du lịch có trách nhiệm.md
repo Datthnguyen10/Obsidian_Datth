@@ -36,4 +36,5 @@ Cách tiếp cận trong quản lý và làm du lịch nhằm giảm thiểu cá
 		- Gây Ô nhiễm nguòn nước, không khí, tiếng ăn, ảnh hưởng tới người dẫn địa phương và động vật hoàng dã
 		
 # **NGUYÊN TẮC DL CÓ TRÁCH NHIỆM**
-![[Pasted image 20250818161942.png]]
+![[Pasted image 20250818161942.png]] *kết quả của Du lịch có trách nhiệm là nơi tốt hơn cho mọi người để sống, cho mọi người đến tham quan*
+
