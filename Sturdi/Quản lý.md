@@ -1,6 +1,6 @@
 ![[Chuong 1 Tong quan.pdf]]
 > -Thị trường -Thị phần?
-
+Đạt hiệu quả v hiệu lực - tối ưu chi phí
 [[Chuong 1 Tong quan.pdf#page=13&selection=28,0,36,4|Chuong 1 Tong quan, page 13
 > Kỹ năng cơ bản của các nhà quản lý
 - duy trì cuộc họp
