@@ -21,3 +21,7 @@ B2 Dựa vào nguồn lực Lý thuyết, mô hình; kinh nghiệm; sáng tạo;
 B3 Sử dụng rộng rãi nhất là phương pháp Benchmarking và lợi ích – chi phí
 CBA - loi ich - chi phi
 B4 Người có thẩm quyền ra quyết định => thể chế hóa bằng một văn bả
+
+Bài tập tình huống - Chương 2
+
+BTN - 
