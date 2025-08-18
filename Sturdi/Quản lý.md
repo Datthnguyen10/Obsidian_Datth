@@ -11,3 +11,7 @@
 “Một ngày trong cuộc sống của nhà Quản lý công” Trang 76 – Giáo trình Quản lý học Trả lời câu hỏi tại trang 80
 
 
+Chương 2 
+1.1. Khái niệm quyết định quản lý • Quyết định quản lý là phương án hợp lý nhất trong các phương án có thể để giải quyết một vấn đề đã chín muồi nhằm đạt được những mục tiêu đặt ra trong điều kiện môi trường luôn biến động của hệ thống.
+
+Đặc điểm 
