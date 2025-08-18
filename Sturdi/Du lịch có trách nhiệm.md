@@ -43,7 +43,7 @@ Một khía cạnh cụ thể của trách nhiệm trong du lịch liên quan đ
 
 ### LỢI ÍCH CỦA DU LỊCH CÓ TRÁCH NHIỆM
 
-**Lợi ích cho Doanh nghiệp:**
+**Lợi ích cho Doanh nghiệp:** Môi trường Kinh tế Xã hội EES
 
 - **Đáp ứng nhu cầu của người tiêu dùng**: Việc thực hành du lịch có trách nhiệm giúp doanh nghiệp đáp ứng nhu cầu của người tiêu dùng về đạo đức kinh doanh, lương công bằng cho nhân viên, điều kiện làm việc tốt, hòa nhập văn hóa và bảo vệ môi trường.
 - **Tăng giá trị sản phẩm**: Tuân thủ các nguyên tắc du lịch có trách nhiệm nâng cao danh tiếng của doanh nghiệp và giúp họ nổi bật so với đối thủ cạnh tranh, vì người tiêu dùng đánh giá cao sự đóng góp vào bảo vệ môi trường và hỗ trợ kinh tế, xã hội địa phương.
