@@ -32,4 +32,4 @@ Cách tiếp cận trong quản lý và làm du lịch nhằm giảm thiểu cá
 		- Gây xáo trộn cuộc sống của các loài động vật họang đã
 		- Tạo Áp lực lên nguồn điện, nguồn nước
 		- Gây Ô nhiễm nguòn nước, không khí, tiếng ăn, ảnh hưởng tới người dẫn địa phương và động vật hoàng dã
-		- 
+		-
