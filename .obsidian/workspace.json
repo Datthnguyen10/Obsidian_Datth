@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sturdi/Quản lý.md",
+                "file": "Sturdi/Destination Management.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Quản lý"
+              "title": "Destination Management"
             }
           }
         ]
@@ -78,8 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "eadebd7c45978599",
@@ -182,8 +181,8 @@
   },
   "active": "b3becf76ebb49803",
   "lastOpenFiles": [
-    "Sturdi/QTKD_NH.md",
     "Sturdi/Quản lý.md",
+    "Sturdi/QTKD_NH.md",
     "Sturdi/Destination Management.md",
     "Sturdi/Du lịch có trách nhiệm.md",
     "Chuong 1 Tong quan.pdf",
