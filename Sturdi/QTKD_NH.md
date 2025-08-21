@@ -22,3 +22,16 @@ Hàng hóa
 1.4 CHỨC NĂNG CỦA NHÀ HÀNG
 SX phi vật chất/vat chat - thay đổi gtri su dung
 Dựa vào output và input
+
+1.5. 5 ĐẶC ĐIỂM CỦA KINH DOANH NHÀ HÀNG TRONG DU LỊCH
+ Phụ thuộc vào vị trí cả nhà hàng
++ Nằm ở khu vực có nguồn TNDL chính VD: gần những bãi biển, khu dân cư, ... thì
+dẽ thu hút khách hơn
++ Dễ tiếp cận (nằm ven các tuyến đường lớn, đông người qua lại, nhiều loại phương
+tiện lưu thông, ...)
+
+ Đòi hỏi mức đầu tư ban đầu vào hệ thống máy móc, trang thiết bị tiện nghi lớn:
+4.000 – 6.000$/ chỗ ngồi; 10.000$ cho Luxury R
+ Đòi hỏi số lượng lao động trực tiếp lớn
+ Chịu sức ép cạnh tranh cao
+ Phụ thuộc vào quy luật kinh tế, quy luật tiêu dùng của khách hàng
