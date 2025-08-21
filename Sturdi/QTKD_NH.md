@@ -35,3 +35,10 @@ tiện lưu thông, ...)
  Đòi hỏi số lượng lao động trực tiếp lớn
  Chịu sức ép cạnh tranh cao
  Phụ thuộc vào quy luật kinh tế, quy luật tiêu dùng của khách hàng
+
+###### 8.Các yếu tố ảnh hưởng sự phát triển KD Ăn uống ở 1 điểm đến
+- Thời gian rỗi của locals
+- Mức thu nhập 
+- Mức độ tham gia của phụ nữ vào thị trường lao động
+- Sự thay đổi lối sống con người
+- Tăng số lượng quy mô các dn địa phương
