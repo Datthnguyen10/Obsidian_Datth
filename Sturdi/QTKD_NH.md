@@ -42,3 +42,6 @@ tiện lưu thông, ...)
 - Mức độ tham gia của phụ nữ vào thị trường lao động
 - Sự thay đổi lối sống con người
 - Tăng số lượng quy mô các dn địa phương
+
+TÌM - lịch sử hình thành ngành Kinh doanh nhà hàng
+- 
