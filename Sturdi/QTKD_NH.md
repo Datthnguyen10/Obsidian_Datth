@@ -18,3 +18,6 @@ Hàng hóa
 
 [[Nhà hàng]] Khái niệm 
 Điều kiện kinh doanh nhà hàng tại VN - yêu cầu tiêu chuẩn, văn bản pháp lý
+
+1.4 CHỨC NĂNG CỦA NHÀ HÀNG
+SX phi vật chất - thay đổi gtri su dung
