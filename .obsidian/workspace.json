@@ -34,9 +34,21 @@
               "icon": "lucide-file",
               "title": "QTKD_NH"
             }
+          },
+          {
+            "id": "b04e99323bd0e130",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.9.10"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.9.10"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -186,6 +198,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "bases:Create new base": false,
       "obsidian-git:Open Git source control": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
@@ -195,7 +208,7 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "68c8f11ac1af1d94",
+  "active": "b04e99323bd0e130",
   "lastOpenFiles": [
     "Sturdi/Quản lý.md",
     "Sturdi/Untitled.md",
