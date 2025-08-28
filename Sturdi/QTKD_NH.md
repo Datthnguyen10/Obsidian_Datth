@@ -98,7 +98,8 @@ Phi lợi nhuận - nhà hàng nội bộ cho nv
 Turnover rates, time of eating, services per seats - vending -> luxury
 ## 2.Đầu tư Mua lại
 ![[Pasted image 20250828085319.png]]
-
-
 SLIDE 
 
+#### Xây dựng mới
+
+- Nghiên cứu thị trường/(Cung cầu, Đối thủ cạnh tranh) - lựa chọn vị trí - lập KH bố trí lắp đặt máy móc thiết bị
