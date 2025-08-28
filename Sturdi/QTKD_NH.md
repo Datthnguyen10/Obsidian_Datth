@@ -100,6 +100,14 @@ Turnover rates, time of eating, services per seats - vending -> luxury
 ![[Pasted image 20250828085319.png]]
 SLIDE 
 
-#### Xây dựng mới
+### Xây dựng mới
 
-- Nghiên cứu thị trường/(Cung cầu, Đối thủ cạnh tranh) - lựa chọn vị trí - lập KH bố trí lắp đặt máy móc thiết bị
+- Nghiên cứu thị trường/(Cung cầu, Đối thủ cạnh tranh) - **lựa chọn vị trí(cốt lõi quan trọng nhất)** - lập KH bố trí lắp đặt máy móc thiết bị
+		NCTT - Nghiên cứu cung - khoanh vùng đối thủ mục tiêu
+		Bước 2: NC thị trường
+		- Khách của nhà hang: khách lẻ + khách đoàn (tour operator)
+			KDL 
+			Khách tham quan
+			Local people
+			Walk-in
+		🡪 Kinh doanh nhà hang trong KS là rất khó khan vì canhjt ranh khốc liệt vì KKDNH là bắt buộc
