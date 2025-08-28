@@ -103,7 +103,8 @@ SLIDE
 ### Xây dựng mới
 
 - Nghiên cứu thị trường/(Cung cầu, Đối thủ cạnh tranh) - **lựa chọn vị trí(cốt lõi quan trọng nhất)** - lập KH bố trí lắp đặt máy móc thiết bị
-		NCTT - Nghiên cứu cung - khoanh vùng đối thủ mục tiêu
+		NCTT - Nghiên cứu cung - khoanh vùng đối thủ mục tiêu, năng lực cạnh tranh
+			- 
 		Bước 2: NC thị trường
 		- Khách của nhà hang: khách lẻ + khách đoàn (tour operator)
 			KDL 
