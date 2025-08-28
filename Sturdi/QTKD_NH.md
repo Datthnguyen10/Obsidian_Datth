@@ -44,4 +44,7 @@ tiện lưu thông, ...)
 - Tăng số lượng quy mô các dn địa phương
 
 TÌM - lịch sử hình thành ngành Kinh doanh nhà hàng
-- 
+
+
+---
+Chương II: Quản trị CSVC trong nhà hàng
