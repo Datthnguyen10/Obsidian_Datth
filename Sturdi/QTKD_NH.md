@@ -82,13 +82,13 @@ Theo mức cung cấp dịch vụ
 
 + Sang trọng (Luxury, Fine Dining)
 + Có thực đơn hạn chế/ phục vụ nhanh (quick service R)
-+ Fullmenu R - Family Style R Bar (Tavern, cafeteria, snack bar)
++ Fullmenu R - Family Style R Bar
 	+ Casual dining (phục vụ không thuộc nhà hàng PV ăn uống cao cấp) (bình dân, đặc sản dân tộc)
 
+Theo Nhà hàng 
+* Bar (Tavern, cafeteria, snack bar)
 + Quán café
-+ Phục vụ di động
-+ Tự phục vụ
-+ Có thức đơn đầy đủ/ kiểu gia đình
-
++ Phục vụ di động (catering R) 
++ Tự phục vụ (Vending R)
 **
 Phi lợi nhuận - nhà hàng nội bộ cho nv
