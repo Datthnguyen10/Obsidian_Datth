@@ -95,5 +95,10 @@ Lợi nhuận - 4 loại
 	Theo chủ đề
 Phi lợi nhuận - nhà hàng nội bộ cho nv
 
+Turnover rates, time of eating, services per seats - vending -> luxury
 ## 2.Đầu tư Mua lại
 ![[Pasted image 20250828085319.png]]
+
+
+SLIDE 
+
