@@ -75,20 +75,20 @@ TÌM - lịch sử hình thành ngành Kinh doanh nhà hàng
 ---
 ## Chương II: Quản trị CSVC trong nhà hàng
 
-Theo mục đích kinh doanh
-
+#### Theo mục đích kinh doanh
 Lợi nhuận - 4 loại 
-Theo mức cung cấp dịch vụ
-
-+ Sang trọng (Luxury, Fine Dining)
-+ Có thực đơn hạn chế/ phục vụ nhanh (quick service R)
-+ Fullmenu R - Family Style R Bar
-	+ Casual dining (phục vụ không thuộc nhà hàng PV ăn uống cao cấp) (bình dân, đặc sản dân tộc)
-
-Theo Nhà hàng 
-* Bar (Tavern, cafeteria, snack bar)
-+ Quán café
-+ Phục vụ di động (catering R)  - sự kiện/tiệc đứng/catering service/sự kiện thể thao
-+ Tự phục vụ (Vending R)
-**
+	Theo mức cung cấp dịch vụ
+	+ Sang trọng (Luxury, Fine Dining)
+	+ Có thực đơn hạn chế/ phục vụ nhanh (quick service R)
+	+ Fullmenu R - Family Style R Bar
+		+ Casual dining (phục vụ không thuộc nhà hàng PV ăn uống cao cấp) (bình dân, đặc sản dân tộc)
+		+
+	Theo Nhà hàng 
+	* Bar (Tavern, cafeteria, snack bar)
+	+ Quán café
+	+ Phục vụ di động (catering R)  - sự kiện/tiệc đứng/catering service/sự kiện thể thao
+	+ Tự phục vụ (Vending R)
+	Theo thực đơn
+	Theo đồ uống
+	Theo chủ đề
 Phi lợi nhuận - nhà hàng nội bộ cho nv
