@@ -80,9 +80,10 @@ Theo mục đích kinh doanh
 Lợi nhuận - 4 loại 
 Theo mức cung cấp dịch vụ
 
-+ Quan trọng (Luxury, Fine Dining)
++ Sang trọng (Luxury, Fine Dining)
 + Có thực đơn hạn chế/ phục vụ nhanh (quick service R)
 + Fullmenu R - Family Style R Bar (Tavern, cafeteria, snack bar)
+	+ Casual dining (phục vụ không thuộc nhà hàng PV ăn uống cao cấp) (bình dân, đặc sản dân tộc)
 
 + Quán café
 + Phục vụ di động
