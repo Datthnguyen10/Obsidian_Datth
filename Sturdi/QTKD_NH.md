@@ -75,6 +75,8 @@ TÌM - lịch sử hình thành ngành Kinh doanh nhà hàng
 ---
 ## Chương II: Quản trị CSVC trong nhà hàng
 
+## Phân loại
+
 #### Theo mục đích kinh doanh
 Lợi nhuận - 4 loại 
 	Theo mức cung cấp dịch vụ
@@ -93,3 +95,5 @@ Lợi nhuận - 4 loại
 	Theo chủ đề
 Phi lợi nhuận - nhà hàng nội bộ cho nv
 
+## 2.Đầu tư Mua lại
+![[Pasted image 20250828085319.png]]
