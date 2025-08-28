@@ -88,7 +88,7 @@ Theo mức cung cấp dịch vụ
 Theo Nhà hàng 
 * Bar (Tavern, cafeteria, snack bar)
 + Quán café
-+ Phục vụ di động (catering R) 
++ Phục vụ di động (catering R)  - sự kiện/tiệc đứng/catering service/sự kiện thể thao
 + Tự phục vụ (Vending R)
 **
 Phi lợi nhuận - nhà hàng nội bộ cho nv
