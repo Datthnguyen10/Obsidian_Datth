@@ -104,7 +104,13 @@ SLIDE
 
 - Nghiên cứu thị trường/(Cung cầu, Đối thủ cạnh tranh) - **lựa chọn vị trí(cốt lõi quan trọng nhất)** - lập KH bố trí lắp đặt máy móc thiết bị
 		NCTT - Nghiên cứu cung - khoanh vùng đối thủ mục tiêu, năng lực cạnh tranh
-			- 
+![[Pasted image 20250828091656.png]]
+***Đồ uống có cồn - đánh phân biện đẳng cấp của nhà hàng***
+**
+
+ĐTCT: cùng 1 mục tiêu giống mình: phân khúc khach hang, vị trí tương đồng, thứ hạng (CSVC- đa dạng sản phẩm,..), hình thức quản lý, mức giá,….🡪 Nc cầu của ĐTCT trước sau đó mới NC cung
+
+**
 		Bước 2: NC thị trường
 		- Khách của nhà hang: khách lẻ + khách đoàn (tour operator)
 			KDL 
