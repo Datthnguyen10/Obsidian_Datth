@@ -74,3 +74,20 @@ TÌM - lịch sử hình thành ngành Kinh doanh nhà hàng
 
 ---
 ## Chương II: Quản trị CSVC trong nhà hàng
+
+Theo mục đích kinh doanh
+
+Lợi nhuận - 4 loại - fullser
+	**
+Theo mức cung cấp dịch vụ
+
++ Quan trọng (Luxury, Fine Dining)
++ Có thực đơn hạn chế/ phục vụ nhanh
++ Bar (Tavern, cafeteria, snack bar)
++ Quán café
++ Phục vụ di động
++ Tự phục vụ
++ Có thức đơn đầy đủ/ kiểu gia đình
+
+**
+Phi lợi nhuận - nhà hàng nội bộ cho nv
