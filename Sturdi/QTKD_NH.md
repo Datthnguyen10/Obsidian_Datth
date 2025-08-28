@@ -118,3 +118,4 @@ SLIDE
 			Local people
 			Walk-in
 		🡪 Kinh doanh nhà hang trong KS là rất khó khan vì canhjt ranh khốc liệt vì KKDNH là bắt buộc
+Nghiên cứu thị trường MT
