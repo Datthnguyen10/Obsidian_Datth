@@ -36,6 +36,18 @@
             }
           },
           {
+            "id": "16978b7ff4826dfc",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.9.12"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.9.12"
+            }
+          },
+          {
             "id": "b04e99323bd0e130",
             "type": "leaf",
             "state": {
@@ -48,7 +60,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -207,7 +219,7 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "68c8f11ac1af1d94",
+  "active": "16978b7ff4826dfc",
   "lastOpenFiles": [
     "Sturdi/Destination Management.md",
     "Sturdi/MICE.md",
