@@ -24,4 +24,3 @@ B4 Người có thẩm quyền ra quyết định => thể chế hóa bằng m�
 
 Bài tập tình huống - Chương 2
 
-BTN - 
