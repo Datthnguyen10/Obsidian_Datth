@@ -35,7 +35,8 @@
               "title": "MICE"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -195,8 +196,9 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "b3becf76ebb49803",
+  "active": "16978b7ff4826dfc",
   "lastOpenFiles": [
+    "Sturdi/Du lịch có trách nhiệm.md",
     "Sturdi/MICE.md",
     "Sturdi/Quản lý.md",
     "Sturdi/Destination Management.md",
@@ -205,7 +207,6 @@
     "Untitled.md",
     "Pasted image 20250828085319.png",
     "Untitled.base",
-    "Sturdi/Du lịch có trách nhiệm.md",
     "Pasted image 20250818161942.png",
     "Pasted image 20250818161910.png",
     "Chuong 1 Tong quan.pdf",
