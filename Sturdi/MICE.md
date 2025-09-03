@@ -55,3 +55,13 @@ Here are the **six steps in event planning progression**:
     - **Evaluation**: Assess the event against its initial aims and objectives, determining what worked well and what didn't. This can involve surveys, questionnaires, and data analysis to evaluate team activities, event impacts, and stakeholder satisfaction.
     - **Debrief**: Conduct both immediate "hot debriefs" with on-site staff and later "cold debriefs" with key individuals to gather comprehensive feedback and insights.
     - **Reporting and Future Planning**: Analyze evaluation findings to produce reports demonstrating the event's **Return on Investment (ROI)** to clients and informing continuous improvement for future events.
+SMART Objectives + 5Es Objectives
+	**Educate**: This refers to incorporating training workshops or other program elements primarily intended to educate attendees.
+	• **Enlighten**: Event organizers might invite guest speakers to enlighten attendees about future issues and trends.
+	
+	• **Engage**: Motivational speakers or interactive activities can be used to engage attendees.
+	
+	• **Energize**: Icebreaker activities or other dynamic elements can be employed to energize participants.
+	
+	• **Entertain**: It is important to include time for social activities within the event program, allowing attendees to relax and enjoy themselves.
+
