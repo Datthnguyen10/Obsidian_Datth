@@ -119,3 +119,30 @@ SLIDE
 			Walk-in
 		🡪 Kinh doanh nhà hang trong KS là rất khó khan vì canhjt ranh khốc liệt vì KKDNH là bắt buộc
 Nghiên cứu thị trường MT
+
+
+1. **Phân loại theo Nhân khẩu học (Demographics):** Đây là phương pháp phân chia thị trường dựa trên các đặc điểm dân số của khách hàng. Các yếu tố cụ thể bao gồm:
+    
+    - **Độ tuổi và giới tính:** Nhu cầu và sở thích ăn uống có thể khác biệt đáng kể giữa các nhóm tuổi và giới tính khác nhau.
+    - **Thu nhập, nghề nghiệp và trình độ học vấn:** Các yếu tố này ảnh hưởng trực tiếp đến khả năng chi trả và mức độ yêu cầu về chất lượng dịch vụ của khách hàng.
+    - **Quy mô gia đình và các thế hệ trong gia đình:** Yếu tố này quan trọng đối với các nhà hàng hướng đến đối tượng gia đình.
+    - **Dân tộc, sắc tộc, tín ngưỡng, quốc tịch và địa vị xã hội:** Những yếu tố này tác động mạnh mẽ đến thói quen và khẩu vị ăn uống.
+2. **Phân loại theo Địa lý (Geographic):** Thị trường có thể được phân chia theo vị trí địa lý như vùng hoặc quốc gia. Yếu tố này giúp xác định các đặc trưng văn hóa ẩm thực riêng biệt. Ví dụ, khẩu vị của người miền Bắc Việt Nam hài hòa và thanh, người miền Trung thích vị mặn, cay, đắng, trong khi người miền Nam ưa vị ngọt.
+    
+3. **Phân loại theo Tâm lý (Psychographics):** Phương pháp này phân nhóm khách hàng dựa trên thái độ, sở thích và thói quen chi tiêu của họ. Một ví dụ từ Mỹ cho thấy 45% người lớn thích ra ngoài ăn nếu có tiền, trong đó nhóm tuổi 35-42 chiếm tỷ lệ cao nhất (52%).
+    
+4. **Phân loại theo Thói quen (Behavioral Habits):** Thị trường được phân đoạn dựa trên mức độ thường xuyên đi ăn nhà hàng của khách hàng:
+    
+    - **Non-prospects:** Những người không bao giờ thích đi ăn nhà hàng.
+    - **Prospects:** Những người có thể đi ăn nhà hàng.
+    - **Không thường xuyên:** 1-5 lần/tháng.
+    - **Khách quen:** 6-13 lần/tháng.
+    - **Khách thường xuyên:** Hơn 14 lần/tháng.
+5. **Phân loại theo Động cơ (Motivation):** Đây là cách phân loại dựa trên lý do chính khiến khách hàng tìm đến nhà hàng. Có năm nhóm động cơ chính đã được xác định:
+    
+    - **Khách đi ăn để thư giãn:** Họ muốn có thời gian vui vẻ, cảm giác được quan tâm và không quá coi trọng giá cả.
+    - **Khách muốn có bữa ăn ngon ở ngoài:** Họ muốn thưởng thức món ăn ngon, đặc biệt là các món ưa thích với giá cả phải chăng.
+    - **Khách ăn theo sở thích:** Nhóm này thích tìm kiếm món ngon, món lạ hoặc đặc sản để thay đổi khẩu vị.
+    - **Khách ăn để giải khuây:** Động cơ của họ xuất phát từ nhịp sống sôi động, muốn tìm sự cân bằng giữa công việc và cuộc sống gia đình.
+    - **Khách không cầu kỳ:** Họ đề cao sự tiện lợi, nhanh chóng, tốc độ phục vụ và vị trí thuận tiện của nhà hàng.
+
