@@ -29,6 +29,7 @@ XÁC ĐỊNH VẤN ĐỀ - ĐƯA RA NGUYÊN NHÂN CỐT LÕI (không đề cập
 Chưa xác định vđề cốt lõi
 ? ĐƯA RA SMART ĐỂ ĐO LƯỜNG TRƯỚC KHI ĐƯA RA PHƯƠNG ÁN
 
+
 Chưa lượng hóa và cách trừ điểm, chấm điểm PA
 Chi phí PA 4 bằng PA 1 
 
@@ -40,3 +41,7 @@ thuộc quyền sở hữu cua rBitexco - mqh với JW Marriott
 Ptich SWOT PESTEL đưa ra với mục đích, có hỗ trợ gì trong quá trình đưa ra PA
 PA - đưa ra phương án về phía khách sạn - trong khi JW thuộc chủ đầu tư - 
 PEST SWOT(tổng hợp mạnh yếu bên ngoài và bên trong) - phân tích sai  
+
+
+R - tính khả thi với năng lượng bên trong 
+- và tính khả thi trong môi trường bên ngoài
