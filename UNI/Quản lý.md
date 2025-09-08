@@ -24,3 +24,19 @@ B4 Người có thẩm quyền ra quyết định => thể chế hóa bằng m�
 
 Bài tập tình huống - Chương 2
 
+
+XÁC ĐỊNH VẤN ĐỀ - ĐƯA RA NGUYÊN NHÂN CỐT LÕI (không đề cập đến)
+Chưa xác định vđề cốt lõi
+? ĐƯA RA SMART ĐỂ ĐO LƯỜNG TRƯỚC KHI ĐƯA RA PHƯƠNG ÁN
+
+Chưa lượng hóa và cách trừ điểm, chấm điểm PA
+Chi phí PA 4 bằng PA 1 
+
+Phân loại phương án, ảnh hưởng của phương án đối với nhau 
+
+PA B C, đưa ra không đề cập đến 
+thuộc quyền sở hữu cua rBitexco - mqh với JW Marriott
+
+Ptich SWOT PESTEL đưa ra với mục đích, có hỗ trợ gì trong quá trình đưa ra PA
+PA - đưa ra phương án về phía khách sạn - trong khi JW thuộc chủ đầu tư - 
+PEST SWOT(tổng hợp mạnh yếu bên ngoài và bên trong) - phân tích sai  
