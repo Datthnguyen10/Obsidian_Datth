@@ -44,4 +44,18 @@ PEST SWOT(tổng hợp mạnh yếu bên ngoài và bên trong) - phân tích sa
 
 
 R - tính khả thi với năng lượng bên trong 
-- và tính khả thi trong môi trường bên ngoài
+- và tính khả thi trong môi trường bên ngoài\
+
+CĐT Bitexco  - JW Marriot quản lý dịch vụ 
+Vấn đề pháp lý thuộc bitexco - không thuộc phạm trù JW 
+XÁC ĐỊNH LẠI CHỦ THỂ LÀ SAI PHẠM CỦA BITEXCO CHỊU TRÁCH NHIỆM PHÁP LÝ
+
+Xem lại vấn đề nguyên nhân
+nguyen nhan 1 - do nhan vien biết vẫn làm hay thiếu thông tin về luật 
+nguyên nhân 2 - do 
+Áp lực kinh tế cạnh tranh - vi phạm do quá 
+NN trọng tâm về SOP dữ liệu - GP chuẩn hóa lại quy trình nhạn thông tin từ đâu, báo cáo lên cấp nào, ai là người giải quyết 
+
+Phương án - mỗi nguyên nhân có giải pháp 
+Đổi lãnh đạo 
+Phương án 3 lớp 
