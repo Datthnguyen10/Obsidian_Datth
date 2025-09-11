@@ -145,4 +145,6 @@ Nghiên cứu thị trường MT
     - **Khách ăn theo sở thích:** Nhóm này thích tìm kiếm món ngon, món lạ hoặc đặc sản để thay đổi khẩu vị.
     - **Khách ăn để giải khuây:** Động cơ của họ xuất phát từ nhịp sống sôi động, muốn tìm sự cân bằng giữa công việc và cuộc sống gia đình.
     - **Khách không cầu kỳ:** Họ đề cao sự tiện lợi, nhanh chóng, tốc độ phục vụ và vị trí thuận tiện của nhà hàng.
+![[Pasted image 20250911071640.png]]
 
+![[Pasted image 20250911071655.png]]

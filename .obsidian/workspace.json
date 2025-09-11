@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "UNI/Destination Management.md",
+                "file": "UNI/QTKD_NH.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Destination Management"
+              "title": "QTKD_NH"
             }
           }
         ]
@@ -78,7 +78,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "eadebd7c45978599",
@@ -182,12 +183,14 @@
   },
   "active": "b3becf76ebb49803",
   "lastOpenFiles": [
+    "Pasted image 20250911071655.png",
+    "Pasted image 20250911071640.png",
+    "UNI/Destination Management.md",
     "UNI/Quản lý.md",
     "Sturdi/Quản lý.md",
     "UNI/QTKD_NH.md",
     "UNI/MICE.md",
     "UNI/Du lịch có trách nhiệm.md",
-    "UNI/Destination Management.md",
     "UNI",
     "PREPOST_PRODUCTION note/Treatments writing.md",
     "PREPOST_PRODUCTION note/Justin Võ, Cullen Kelly.md",
@@ -216,7 +219,6 @@
     "Untitled 1/ẢNH/Pasted image 20250601164312.png",
     "Untitled 1/ẢNH/Pasted image 20250601161607.png",
     "Untitled 1/ẢNH/Pasted image 20250601161616.png",
-    "Untitled 1/ẢNH/Pasted image 20250601161806.png",
     "Untitled 1/ẢNH",
     "Untitled 1/Weekly Review/Goalll AcaraMESSII.md",
     "Untitled 1/KINH TÀI",
@@ -228,7 +230,6 @@
     "Untitled 1/Personal",
     "Untitled.canvas",
     "2025-05-02.md",
-    "Colorgrading/Treatments writing.md",
     "Untitled 1.canvas"
   ]
 }
