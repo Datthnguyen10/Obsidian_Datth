@@ -152,3 +152,13 @@ HSSDCN = Bình quân khách pvu ở 1 chỗ ngồi
 Tổng số lượt chỗ pvu = Tổng khách vào
 
 So sánh 2 hệ số
+
+
+Các nhân tố tác động đến thói quen ăn uống và khẩu vị dân tộc (khẩu vị ăn uống chung của 1 nhóm người có đk tương đồng) của các nhóm khách khác nhau ntn - 
+tại sao?
+áp dụng vào kinh doanh ăn uống ntn? ví dụ và từng trường hợp 
+Vị trí địa lý 
+Thười tiết khí hậu 
+ Phong tục tập quán 
+ tín ngưỡng
+ độ tuổi giưới tính
