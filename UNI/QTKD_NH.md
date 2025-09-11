@@ -149,3 +149,6 @@ Nghiên cứu thị trường MT
 
 ![[Pasted image 20250911071655.png]]
 HSSDCN = Bình quân khách pvu ở 1 chỗ ngồi 
+Tổng số lượt chỗ pvu = Tổng khách vào
+
+So sánh 2 hệ số
