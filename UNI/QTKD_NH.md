@@ -148,3 +148,4 @@ Nghiên cứu thị trường MT
 ![[Pasted image 20250911071640.png]]
 
 ![[Pasted image 20250911071655.png]]
+HSSDCN = Bình quân khách pvu ở 1 chỗ ngồi 
