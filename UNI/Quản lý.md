@@ -24,8 +24,12 @@ B4 Người có thẩm quyền ra quyết định => thể chế hóa bằng m�
 
 Bài tập tình huống - Chương 2
 
-5 Yếu tố cạnh tranh
+5 Yếu tố cạnh tranh + PEST + chuỗi giá trị
 ###### SWOT - cuối cùng
+	SW - chuỗi giá trị 
+	OT - 5 yếu tố cạnh tranh + PEST 
+	Điểm mạnh điểm yếu sau khi phân tích các yêu tố môi trường
+
 
 XÁC ĐỊNH VẤN ĐỀ - ĐƯA RA NGUYÊN NHÂN CỐT LÕI (không đề cập đến)
 Chưa xác định vđề cốt lõi
