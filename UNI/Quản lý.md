@@ -24,7 +24,7 @@ B4 Người có thẩm quyền ra quyết định => thể chế hóa bằng m�
 
 Bài tập tình huống - Chương 2
 
-
+5 Yếu tố cạnh tranh
 
 XÁC ĐỊNH VẤN ĐỀ - ĐƯA RA NGUYÊN NHÂN CỐT LÕI (không đề cập đến)
 Chưa xác định vđề cốt lõi
