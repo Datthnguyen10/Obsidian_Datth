@@ -92,7 +92,7 @@ Lợi nhuận - 4 loại
 	Theo đồ uống
 	Theo chủ đề
 Phi lợi nhuận - nhà hàng nội bộ cho nv
-
+: ■ Chain or independent (indy) and franchise restaurants: McDonald’s, Union Square Cafe, or KFC ■ Quick service (QSR), sandwich: Burgers, chicken, and so on; convenience store; pasta; pizza ■ Fast casual: Panera Bread, Atlanta Bread Company, Au Bon Pain, and so on ■ Family: Bob Evans, Perkins, Friendly’s, Steak ’n Shake, Waffle House ■ Casual: Applebee’s, Hard Rock Cafe, Chili’s, T.G.I. Friday’s ■ Fine dining: Charlie Trotter’s, Morton’s The Steakhouse, Fleming’s, The Palm, Four Seasons ■ Other: Steakhouses, seafood, ethnic, dinner houses, celebrity, and so on
 Turnover rates, time of eating, services per seats - vending -> luxury
 ## 2.Đầu tư Mua lại
 ![[Pasted image 20250828085319.png]]
