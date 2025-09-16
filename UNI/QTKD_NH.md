@@ -5,7 +5,6 @@ Hàng hóa
 	 - bản chất thỏa mãn như cầu
 **TÍnh chất sản phẩm nhà hàng**
 	Vô hình🡪 ko đo lường, cân đo
-	
 	S=P-E ( Hệ hống TCCLDV)
 	PV NC ăn uống tại chỗ
 	CLDV phụ thuốc vào con ng ( cả 2 phía- khách- nhà hang)
