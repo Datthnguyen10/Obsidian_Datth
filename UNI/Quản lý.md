@@ -11,7 +11,7 @@
 “Một ngày trong cuộc sống của nhà Quản lý công” Trang 76 – Giáo trình Quản lý học Trả lời câu hỏi tại trang 80
 
 
-Chương 2 - Quyết định quản lý
+## Chương 2 - Quyết định quản lý
 1.1. Khái niệm quyết định quản lý • Quyết định quản lý là phương án hợp lý nhất trong các phương án có thể để giải quyết một vấn đề đã chín muồi nhằm đạt được những mục tiêu đặt ra trong điều kiện môi trường luôn biến động của hệ thống.
 
 Đặc điểm 
@@ -23,6 +23,12 @@ CBA - loi ich - chi phi
 B4 Người có thẩm quyền ra quyết định => thể chế hóa bằng một văn bả
 
 Bài tập tình huống - Chương 2
+
+5 Yếu tố cạnh tranh + PEST + chuỗi giá trị
+###### SWOT - cuối cùng
+	SW - chuỗi giá trị 
+	OT - 5 yếu tố cạnh tranh + PEST 
+	Điểm mạnh điểm yếu sau khi phân tích các yêu tố môi trường
 
 
 XÁC ĐỊNH VẤN ĐỀ - ĐƯA RA NGUYÊN NHÂN CỐT LÕI (không đề cập đến)
