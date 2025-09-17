@@ -117,8 +117,6 @@ SLIDE
 			Walk-in
 		🡪 Kinh doanh nhà hang trong KS là rất khó khan vì canhjt ranh khốc liệt vì KKDNH là bắt buộc
 Nghiên cứu thị trường MT
-
-
 1. **Phân loại theo Nhân khẩu học (Demographics):** Đây là phương pháp phân chia thị trường dựa trên các đặc điểm dân số của khách hàng. Các yếu tố cụ thể bao gồm:
     
     - **Độ tuổi và giới tính:** Nhu cầu và sở thích ăn uống có thể khác biệt đáng kể giữa các nhóm tuổi và giới tính khác nhau.
