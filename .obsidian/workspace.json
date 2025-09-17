@@ -78,8 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "eadebd7c45978599",
@@ -183,14 +182,14 @@
   },
   "active": "b3becf76ebb49803",
   "lastOpenFiles": [
+    "UNI/MICE.md",
+    "UNI/QTKD_NH.md",
     "UNI/Destination Management.md",
     "UNI/Quản lý.md",
     "UNI/Du lịch có trách nhiệm.md",
-    "UNI/QTKD_NH.md",
     "Pasted image 20250911071655.png",
     "Pasted image 20250911071640.png",
     "Sturdi/Quản lý.md",
-    "UNI/MICE.md",
     "UNI",
     "PREPOST_PRODUCTION note/Treatments writing.md",
     "PREPOST_PRODUCTION note/Justin Võ, Cullen Kelly.md",
