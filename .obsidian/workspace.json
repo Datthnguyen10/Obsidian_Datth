@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "UNI/QTKD_NH.md",
+                "file": "UNI/Destination Management.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "QTKD_NH"
+              "title": "Destination Management"
             }
           }
         ]
@@ -182,8 +182,8 @@
   },
   "active": "b3becf76ebb49803",
   "lastOpenFiles": [
-    "UNI/MICE.md",
     "UNI/QTKD_NH.md",
+    "UNI/MICE.md",
     "UNI/Destination Management.md",
     "UNI/Quản lý.md",
     "UNI/Du lịch có trách nhiệm.md",
