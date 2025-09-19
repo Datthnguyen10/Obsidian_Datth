@@ -6,3 +6,9 @@ Chaper STP
 
 Core value
 	Vietnam - 
+
+Product dev
+	 DMO - cần làm vơi corp thế nào 
+	 Cần hoạt động gì 
+	 Tại sao Destination lại phù hợp với product này
+Field trip 
