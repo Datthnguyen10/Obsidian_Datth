@@ -4,6 +4,8 @@ Chaper STP
 	Phân biệt USP UEP - chọn 2 example cho điểm đến 
 	Phân tích bên trong Targeting - USP UEP - branding positioning 
 
+Vai trò của stakeholder/ DMO
+
 Core value
 	Vietnam - 
 
