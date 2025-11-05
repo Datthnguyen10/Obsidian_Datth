@@ -20,8 +20,21 @@
               "icon": "lucide-file",
               "title": "Destination Management"
             }
+          },
+          {
+            "id": "1d4d1030a6079b66",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.9.14"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.9.14"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -180,8 +193,9 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "b3becf76ebb49803",
+  "active": "1d4d1030a6079b66",
   "lastOpenFiles": [
+    "PREPOST_PRODUCTION note/EQ Guide.md",
     "UNI/QTKD_NH.md",
     "UNI/MICE.md",
     "UNI/Destination Management.md",
