@@ -65,3 +65,8 @@ Here are the **six steps in event planning progression**:
 	
 	• **Entertain**: It is important to include time for social activities within the event program, allowing attendees to relax and enjoy themselves.
 
+
+MICE EXPO +VITM +Chào tân 2025
+Hãy nêu ví dụ các bên liên quan
+Các steps to organize
+
