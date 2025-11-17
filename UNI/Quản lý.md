@@ -70,3 +70,7 @@ Phương án 3 lớp
 là quá trình giám sát, đo lường, đánh giá và điều chỉnh hoạt động nhằm đảm bảo sự thực hiện theo kế hoạch.
 Vai trò - theo sát đối phó ngăn chặn 
 Trước trong sau - dự báo 
+2. Bản chất của kiểm soát 2.1. Kiểm soát là hệ thống phản hồi về kết quả của các hoạt động 2.2. Kiểm soát là hệ thống phản hồi dự báo
+3. Đặc điểm của kiểm soát - Là hoạt động mang tính quyền lực - Là hoạt động có tính mục đích - Là hoạt động gắn với một chủ thể nhất định (ai kiểm soát ai ?) - Là hoạt động gắn với một đối tượng cụ thể (kiểm soát ai/kiểm soát cái gì ?)
+4. Nguyên tắc của kiểm soát a. Kiểm soát khu vực hoạt động thiết yếu và điểm kiểm soát thiết yếu b. Tuân thủ pháp luật c. Chính xác, khách quan d. Công khai minh bạch e. Mang tính đồng bộ f. Hiệu quả
+II. Hệ thống kiểm soát
