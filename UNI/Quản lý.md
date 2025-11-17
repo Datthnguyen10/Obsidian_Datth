@@ -75,7 +75,9 @@ Trước trong sau - dự báo
 4. Nguyên tắc của kiểm soát a. Kiểm soát khu vực hoạt động thiết yếu và điểm kiểm soát thiết yếu b. Tuân thủ pháp luật c. Chính xác, khách quan d. Công khai minh bạch e. Mang tính đồng bộ f. Hiệu quả
 II. Hệ thống kiểm soát
 	1. Chủ thể
-		1. Bên ngoài 
+		1. Bên ngoài (NN - tổ chúc)
+		2. Bên trong
 	2. PP 
+		1. 
 	3. Công cụ kỹ thuật 
 	4. QUy trình
