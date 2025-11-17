@@ -83,3 +83,4 @@ II. Hệ thống kiểm soát
 		1. 
 	3. Công cụ kỹ thuật 
 	4. QUy trình
+	![[Pasted image 20251117104649.png]]
