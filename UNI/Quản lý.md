@@ -66,4 +66,4 @@ Phương án - mỗi nguyên nhân có giải pháp
 Đổi lãnh đạo 
 Phương án 3 lớp 
 
-### CHƯƠNG 7
+### CHƯƠNG 7 KIỂM SOÁT
