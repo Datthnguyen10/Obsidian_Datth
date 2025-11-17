@@ -71,6 +71,8 @@ là quá trình giám sát, đo lường, đánh giá và điều chỉnh hoạt
 Vai trò - theo sát đối phó ngăn chặn 
 Trước trong sau - dự báo 
 2. Bản chất của kiểm soát 2.1. Kiểm soát là hệ thống phản hồi về kết quả của các hoạt động 2.2. Kiểm soát là hệ thống phản hồi dự báo
+	1. Hệ thống phản hồi dự báo à giám sát đầu vào của hệ thống và quá trình thực hiện để khẳng định xem những đầu vào và cả quá trình đó có đảm bảo cho hệ thống thực hiện kế hoạch hay không. Nếu không thì đầu vào hoặc quá trình trong hệ thống sẽ được thay đổi để thu được kết quả mong muốn.
+	2. ƯU: Ngăn ngừa được các vấn đề có thể gây khó khăn trước khi nó xảy ra. NHƯỢC: Đòi hỏi phải có nhiều thông tin và thời gian để xử lý. Việc thu thập thông tin về đầu vào và cả quá trình hoạt động cũng như xác định một cách đều đặn ảnh hưởng của chúng lên kết quả KH là một vấn đề rất khó khăn.
 3. Đặc điểm của kiểm soát - Là hoạt động mang tính quyền lực - Là hoạt động có tính mục đích - Là hoạt động gắn với một chủ thể nhất định (ai kiểm soát ai ?) - Là hoạt động gắn với một đối tượng cụ thể (kiểm soát ai/kiểm soát cái gì ?)
 4. Nguyên tắc của kiểm soát a. Kiểm soát khu vực hoạt động thiết yếu và điểm kiểm soát thiết yếu b. Tuân thủ pháp luật c. Chính xác, khách quan d. Công khai minh bạch e. Mang tính đồng bộ f. Hiệu quả
 II. Hệ thống kiểm soát
