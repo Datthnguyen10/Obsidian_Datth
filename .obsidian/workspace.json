@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "UNI/MICE.md",
+                "file": "UNI/Quản lý.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "MICE"
+              "title": "Quản lý"
             }
           }
         ],
@@ -197,9 +197,9 @@
   },
   "active": "1d4d1030a6079b66",
   "lastOpenFiles": [
+    "UNI/MICE.md",
     "PREPOST_PRODUCTION note/EQ Guide.md",
     "UNI/QTKD_NH.md",
-    "UNI/MICE.md",
     "UNI/Destination Management.md",
     "UNI/Quản lý.md",
     "UNI/Du lịch có trách nhiệm.md",

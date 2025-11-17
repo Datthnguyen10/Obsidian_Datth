@@ -65,3 +65,5 @@ NN trọng tâm về SOP dữ liệu - GP chuẩn hóa lại quy trình nhạn t
 Phương án - mỗi nguyên nhân có giải pháp 
 Đổi lãnh đạo 
 Phương án 3 lớp 
+
+### CHƯƠNG 7
