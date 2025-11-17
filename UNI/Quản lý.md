@@ -67,3 +67,6 @@ Phương án - mỗi nguyên nhân có giải pháp
 Phương án 3 lớp 
 
 ### CHƯƠNG 7 KIỂM SOÁT
+là quá trình giám sát, đo lường, đánh giá và điều chỉnh hoạt động nhằm đảm bảo sự thực hiện theo kế hoạch.
+Vai trò - theo sát đối phó ngăn chặn 
+Trước trong sau - dự báo 
