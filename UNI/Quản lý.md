@@ -74,3 +74,8 @@ Trước trong sau - dự báo
 3. Đặc điểm của kiểm soát - Là hoạt động mang tính quyền lực - Là hoạt động có tính mục đích - Là hoạt động gắn với một chủ thể nhất định (ai kiểm soát ai ?) - Là hoạt động gắn với một đối tượng cụ thể (kiểm soát ai/kiểm soát cái gì ?)
 4. Nguyên tắc của kiểm soát a. Kiểm soát khu vực hoạt động thiết yếu và điểm kiểm soát thiết yếu b. Tuân thủ pháp luật c. Chính xác, khách quan d. Công khai minh bạch e. Mang tính đồng bộ f. Hiệu quả
 II. Hệ thống kiểm soát
+	1. Chủ thể
+		1. Bên ngoài 
+	2. PP 
+	3. Công cụ kỹ thuật 
+	4. QUy trình
