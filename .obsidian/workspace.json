@@ -34,9 +34,21 @@
               "icon": "lucide-file",
               "title": "Quản lý"
             }
+          },
+          {
+            "id": "383ce0231a6aef56",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.10.3"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.10.3"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -196,7 +208,7 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "1d4d1030a6079b66",
+  "active": "383ce0231a6aef56",
   "lastOpenFiles": [
     "Pasted image 20251117104649.png",
     "UNI/MICE.md",
