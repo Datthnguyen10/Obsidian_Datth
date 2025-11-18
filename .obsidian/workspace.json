@@ -39,12 +39,14 @@
             "id": "383ce0231a6aef56",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
+              "type": "markdown",
               "state": {
-                "currentVersion": "1.10.3"
+                "file": "UNI/MICE.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.10.3"
+              "icon": "lucide-file",
+              "title": "MICE"
             }
           }
         ],
@@ -105,8 +107,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "eadebd7c45978599",
@@ -210,15 +211,22 @@
   },
   "active": "383ce0231a6aef56",
   "lastOpenFiles": [
-    "Pasted image 20251117104649.png",
+    "UNI/Du lịch có trách nhiệm.md",
+    "UNI/Destination Management.md",
+    "Untitled 1/KINH TÀI/KINH TẾ.md",
+    "Untitled 1/Personal/NOTE brainstorm.md",
+    "Untitled 1/ẢNH/Chuong 1 Tong quan.pdf",
+    "Untitled 1/ẢNH/Pasted image 20251117104649.png",
+    "Untitled.md",
+    "Untitled 1/ẢNH/Pasted image 20250911071655.png",
+    "Untitled 1/ẢNH/Pasted image 20250818161910.png",
+    "Untitled 1/ẢNH/Pasted image 20250818161942.png",
+    "Untitled 1/Weekly Review/Goalll AcaraMESSII.md",
     "UNI/MICE.md",
     "PREPOST_PRODUCTION note/EQ Guide.md",
     "UNI/QTKD_NH.md",
-    "UNI/Destination Management.md",
     "UNI/Quản lý.md",
-    "UNI/Du lịch có trách nhiệm.md",
-    "Pasted image 20250911071655.png",
-    "Pasted image 20250911071640.png",
+    "Untitled 1/ẢNH/Pasted image 20250911071640.png",
     "Sturdi/Quản lý.md",
     "UNI",
     "PREPOST_PRODUCTION note/Treatments writing.md",
@@ -228,27 +236,19 @@
     "Sturdi/QTKD_NH.md",
     "Sturdi/MICE.md",
     "Sturdi/Du lịch có trách nhiệm.md",
-    "Pasted image 20250828091656.png",
-    "Untitled.md",
-    "Pasted image 20250828085319.png",
+    "Untitled 1/ẢNH/Pasted image 20250828091656.png",
+    "Untitled 1/ẢNH/Pasted image 20250828085319.png",
     "Untitled.base",
-    "Pasted image 20250818161942.png",
-    "Pasted image 20250818161910.png",
-    "Chuong 1 Tong quan.pdf",
-    "Untitled 1/KINH TÀI/KINH TẾ.md",
     "AI Research.md",
     "Untitled 1",
     "Untitled 1/ẢNH/Pasted image 20250626095044.png",
     "Sturdi",
-    "Untitled 1/Personal/NOTE brainstorm.md",
     "Weekly Review/May_WEEK3.md",
     "Weekly Review/Note - Braindump.md",
     "Personal/NOTE VFX_01.06.25.md",
     "Untitled 1/ẢNH/Pasted image 20250601164034.png",
     "Untitled 1/ẢNH/Pasted image 20250601164312.png",
-    "Untitled 1/ẢNH/Pasted image 20250601161607.png",
     "Untitled 1/ẢNH",
-    "Untitled 1/Weekly Review/Goalll AcaraMESSII.md",
     "Untitled 1/KINH TÀI",
     "Personal/MỤC TIÊU.md",
     "Colorgrading/Justin Võ, Cullen Kelly.md",

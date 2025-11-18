@@ -1,5 +1,4 @@
 ### Chapter1: Overview
-
 ---
 
 ### Chapter2:Key players
@@ -68,5 +67,5 @@ Here are the **six steps in event planning progression**:
 
 MICE EXPO +VITM +Chào tân 2025
 Hãy nêu ví dụ các bên liên quan
-Các steps to organize\
+Các steps to organize
 
