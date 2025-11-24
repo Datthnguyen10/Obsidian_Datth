@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "UNI/MICE.md",
+                "file": "UNI/QTKD_NH.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "MICE"
+              "title": "QTKD_NH"
             }
           }
         ],
@@ -107,7 +107,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "eadebd7c45978599",
@@ -211,6 +212,7 @@
   },
   "active": "383ce0231a6aef56",
   "lastOpenFiles": [
+    "UNI/MICE.md",
     "UNI/Du lịch có trách nhiệm.md",
     "UNI/Destination Management.md",
     "Untitled 1/KINH TÀI/KINH TẾ.md",
@@ -222,7 +224,6 @@
     "Untitled 1/ẢNH/Pasted image 20250818161910.png",
     "Untitled 1/ẢNH/Pasted image 20250818161942.png",
     "Untitled 1/Weekly Review/Goalll AcaraMESSII.md",
-    "UNI/MICE.md",
     "PREPOST_PRODUCTION note/EQ Guide.md",
     "UNI/QTKD_NH.md",
     "UNI/Quản lý.md",

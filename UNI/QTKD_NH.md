@@ -10,8 +10,7 @@ Hàng hóa
 	CLDV phụ thuốc vào con ng ( cả 2 phía- khách- nhà hang)
 	Cao cấp- thỏa mãn nc ăn uống thiết yếu và cao cấp cỉa KDL tại điêm đến và tại chỗ
 	
-	Hưởng thụ- tính personalized
-	
+	Hưởng thụ- tính personalized 
 	Dễ hỏng: ví dụ : mất điện ( yếu tố ngoài khác) 🡪 ko thể lwuu trũ🡪 thách thức lớn
 
 
