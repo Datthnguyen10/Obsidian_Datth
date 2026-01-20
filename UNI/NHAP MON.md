@@ -9,6 +9,7 @@ Nhu cầu lưu trú ít nhất 24h
 - Địa phương 
 - Tham quan (prob <24h)
 Nhu cầu của KDL
-- 
+	Nhu cầu thứ yếu 
+	Đặc điểm tiêu dùng
 *->Target Cus (Thời gian lưu trú, chi trả,...)*
 
