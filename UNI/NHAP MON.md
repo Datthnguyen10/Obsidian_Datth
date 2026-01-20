@@ -23,9 +23,13 @@ quản lý - nv
 ##### 2. SẢN PHẨM Ks
 
 > (gtr) Sản phẩm khách sạn là tất cả những dịch vụ và hàng hóa mà khách sạn cung cấp nhằm đáp ứng nhu cầu của khách hàng 
-> kể từ khi họ liên hje với khách sạn lần đầu để dăng ký buồng cho tới khi tiêu dùng xong và rời khỏi khách sạn
+> kể từ khi họ liên hệ với khách sạn lần đầu để dăng ký buồng cho tới khi tiêu dùng xong và rời khỏi khách sạn
 
 
-kết quả đầu ra cuối cùng - bán cho khách
+kết quả đầu ra cuối cùng - bán cho khách - pvu nhu cau - profit
 
+Tiêu chí phân loại 
+- HÌnh thức tồn tại 
+	- vật chất (hàng hóa)
+	
 
