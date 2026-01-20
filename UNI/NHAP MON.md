@@ -11,7 +11,14 @@ quản lý - nv
 - Du lịch - Nhu cầu thứ yếu 
 	*Slg chuyến = tiêu chuẩn mức sống
 	thời gian nhàn rỗi ~ kcach chuyến đi ~ chi phí
-		*-> Đặc điểm tiêu dùng TC
-- 
-*->Target Cus (Thời gian lưu trú, chi trả,...)*
+- Phân biệt nhu cầu DL và nhu cầu khác (ktdl)
+	- Đặc biệt 
+	- cao cấp
+	- đồng bộ
+	- tổng hợp
+
+*-> Đặc điểm tiêu dùng TC
+->Target Cus (Thời gian lưu trú, chi trả,...)*
+
+##### 2. SẢN PHẨM Ks
 
