@@ -32,6 +32,7 @@ kết quả đầu ra cuối cùng - bán cho khách - pvu nhu cau - profit
 - HÌnh thức tồn tại của sản phẩm cấu thành
 	- vật chất (hàng hóa) - *sản xuất trước tiêu dùng sau + trao đổi sở hữu sau mua bán
 		- đồ ăn thức uống
-		
+		- souvenir
+		- tiêu dùng thông thường
 	dịch vụ 
 
