@@ -1,15 +1,14 @@
 Owner vs manager
 kinh doanh - customer
 quản lý - nv
-***Khái niệm 
-1. *Khách hàng của DNKS (CSLT nói chung)
-Nhu cầu lưu trú ít nhất 24h
-- **K Du lịch - TC** 
-	- Rời nơi cư trú thường xuyên .... (gtr)
+#### ***I.Khái niệm 
+#### 1. Khách hàng của DNKS (CSLT nói chung)
+		Nhu cầu lưu trú ít nhất 24h
+- **K Du lịch - TC** (Rời nơi cư trú thường xuyên .... (gtr))
 - Địa phương 
 - Tham quan (prob <24h)
-Nhu cầu của KDL
-	Nhu cầu thứ yếu 
-	Đặc điểm tiêu dùng
+##### Nhu cầu của KDL
+Du lịch - Nhu cầu thứ yếu 
+		*-> Đặc điểm tiêu dùng
 *->Target Cus (Thời gian lưu trú, chi trả,...)*
 
