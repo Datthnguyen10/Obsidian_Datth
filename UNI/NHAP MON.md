@@ -4,8 +4,11 @@ quản lý - nv
 ***Khái niệm 
 1. *Khách hàng của DNKS (CSLT nói chung)
 Nhu cầu lưu trú ít nhất 24h
-- K Du lịch - TC 
+- **K Du lịch - TC** 
+	- Rời nơi cư trú thường xuyên .... (gtr)
 - Địa phương 
 - Tham quan (prob <24h)
+Nhu cầu của KDL
+- 
 *->Target Cus (Thời gian lưu trú, chi trả,...)*
 
