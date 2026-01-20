@@ -8,33 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "383ce0231a6aef56",
+            "id": "f9f89165c0f94cd1",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "UNI/Quản lý.md",
+                "file": "UNI/NHAP MON.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Quản lý"
-            }
-          },
-          {
-            "id": "bb6b786f5c6075cb",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.10.6"
-              },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.10.6"
+              "title": "NHAP MON"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -194,8 +181,10 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "bb6b786f5c6075cb",
+  "active": "f9f89165c0f94cd1",
   "lastOpenFiles": [
+    "Untitled.base",
+    "UNI/NHAP MON.md",
     "UNI/QTKD_NH.md",
     "UNI/MICE.md",
     "UNI/Du lịch có trách nhiệm.md",
@@ -204,7 +193,6 @@
     "Untitled 1/Personal/NOTE brainstorm.md",
     "Untitled 1/ẢNH/Chuong 1 Tong quan.pdf",
     "Untitled 1/ẢNH/Pasted image 20251117104649.png",
-    "Untitled.md",
     "Untitled 1/ẢNH/Pasted image 20250911071655.png",
     "Untitled 1/ẢNH/Pasted image 20250818161910.png",
     "Untitled 1/ẢNH/Pasted image 20250818161942.png",
@@ -223,7 +211,6 @@
     "Sturdi/Du lịch có trách nhiệm.md",
     "Untitled 1/ẢNH/Pasted image 20250828091656.png",
     "Untitled 1/ẢNH/Pasted image 20250828085319.png",
-    "Untitled.base",
     "AI Research.md",
     "Untitled 1",
     "Untitled 1/ẢNH/Pasted image 20250626095044.png",
