@@ -20,8 +20,21 @@
               "icon": "lucide-file",
               "title": "NHAP MON"
             }
+          },
+          {
+            "id": "5e162dcd4dcbe33a",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.11.4"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.11.4"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -181,7 +194,7 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "f9f89165c0f94cd1",
+  "active": "5e162dcd4dcbe33a",
   "lastOpenFiles": [
     "Untitled.base",
     "UNI/NHAP MON.md",
