@@ -33,8 +33,7 @@
               "title": "Release Notes 1.11.4"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -194,7 +193,7 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "5e162dcd4dcbe33a",
+  "active": "f9f89165c0f94cd1",
   "lastOpenFiles": [
     "Untitled.base",
     "UNI/NHAP MON.md",
