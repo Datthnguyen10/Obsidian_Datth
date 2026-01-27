@@ -19,7 +19,7 @@ Phân loại
 	- tổng hợp
 
 *-> Đặc điểm tiêu dùng TC
-->Target Cus (Thời gian lưu trú, chi trả,...)*
+->Target Cus (Thời gian lưu trú, khả năng chi trả,...)*
 
 ##### 2. SẢN PHẨM Ks
 
