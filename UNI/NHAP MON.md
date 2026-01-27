@@ -1,6 +1,6 @@
 Owner vs manager
 kinh doanh - customer
-quản lý - nv
+quản lý - nv - internal mkt
 #### ***I.Khái niệm 
 #### 1. Khách hàng của DNKS (CSLT nói chung)
 		Nhu cầu lưu trú ít nhất 24h
