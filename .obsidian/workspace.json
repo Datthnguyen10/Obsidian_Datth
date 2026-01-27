@@ -20,18 +20,6 @@
               "icon": "lucide-file",
               "title": "NHAP MON"
             }
-          },
-          {
-            "id": "5e162dcd4dcbe33a",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.11.4"
-              },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.11.4"
-            }
           }
         ]
       }
