@@ -35,5 +35,5 @@ kết quả đầu ra cuối cùng - bán cho khách - pvu nhu cau - profit
 		- đồ ăn thức uống 
 		- souvenir
 		- tiêu dùng thông thường - amenities v facilities
-	dịch vụ 
-
+	- dịch vụ 
+	()
