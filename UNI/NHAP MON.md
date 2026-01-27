@@ -50,6 +50,6 @@ kết quả đầu ra cuối cùng - bán cho khách - pvu nhu cau - profit
 
 | VC                                                              | DV                                                                             |     |
 | --------------------------------------------------------------- | ------------------------------------------------------------------------------ | --- |
-| *sản xuất trước tiêu dùng sau + **trao đổi sở hữu** sau mua bán | cần tiêu chí để đấnh giá (quetstionaire)                                       |     |
+| *sản xuất trước tiêu dùng sau + **trao đổi sở hữu** sau mua bán | cần tiêu chí để đấnh giá (sự thỏa mãn (quetstionaire)                          |     |
 |                                                                 | feedback = phụ thuộc khách quan chủ quan mỗi ng + kỳ vọng(cus) + mục tiêu(cus) |     |
 |                                                                 |                                                                                |     |
