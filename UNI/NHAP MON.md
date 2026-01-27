@@ -34,6 +34,6 @@ kết quả đầu ra cuối cùng - bán cho khách - pvu nhu cau - profit
 	- vật chất (hàng hóa) - *sản xuất trước tiêu dùng sau + trao đổi sở hữu sau mua bán
 		- đồ ăn thức uống 
 		- souvenir
-		- tiêu dùng thông thường - amenities 
+		- tiêu dùng thông thường - amenities v facilities
 	dịch vụ 
 
