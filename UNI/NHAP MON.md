@@ -38,7 +38,7 @@ kết quả đầu ra cuối cùng - bán cho khách - pvu nhu cau - profit
 		- souvenir
 		- tiêu dùng thông thường - amenities v facilities
 
-	- Phi vật chất (dịch vụ) - *intangible >< vật chất (cần tiêu chí để đấnh giá)
+	- Phi vật chất (dịch vụ) - *intangible >< vật chất (cần tiêu chí để đấnh giá) 
 		- DV chính: 
 			- DV cho thuê buồng ngủ 
 			- DV phục vụ ăn uống
@@ -46,3 +46,9 @@ kết quả đầu ra cuối cùng - bán cho khách - pvu nhu cau - profit
 			- DV bs bắt buộc 
 			- DV bs k bb
 	*(đọc thêm chương QTDV - Price strategy (khả năng chi trả cao = yêu cầu cao))
+
+
+| VC                                                              | DV                                       |     |
+| --------------------------------------------------------------- | ---------------------------------------- | --- |
+| *sản xuất trước tiêu dùng sau + **trao đổi sở hữu** sau mua bán | cần tiêu chí để đấnh giá (quetstionaire) |     |
+|                                                                 | feedback - phụ thuộc                     |     |
