@@ -38,7 +38,9 @@ kết quả đầu ra cuối cùng - bán cho khách - pvu nhu cau - profit
 		- souvenir
 		- tiêu dùng thông thường - amenities v facilities
 
-	- dịch vụ 
-		- 
-
+	- Phi vật chất (dịch vụ) 
+		- DV chính: 
+			- DV cho thuê buồng ngủ 
+			- DV phục vụ ăn uống
+		- DV bổ sung
 	*(đọc thêm chương QTDV - Price strategy (khả năng chi trả cao = yêu cầu cao))
