@@ -55,3 +55,9 @@ DV bs k bb - (3* có bể bơi - ngoài quy định thứ hạng)
 |                                                                 | feedback = phụ thuộc khách quan chủ quan mỗi ng + kỳ vọng(cus) + mục tiêu(cus) |     |
 | hard standard                                                   | soft standard                                                                  |     |
 | thường bán kèm v dv                                             |                                                                                |     |
+|                                                                 |                                                                                |     |
+	2. Theo quan điểm hệ thống
+	- DVKS - là dịch vụ trọn gói bao gồm 4 yếu tố 
+		- Phương tiện thực hiện dịch vụ 
+		- Hàng hóa bán kèm
+		- Giá trị hiện
