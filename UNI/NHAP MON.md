@@ -61,6 +61,6 @@ DV bs k bb - (3* có bể bơi - ngoài quy định thứ hạng)
 		*Giá trị vật chất*
 			- Phương tiện thực hiện dịch vụ - (Điều kiện csvc kĩ thuật - phòng giường...)
 			- Hàng hóa bán kèm - 
-		
-		- Giá trị hiện
-		- Giá trị ẩn
+		Giá trị ...
+		- Giá trị hiện *- 'gtri sản phẩm người tiêu dùng cảm nhận từ trước khi sử dụng*'
+		- Giá trị ẩn - *''*
