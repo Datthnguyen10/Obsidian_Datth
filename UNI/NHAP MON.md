@@ -58,12 +58,12 @@ DV bs k bb - (3* có bể bơi - ngoài quy định thứ hạng)
 |                                                                 |                                                                                |     |
 	2. Theo quan điểm hệ thống 
 	- [DVKS] - là dịch vụ trọn gói bao gồm 4 yếu tố 
-		*Giá trị vật chất*
+		*Giá trị vật chất* 
 			- Phương tiện thực hiện dịch vụ - (Điều kiện csvc kĩ thuật - phòng giường...)
 			- Hàng hóa bán kèm - 
 		*Giá trị dịch vụ*
-		- Giá trị hiện *- 'gtri sản phẩm người tiêu dùng **cảm nhận từ trước khi sử dụng***'
-		atmosphere (được cấu thành từ phương tiện), 
-		- Giá trị ẩn - *''*
+			- Giá trị hiện *- 'gtri sản phẩm người tiêu dùng **cảm nhận từ trước khi sử dụng***'
+			atmosphere (được kết tinh thành từ vật chất, hoạt động quản lý, nhân viên (con người) - yếu tố bên ngoài), nhân viên..., 
+			- Giá trị ẩn - *''*
 
 Take eg - cho sp nhà hàng
