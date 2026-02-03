@@ -41,7 +41,7 @@ kết quả đầu ra cuối cùng - bán cho khách - pvu nhu cau - profit
 		- DV chính: *(cung cấp thỏa mãn nhu cầu thiết yếu (ăn uống ngủ nghỉ))* phương tiện thực hiện động cơ của chuyến đi
 			- DV cho thuê buồng ngủ 
 			- DV phục vụ ăn uống (inroom)
-		- DV bổ sung
+		- DV bổ sung (thỏa mãn nhu cầu còn lại - phát sinh trong quá rtrinfh ở điểm đến)
 			- DV bs bắt buộc - 
 			- DV bs k bb -
 	*(đọc thêm chương QTDV - Price strategy (khả năng chi trả cao = yêu cầu cao))
