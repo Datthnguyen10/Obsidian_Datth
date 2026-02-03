@@ -57,7 +57,7 @@ DV bs k bb - (3* có bể bơi - ngoài quy định thứ hạng)
 | thường bán kèm v dv                                             |                                                                                |     |
 |                                                                 |                                                                                |     |
 	2. Theo quan điểm hệ thống 
-	- DVKS - là dịch vụ trọn gói bao gồm 4 yếu tố 
+	- [DVKS] - là dịch vụ trọn gói bao gồm 4 yếu tố 
 		- Phương tiện thực hiện dịch vụ - (Điều kiện csvc kĩ thuật - phòng giường...)
 		- Hàng hóa bán kèm - 
 		- Giá trị hiện
