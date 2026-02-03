@@ -27,7 +27,6 @@ Phân loại
 > (gtr) Sản phẩm khách sạn là tất cả những dịch vụ và hàng hóa mà khách sạn cung cấp nhằm đáp ứng nhu cầu của khách hàng 
 > kể từ khi họ liên hệ với khách sạn lần đầu để dăng ký buồng cho tới khi tiêu dùng xong và rời khỏi khách sạn
 
-
 kết quả đầu ra cuối cùng - bán cho khách - pvu nhu cau - profit
 
 ###### b. Tiêu chí phân loại 
