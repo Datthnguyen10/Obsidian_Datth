@@ -46,6 +46,8 @@ kết quả đầu ra cuối cùng - bán cho khách - pvu nhu cau - profit
 			- DV bs k bb -
 	*(đọc thêm chương QTDV - Price strategy (khả năng chi trả cao = yêu cầu cao))
 
+phần cứng - DV chính +DV bs bắt buộc
+DV bs k bb - (3* có bể bơi - ngoài quy định thứ hạng)
 
 | VC                                                              | DV                                                                             |     |
 | --------------------------------------------------------------- | ------------------------------------------------------------------------------ | --- |
