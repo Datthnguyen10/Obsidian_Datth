@@ -56,7 +56,7 @@ DV bs k bb - (3* có bể bơi - ngoài quy định thứ hạng)
 | hard standard                                                   | soft standard                                                                  |     |
 | thường bán kèm v dv                                             |                                                                                |     |
 |                                                                 |                                                                                |     |
-	2. Theo quan điểm hệ thống
+	2. Theo quan điểm hệ thống 
 	- DVKS - là dịch vụ trọn gói bao gồm 4 yếu tố 
 		- Phương tiện thực hiện dịch vụ 
 		- Hàng hóa bán kèm
