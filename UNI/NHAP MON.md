@@ -49,18 +49,21 @@ kết quả đầu ra cuối cùng - bán cho khách - pvu nhu cau - profit
 phần cứng - DV chính +DV bs bắt buộc
 DV bs k bb - (3* có bể bơi - ngoài quy định thứ hạng)
 
-| VC                                                              | DV                                                                             |     |
+| VC/HH                                                           | DV                                                                             |     |
 | --------------------------------------------------------------- | ------------------------------------------------------------------------------ | --- |
 | *sản xuất trước tiêu dùng sau + **trao đổi sở hữu** sau mua bán | cần tiêu chí để đấnh giá (sự thỏa mãn (quetstionaire)                          |     |
 |                                                                 | feedback = phụ thuộc khách quan chủ quan mỗi ng + kỳ vọng(cus) + mục tiêu(cus) |     |
 | hard standard                                                   | soft standard                                                                  |     |
-| thường bán kèm v dv                                             |                                                                                |     |
+| thường bán kèm v dv (HH là 1 phần của DV)                       |                                                                                |     |
 |                                                                 |                                                                                |     |
 	2. Theo quan điểm hệ thống 
 	- [DVKS] - là dịch vụ trọn gói bao gồm 4 yếu tố 
 		*Giá trị vật chất*
 			- Phương tiện thực hiện dịch vụ - (Điều kiện csvc kĩ thuật - phòng giường...)
 			- Hàng hóa bán kèm - 
-		Giá trị ...
-		- Giá trị hiện *- 'gtri sản phẩm người tiêu dùng cảm nhận từ trước khi sử dụng*'
+		*Giá trị dịch vụ*
+		- Giá trị hiện *- 'gtri sản phẩm người tiêu dùng **cảm nhận từ trước khi sử dụng***'
+		atmosphere (được cấu thành từ phương tiện), 
 		- Giá trị ẩn - *''*
+
+Take eg - cho sp nhà hàng
