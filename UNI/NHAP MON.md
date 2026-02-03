@@ -40,7 +40,7 @@ kết quả đầu ra cuối cùng - bán cho khách - pvu nhu cau - profit
 	- Phi vật chất (dịch vụ) - *intangible >< vật chất (cần tiêu chí để đấnh giá) 
 		- DV chính: *(cung cấp thỏa mãn nhu cầu thiết yếu (ăn uống ngủ nghỉ))* phương tiện thực hiện động cơ của chuyến đi
 			- DV cho thuê buồng ngủ 
-			- DV phục vụ ăn uống inroom
+			- DV phục vụ ăn uống (inroom)
 		- DV bổ sung
 			- DV bs bắt buộc - 
 			- DV bs k bb -
