@@ -74,9 +74,9 @@ Take eg - cho sp nhà hàng
 	KDKS (*DV cho thuê buồng ngủ over9*) phụ thuộc vào các **tài nguyên du lịch** *(tài nguyên du lịch - tạo động cơ/sức hấp dẫn với người ngoài địa phương - rời khỏi nơi lưu trú thường xuyên)*
 		- tạo ra nhu cầu lưu trú 
 		Hoạt động KDKS phụ thuộc vào TNDL như thế nào?  (gtr - tác động thông số csvckt)
-			quy mô và sức chứa của TNDL - tính bền vững 
+			quy mô và sức chứa của TNDL - quy mô KDKS/CSLT - tính bền vững 
 			tính chất loại hình du lịch (nghỉ dưỡng/công vụ/tham quan/...)
 				*tài nguyên tự nhiên và văn hóa 
-				
 				(HN as công vụ - trung tâm hành chính)*
-				
+				*dịch vụ bổ sung modified cho từng loại TNDL (nghỉ dưỡng/công vụ)*
+			Giá trị và sức hấp dẫn TNDL (số lượng khách du lịch bị hấp dẫn tới TNDL/ tầm ảnh hưởng) - thứ hạng KS
