@@ -33,7 +33,8 @@
               "title": "Release Notes 1.11.5"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -193,7 +194,7 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "f9f89165c0f94cd1",
+  "active": "65f816eda87a366f",
   "lastOpenFiles": [
     "Untitled.base",
     "Untitled 1.base",
