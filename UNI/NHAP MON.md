@@ -82,4 +82,6 @@ Take eg - cho sp nhà hàng
 			- Giá trị và sức hấp dẫn TNDL (số lượng khách du lịch bị hấp dẫn tới TNDL/ tầm ảnh hưởng) (refer to kỳ quan/di sản thiên nhiên văn hóa...) - thứ hạng KS *(khả năng chi trả, avg thời gian lưu trú)*
 	KDKS đòi hỏi dung lượng  vốn cơ bản lớn (csvc + ban đầu 
 	KDKS đòi hỏi - FOH lao  động trực tiếp lớn 
-	
+	Mang tính quy luật 
+		Quy luật (cung cầu)
+		
