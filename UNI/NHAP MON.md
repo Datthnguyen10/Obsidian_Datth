@@ -73,7 +73,7 @@ Take eg - cho sp nhà hàng
 Đặc điểm KDKS
 	KDKS (*DV cho thuê buồng ngủ over9*) phụ thuộc vào các **tài nguyên du lịch** *(tài nguyên du lịch - tạo động cơ/sức hấp dẫn với người ngoài địa phương - rời khỏi nơi lưu trú thường xuyên)*
 		- tạo ra nhu cầu lưu trú 
-		Hoạt động KDKS phụ thuộc vào TNDL như thế nào?  (gtr - tác động thông số csvckt)
+		Hoạt động KDKS phụ thuộc vào TNDL như thế nào?  *(gtr - tác động thông số csvckt )*
 			-quy mô và sức chứa của TNDL - quy mô KDKS/CSLT - tính bền vững 
 			-tính chất loại hình du lịch (nghỉ dưỡng/công vụ/tham quan/...)
 				*tài nguyên tự nhiên và văn hóa 
