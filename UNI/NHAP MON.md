@@ -95,4 +95,5 @@ III. Các tác động của kinh doanh khách sạn
 1. KT
 2. XH
 Tác động của ngành du lịch
+	Số nhân kinh tế (gtr)
 	
