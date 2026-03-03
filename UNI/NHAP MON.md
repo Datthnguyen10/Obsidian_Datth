@@ -84,4 +84,6 @@ Take eg - cho sp nhà hàng
 	KDKS đòi hỏi - FOH lao  động trực tiếp lớn 
 	Mang tính quy luật 
 		Quy luật (cung cầu)
+		Quy luật kinh tế xã hội (kì nghỉ lễ Tết, hè)
+		
 		
