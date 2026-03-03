@@ -69,3 +69,7 @@ DV bs k bb - (3* có bể bơi - ngoài quy định thứ hạng)
 				*15 top expectations*
 
 Take eg - cho sp nhà hàng
+
+Đặc điểm KDKS
+	KDKS phụ thuộc vào các tài nguyên du lịch 
+	()
