@@ -76,4 +76,4 @@ Take eg - cho sp nhà hàng
 		Hoạt động KDKS phụ thuộc vào TNDL như thế nào?  (gtr - tác động thông số csvckt)
 			quy mô và sức chứa của TNDL - tính bền vững 
 			tính chất loại hình du lịch (nghỉ dưỡng/công vụ/tham quan/...)
-				tài nguyên tự nhiên và văn hóa()
+				tài nguyên tự nhiên và văn hóa ()
