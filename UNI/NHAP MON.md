@@ -80,4 +80,6 @@ Take eg - cho sp nhà hàng
 				(HN as công vụ - trung tâm hành chính)*
 				*dịch vụ bổ sung modified cho từng loại TNDL (nghỉ dưỡng/công vụ)*
 			- Giá trị và sức hấp dẫn TNDL (số lượng khách du lịch bị hấp dẫn tới TNDL/ tầm ảnh hưởng) (refer to kỳ quan/di sản thiên nhiên văn hóa...) - thứ hạng KS *(khả năng chi trả, avg thời gian lưu trú)*
-			- 
+	KDKS đòi hỏi dung lượng  vốn cơ bản lớn (csvc + ban đầu 
+	KDKS đòi hỏi - FOH lao  động trực tiếp lớn 
+	
