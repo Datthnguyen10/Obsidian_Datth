@@ -70,7 +70,7 @@ DV bs k bb - (3* có bể bơi - ngoài quy định thứ hạng)
 
 Take eg - cho sp nhà hàng
 
-Đặc điểm KDKS
+Đặc điểm KDKS (4)
 	KDKS (*DV cho thuê buồng ngủ over9*) phụ thuộc vào các **tài nguyên du lịch** *(tài nguyên du lịch - tạo động cơ/sức hấp dẫn với người ngoài địa phương - rời khỏi nơi lưu trú thường xuyên)*
 		- tạo ra nhu cầu lưu trú 
 		Hoạt động KDKS phụ thuộc vào TNDL như thế nào?  *(gtr - tác động thông số csvckt )*
