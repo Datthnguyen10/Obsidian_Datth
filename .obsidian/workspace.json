@@ -11,14 +11,13 @@
             "id": "2e6013a114056e05",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "bases",
               "state": {
-                "file": "Untitled 1/Weekly Review/Review.md",
-                "mode": "source",
-                "source": false
+                "file": "Untitled.base",
+                "viewName": "Table"
               },
-              "icon": "lucide-file",
-              "title": "Review"
+              "icon": "lucide-table",
+              "title": "Untitled"
             }
           }
         ]
@@ -192,8 +191,8 @@
   },
   "active": "2e6013a114056e05",
   "lastOpenFiles": [
-    "Untitled 1.base",
     "Untitled 1/Weekly Review/Review.md",
+    "Untitled 1.base",
     "Untitled.base",
     "Untitled 2.base",
     "Untitled 1/Weekly Review/Goalll AcaraMESSII.md",
