@@ -33,9 +33,21 @@
               "icon": "lucide-file",
               "title": "Untitled"
             }
+          },
+          {
+            "id": "d3add815c730b73f",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.12.4"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.12.4"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -205,7 +217,7 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "7d888afc47d5279f",
+  "active": "d3add815c730b73f",
   "lastOpenFiles": [
     "Untitled.base",
     "Untitled.md",
