@@ -97,7 +97,8 @@ III. Các tác động của kinh doanh khách sạn
 Tác động của ngành du lịch
 	Số nhân kinh tế (gtr)
 
-II. Giới thiệu một số loại hình CSLT khác ngoài khách sạn
+II. Giới thiệu một số loại hình CSLT khác ngoài khách sạn 
+5 8? loại - tiêu chuẩn phân hạng ??
 - Motel - 
 	- TC - Gia đình trẻ, thanh niên - Thanh toán trung bình
 		 - Lái xe - thanh toán thấp
@@ -108,9 +109,14 @@ II. Giới thiệu một số loại hình CSLT khác ngoài khách sạn
 	- Khách MT (ai? đặc điểm tiêu dùng, thu nhập, chi tiêu bình quân, giới tính, )
 		- Theo đoàn theo tổ chức 
 		- Trung niên - Chi trả cao, tgian lưu trú dài, nhiều tgian rỗi
-	- 
-	- 
+	- SP cung cấp 
+	- Giá bán
 	- VD: Làng du lịch hành hương
+- Lều trại
 	
+- Biệt thự
+- Nhà nghỉ du lịch 
+- Homestay
+- Các loại khác
 	Làng nghề du lịch - đơn vị hành chính - điểm đến - khai thác kinh doanh (souvenir + nhu cầu phát sinh)
 		vd local guide,  ,homestay
