@@ -98,3 +98,5 @@ Tác động của ngành du lịch
 	Số nhân kinh tế (gtr)
 
 II. Giới thiệu một số loại hình CSLT khác ngoài khách sạn
+- Motel - 
+- Highway hotel vs Motel
