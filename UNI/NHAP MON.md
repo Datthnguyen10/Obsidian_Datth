@@ -103,7 +103,7 @@ II. Giới thiệu một số loại hình CSLT khác ngoài khách sạn
 		 - Lái xe - thanh toán thấp
 - Highway hotel vs Motel
 - Làng du lịch (gtr) - cơ sở KD lưu trú du lịch - quần thể khép kín - có quy hoạch -mô hình làng gồm nhiều bungalow..., 
-	- Vị trí địa lý
+	- Vị trí địa lý - Giàu TNTN
 	- Cách thiết kế xây dựng 
 	- Khách MT (ai? đặc điểm tiêu dùng, thu nhập, chi tiêu bình quân, giới tính, )
 		- Theo đoàn theo tổ chức 
