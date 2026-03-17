@@ -100,7 +100,7 @@ Tác động của ngành du lịch
 II. Giới thiệu một số loại hình CSLT khác ngoài khách sạn
 - Motel - 
 - Highway hotel vs Motel
-- Làng du lịch (gtr) - mô hình làng gồm nhiều bungalow...
+- Làng du lịch (gtr) - cơ sở KD lưu trú du lịch - quần thể khép kín -mô hình làng gồm nhiều bungalow...
 	- Vị trí địa lý
 	- Cách thiết kế xây dựng 
 	- Khách MT 
