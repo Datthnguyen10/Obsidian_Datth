@@ -120,3 +120,12 @@ II. Giới thiệu một số loại hình CSLT khác ngoài khách sạn
 - Các loại khác
 	Làng nghề du lịch - đơn vị hành chính - điểm đến - khai thác kinh doanh (souvenir + nhu cầu phát sinh)
 		vd local guide,  ,homestay
+III. Phân loại 
+5 tiêu chí 
+1. Vị trí địa lý (3 loại theo tiêu chuẩn VN - city, nghỉ dưỡng, quá cảnh)
+	5 loại theo TC mỹ
+	- city hotel 
+	- resort - nghỉ dưỡng 
+	- ven đô (surburban)
+	- ven đường hw
+	- sân bay ap
