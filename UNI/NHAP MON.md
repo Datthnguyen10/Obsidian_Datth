@@ -129,3 +129,4 @@ III. Phân loại
 	- ven đô (surburban)
 	- ven đường hw
 	- sân bay ap
+công vụ (bao gồm mice)
