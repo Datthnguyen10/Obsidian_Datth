@@ -102,13 +102,15 @@ II. Giới thiệu một số loại hình CSLT khác ngoài khách sạn
 	- TC - Gia đình trẻ, thanh niên - Thanh toán trung bình
 		 - Lái xe - thanh toán thấp
 - Highway hotel vs Motel
-- Làng du lịch (gtr) - cơ sở KD lưu trú du lịch - quần thể khép kín - có quy hoạch -mô hình làng gồm nhiều bungalow..., 
+- Làng du lịch (gtr) - cơ sở KD lưu trú du lịch - quần thể khép kín - có quy hoạch -mô hình làng gồm nhiều bungalow (dưới 2 tầng)..., 
 	- Vị trí địa lý - Giàu TNTN
 	- Cách thiết kế xây dựng 
 	- Khách MT (ai? đặc điểm tiêu dùng, thu nhập, chi tiêu bình quân, giới tính, )
 		- Theo đoàn theo tổ chức 
 		- Trung niên - Chi trả cao, tgian lưu trú dài, nhiều tgian rỗi
 	- 
+		
+	- VD: Làng du lịch hành hương
 	
 	Làng nghề du lịch - đơn vị hành chính - điểm đến - khai thác kinh doanh (souvenir + nhu cầu phát sinh)
 		vd local guide,  ,homestay
