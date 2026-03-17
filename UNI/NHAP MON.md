@@ -97,3 +97,4 @@ III. Các tác động của kinh doanh khách sạn
 Tác động của ngành du lịch
 	Số nhân kinh tế (gtr)
 
+II. Giới thiệu một số loại hình CSLT khác ngoài khách sạn
