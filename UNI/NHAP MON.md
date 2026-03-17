@@ -104,4 +104,5 @@ II. Giới thiệu một số loại hình CSLT khác ngoài khách sạn
 	- Vị trí địa lý
 	- Cách thiết kế xây dựng 
 	- Khách MT 
-	- 
+	Làng nghề du lịch - đơn vị hành chính - điểm đến - khai thác kinh doanh (souvenir + nhu cầu phát sinh)
+		vd local guide,  ,homestay
