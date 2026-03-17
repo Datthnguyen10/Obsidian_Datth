@@ -105,7 +105,7 @@ II. Giới thiệu một số loại hình CSLT khác ngoài khách sạn
 - Làng du lịch (gtr) - cơ sở KD lưu trú du lịch - quần thể khép kín - có quy hoạch -mô hình làng gồm nhiều bungalow..., 
 	- Vị trí địa lý
 	- Cách thiết kế xây dựng 
-	- Khách MT (ai đặc điểm tiêu dùng, thu nhập, chi tiêu bình quân, giới tính, )
+	- Khách MT (ai? đặc điểm tiêu dùng, thu nhập, chi tiêu bình quân, giới tính, )
 		- Theo đoàn theo tổ chức 
 		- Trung niên - Chi trả cao, tgian lưu trú dài, nhiều tgian rỗi
 	- 
