@@ -109,7 +109,7 @@ II. Giới thiệu một số loại hình CSLT khác ngoài khách sạn
 		- Theo đoàn theo tổ chức 
 		- Trung niên - Chi trả cao, tgian lưu trú dài, nhiều tgian rỗi
 	- 
-		
+	- 
 	- VD: Làng du lịch hành hương
 	
 	Làng nghề du lịch - đơn vị hành chính - điểm đến - khai thác kinh doanh (souvenir + nhu cầu phát sinh)
