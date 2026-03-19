@@ -113,7 +113,7 @@ II. Giới thiệu một số loại hình CSLT khác ngoài khách sạn
 	- Giá bán
 	- VD: Làng du lịch hành hương
 - Lều trại
-	
+- Căn hộ DL
 - Biệt thự
 - Nhà nghỉ du lịch 
 - Homestay
