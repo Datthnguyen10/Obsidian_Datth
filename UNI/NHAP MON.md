@@ -142,5 +142,8 @@ công vụ (bao gồm mice)
 		Tbinh
 		bình dân
 		Thấp nhất  (budget)
-	
-	
+4. Theo quy mô phòng (gtr)
+	Nhỏ 
+	Tbinh 
+	Lớn 
+
