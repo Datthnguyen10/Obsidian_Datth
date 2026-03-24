@@ -147,7 +147,7 @@ công vụ (bao gồm mice)
 	Tbinh 
 	Lớn 
 
-5. Hình thức sỡ hữu 
+5. Hình thức sỡ hữu gtr
 		Tư nhân 
 		nhà nước
 		Liên doanh liên kết 
