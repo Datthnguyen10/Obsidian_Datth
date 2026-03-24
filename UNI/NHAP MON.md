@@ -137,9 +137,10 @@ công vụ (bao gồm mice)
 	Limited Srvice
 	Economy
 3. Phan loại theo giá bán (5)
-		Cao nhất 
+		Cao nhất 80 - 100
 		Cao
 		Tbinh
-		 bình dân
-		 Thấp nhất  (budget)
+		bình dân
+		Thấp nhất  (budget)
+	
 	
