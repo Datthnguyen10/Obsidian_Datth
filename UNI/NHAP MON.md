@@ -136,7 +136,7 @@ công vụ (bao gồm mice)
 	Full serservice 
 	Limited Srvice
 	Economy
-3. Phan loại theo giá bán (55
+3. Phan loại theo giá bán (5)
 		Cao nhất 
 		Cao
 		Tbinh
