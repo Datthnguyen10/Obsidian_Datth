@@ -132,5 +132,6 @@ III. Phân loại
 công vụ (bao gồm mice)
 
 2. Theo mức cung cấp dịch vụ (4)
-	Hạng sang - luxury - 
+	Hạng sang - luxry - thiết bị csvc hiện đại
+	
 	
