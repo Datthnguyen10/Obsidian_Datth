@@ -147,3 +147,7 @@ công vụ (bao gồm mice)
 	Tbinh 
 	Lớn 
 
+5. Hình thức sỡ hữu 
+		Tư nhân 
+		nhà nước
+		Liên doanh liên kết 
