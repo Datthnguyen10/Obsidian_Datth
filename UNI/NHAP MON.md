@@ -131,3 +131,5 @@ III. Phân loại
 	- sân bay ap
 công vụ (bao gồm mice)
 
+Theo mức cung cấp dịch vụ (4)
+	
