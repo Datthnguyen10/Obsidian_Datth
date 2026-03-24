@@ -133,5 +133,13 @@ công vụ (bao gồm mice)
 
 2. Theo mức cung cấp dịch vụ (4)
 	Hạng sang - luxry - thiết bị csvc hiện đại
-	
+	Full serservice 
+	Limited Srvice
+	Economy
+3. Phan loại theo giá bán (55
+		Cao nhất 
+		Cao
+		Tbinh
+		 bình dân
+		 Thấp nhất  (budget)
 	
