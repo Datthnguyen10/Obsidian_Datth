@@ -147,7 +147,10 @@ công vụ (bao gồm mice)
 	Tbinh 
 	Lớn 
 
-5. Hình thức sỡ hữu gtr
+5. Hình thức sỡ hữu và quản lý 
 		Tư nhân 
 		nhà nước
 		Liên doanh liên kết 
+	 independent hotels, which may be managed by the proprietor or by a salaried manager,   Independent hotels may belong to an hotel consortium or cooperative. A company may operate its hotels under direct management or under a franchise agreement.
+	 have to be distinguished from chain or group hotels, invariably owned by a company.
+	
