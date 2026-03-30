@@ -151,5 +151,6 @@ công vụ (bao gồm mice)
 		Tư nhân 
 		nhà nước
 		Liên doanh liên kết 
-**khách sạn độc lập** (do cá nhân/gia đình sở hữu, tự quản lý hoặc thuê người quản lý, có thể gia nhập các liên minh kinh doanh) 
+**khách sạn độc lập** một chủ đầu tư (do cá nhân/gia đình sở hữu, tự quản lý hoặc thuê người quản lý, có thể gia nhập các liên minh kinh doanh) 
+Độc lập tự chủ trong kinh doanh, quản lý, tổ chức hoạt động
 **khách sạn chuỗi/tập đoàn** (thuộc sở hữu của công ty, hoạt động qua quản lý trực tiếp hoặc thỏa thuận nhượng quyền)
