@@ -151,6 +151,5 @@ công vụ (bao gồm mice)
 		Tư nhân 
 		nhà nước
 		Liên doanh liên kết 
-	 independent hotels, which may be managed by the proprietor or by a salaried manager,   Independent hotels may belong to an hotel consortium or cooperative. A company may operate its hotels under direct management or under a franchise agreement.
-	 have to be distinguished from chain or group hotels, invariably owned by a company.
-	
+**khách sạn độc lập** (do cá nhân/gia đình sở hữu, tự quản lý hoặc thuê người quản lý, có thể gia nhập các liên minh kinh doanh) 
+**khách sạn chuỗi/tập đoàn** (thuộc sở hữu của công ty, hoạt động qua quản lý trực tiếp hoặc thỏa thuận nhượng quyền)
