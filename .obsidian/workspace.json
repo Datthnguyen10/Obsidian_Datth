@@ -33,8 +33,7 @@
               "title": "Release Notes 1.12.7"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -204,7 +203,7 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "b311a2b61774c540",
+  "active": "27cfcab3a6a7526b",
   "lastOpenFiles": [
     "Untitled.md",
     "Untitled.base",
