@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "UNI/NHAP MON.md",
+                "file": "PREPOST_PRODUCTION note/Justin Võ, Cullen Kelly.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "NHAP MON"
+              "title": "Justin Võ, Cullen Kelly"
             }
           },
           {
@@ -100,8 +100,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "eadebd7c45978599",
@@ -205,6 +204,10 @@
   },
   "active": "27cfcab3a6a7526b",
   "lastOpenFiles": [
+    "PREPOST_PRODUCTION note/Treatments writing.md",
+    "PREPOST_PRODUCTION note/Justin Võ, Cullen Kelly.md",
+    "PREPOST_PRODUCTION note/EQ Guide.md",
+    "UNI/NHAP MON.md",
     "Pasted image 20260428072109.png",
     "Untitled.md",
     "Untitled.base",
@@ -213,7 +216,6 @@
     "Untitled 2.base",
     "Untitled 1/Weekly Review/Goalll AcaraMESSII.md",
     "Untitled 1/KINH TÀI/KINH TẾ.md",
-    "UNI/NHAP MON.md",
     "UNI/QTKD_NH.md",
     "UNI/MICE.md",
     "UNI/Du lịch có trách nhiệm.md",
@@ -224,13 +226,10 @@
     "Untitled 1/ẢNH/Pasted image 20250911071655.png",
     "Untitled 1/ẢNH/Pasted image 20250818161910.png",
     "Untitled 1/ẢNH/Pasted image 20250818161942.png",
-    "PREPOST_PRODUCTION note/EQ Guide.md",
     "UNI/Quản lý.md",
     "Untitled 1/ẢNH/Pasted image 20250911071640.png",
     "Sturdi/Quản lý.md",
     "UNI",
-    "PREPOST_PRODUCTION note/Treatments writing.md",
-    "PREPOST_PRODUCTION note/Justin Võ, Cullen Kelly.md",
     "PREPOST_PRODUCTION note",
     "Sturdi/Destination Management.md",
     "Sturdi/QTKD_NH.md",
@@ -246,7 +245,6 @@
     "Weekly Review/Note - Braindump.md",
     "Personal/NOTE VFX_01.06.25.md",
     "Untitled 1/ẢNH/Pasted image 20250601164034.png",
-    "Untitled 1/ẢNH/Pasted image 20250601164312.png",
     "Untitled 1/ẢNH",
     "Untitled 1/KINH TÀI",
     "Personal/MỤC TIÊU.md",
