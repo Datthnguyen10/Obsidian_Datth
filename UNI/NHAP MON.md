@@ -189,6 +189,6 @@ Mức độ tiện nghi ( theo lý thuyết S=P-E)
 	 *KLTN: Đánh giá định tính (sử dụng tư liệu thực tế) tiện lợi hiện đại trong trang thiết bị tiện nghi*
 Thẩm mỹ (Thuộc về Physical Evidence)
 Vệ sinh 
-An toàn
+An toàn 
 	Thể hiện qua slg thiết bị an toàn 
 	*??? Tại sao yếu tố 3 4 lại ảnh hưởng vào chỉ tiêu đánh giá chất lượng và trải nghiệm G*
