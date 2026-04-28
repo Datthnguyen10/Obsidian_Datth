@@ -160,3 +160,4 @@ công vụ (bao gồm mice)
 	Phân loại vs Phân hạng 
 	![[Pasted image 20260428072109.png]]
 	*đỏ - nằm trong yêu cầu của bộ tiêu chuẩn của VN (không ở tiêu chuẩn TG)*
+	??? Tại sao CDLQG bổ sung 2 yêu tố ***kiến trúc và vệ sinh*** ở trong xếp hạng tiêu chuẩn so với thế giới
