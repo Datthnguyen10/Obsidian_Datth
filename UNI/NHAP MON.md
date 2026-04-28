@@ -154,3 +154,6 @@ công vụ (bao gồm mice)
 		**khách sạn độc lập** một chủ đầu tư (do cá nhân/gia đình sở hữu, tự quản lý hoặc thuê người quản lý, có thể gia nhập các liên minh kinh doanh) 
 		Độc lập tự chủ trong kinh doanh, quản lý, tổ chức hoạt động
 		**khách sạn chuỗi/tập đoàn** (thuộc sở hữu của công ty, hoạt động qua quản lý trực tiếp hoặc thỏa thuận nhượng quyền)
+
+3.4. Xếp hạng khách sạn (tiêu chuẩn phân hạng VN)
+	Đánh giá chất lượng dịch vụ - tiêu chí csvc - chỉ liệt kê số lượng (không yêu cầu chất lượng - phải tự đánh giá)
