@@ -198,6 +198,7 @@ Nghiên cứu xu hướng mới - *nguồn: bài báo trên các tạp chí uy t
 ![[Pasted image 20260428091253.png]]
 
 # 4. Đầu tư xây dựng và phát triển KS
+??? Tại sao bgom phát triển 
 ## 4.1 Các phương thức đầu tư 
 1. Sửa chữa nâng cấp hiện đại hóa
 2. Mua lại KS có sẵn
