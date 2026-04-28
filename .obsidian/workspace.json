@@ -13,12 +13,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "PREPOST_PRODUCTION note/Justin Võ, Cullen Kelly.md",
+                "file": "UNI/NHAP MON.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Justin Võ, Cullen Kelly"
+              "title": "NHAP MON"
+            }
+          },
+          {
+            "id": "e6228605e8f71b88",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "UNI/NHAP MON.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "NHAP MON"
             }
           },
           {
@@ -33,7 +47,8 @@
               "title": "Release Notes 1.12.7"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -202,14 +217,19 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "27cfcab3a6a7526b",
+  "active": "e6228605e8f71b88",
   "lastOpenFiles": [
-    "PREPOST_PRODUCTION note/Treatments writing.md",
-    "PREPOST_PRODUCTION note/Justin Võ, Cullen Kelly.md",
-    "PREPOST_PRODUCTION note/EQ Guide.md",
-    "UNI/NHAP MON.md",
-    "Pasted image 20260428072109.png",
+    "Pasted image 20260428091520.png",
+    "Pasted image 20260428091401.png",
+    "Untitled",
+    "Pasted image 20260428091253.png",
     "Untitled.md",
+    "Untitled 1.md",
+    "UNI/NHAP MON.md",
+    "PREPOST_PRODUCTION note/Justin Võ, Cullen Kelly.md",
+    "PREPOST_PRODUCTION note/Treatments writing.md",
+    "PREPOST_PRODUCTION note/EQ Guide.md",
+    "Pasted image 20260428072109.png",
     "Untitled.base",
     "Untitled 1/Weekly Review/Review.md",
     "Untitled 1.base",
@@ -239,16 +259,12 @@
     "Untitled 1/ẢNH/Pasted image 20250828085319.png",
     "AI Research.md",
     "Untitled 1",
-    "Untitled 1/ẢNH/Pasted image 20250626095044.png",
     "Sturdi",
     "Weekly Review/May_WEEK3.md",
     "Weekly Review/Note - Braindump.md",
     "Personal/NOTE VFX_01.06.25.md",
-    "Untitled 1/ẢNH/Pasted image 20250601164034.png",
     "Untitled 1/ẢNH",
-    "Untitled 1/KINH TÀI",
     "Personal/MỤC TIÊU.md",
-    "Colorgrading/Justin Võ, Cullen Kelly.md",
     "Untitled.canvas",
     "Untitled 1.canvas"
   ]

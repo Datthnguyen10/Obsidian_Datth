@@ -181,7 +181,8 @@ công vụ (bao gồm mice)
 
 
 ## 3.7. Một số chỉ tiêu đánh giá hiệu quả sử dụng CSVCKT trong Kinh doanh lưu trú 
-Công suất sd buồng tbinh 
+
+![[Pasted image 20260428091401.png]]
 
 ## 3.8 Các chỉ tiêu đánh giá chất lượng của CSVCKT KS (bổ sung trong gtrinh)
 Mức độ tiện nghi ( theo lý thuyết S=P-E)
@@ -192,3 +193,14 @@ Vệ sinh
 An toàn 
 	Thể hiện qua slg thiết bị an toàn 
 	*??? Tại sao yếu tố 3 4 lại ảnh hưởng vào chỉ tiêu đánh giá chất lượng và trải nghiệm G*
+3.9
+Nghiên cứu xu hướng mới - *nguồn: bài báo trên các tạp chí uy tín*
+![[Pasted image 20260428091253.png]]
+
+# 4. Đầu tư xây dựng và phát triển KS
+## 4.1 Các phương thức đầu tư 
+1. Sửa chữa nâng cấp hiện đại hóa
+2. Mua lại KS có sẵn
+3. Thuê KS
+4. Xây mới
+
