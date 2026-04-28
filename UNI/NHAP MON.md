@@ -199,6 +199,7 @@ Nghiên cứu xu hướng mới - *nguồn: bài báo trên các tạp chí uy t
 
 # 4. Đầu tư xây dựng và phát triển KS
 ??? Tại sao bgom phát triển 
+Yêu cầu dung lượng vốn lớn/ cố định 1 nơi - phát triển bền vững vì dựa vào yếu tố liên quan
 ## 4.1 Các phương thức đầu tư 
 1. Sửa chữa nâng cấp hiện đại hóa
 2. Mua lại KS có sẵn
