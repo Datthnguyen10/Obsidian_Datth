@@ -180,7 +180,9 @@ công vụ (bao gồm mice)
 > 	 Cơ sở lưu trú có cơ sở vật chất, trang thiết bị đạt tiêu chuẩn theo quy định.
 
 
-## 3.7. 
+## 3.7. Một số chỉ tiêu đánh giá hiệu quả sử dụng CSVCKT trong Kinh doanh lưu trú 
+Công suất sd buồng tbinh 
+
 ## 3.8 Các chỉ tiêu đánh giá chất lượng của CSVCKT KS (bổ sung trong gtrinh)
 Mức độ tiện nghi ( theo lý thuyết S=P-E)
 	*Sử dụng dịch vụ lưu trú - khả năng chi trả cao - G cần mọi thứ sẵn sàng tiện ích hơn, G trở nên lười biếng hơn* 
@@ -188,4 +190,5 @@ Mức độ tiện nghi ( theo lý thuyết S=P-E)
 Thẩm mỹ (Thuộc về Physical Evidence)
 Vệ sinh 
 An toàn
+	Thể hiện qua slg thiết bị an toàn 
 	*??? Tại sao yếu tố 3 4 lại ảnh hưởng vào chỉ tiêu đánh giá chất lượng và trải nghiệm G*
