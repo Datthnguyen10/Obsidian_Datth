@@ -183,7 +183,10 @@ công vụ (bao gồm mice)
 ## 3.7. Một số chỉ tiêu đánh giá hiệu quả sử dụng CSVCKT trong Kinh doanh lưu trú 
 
 ![[Pasted image 20260428091401.png]]
-
+Qhv (t=1) 
+FC = fixed cost
+Pngang - AVC(cf bien doi cho 1 phong/1dem)
+CM (Contribution margin) = do lech Ptb - AVC
 ## 3.8 Các chỉ tiêu đánh giá chất lượng của CSVCKT KS (bổ sung trong gtrinh)
 Mức độ tiện nghi ( theo lý thuyết S=P-E)
 	*Sử dụng dịch vụ lưu trú - khả năng chi trả cao - G cần mọi thứ sẵn sàng tiện ích hơn, G trở nên lười biếng hơn* 
