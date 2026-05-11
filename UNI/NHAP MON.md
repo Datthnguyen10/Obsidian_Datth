@@ -2,127 +2,73 @@ Owner vs manager
 kinh doanh - customer
 quản lý - nv - internal mkt
 ldshhip vs mnmngt
+1.1. Khái niệm và đặc điểm kinh doanh khách sạn
+- Khái niệm khách sạn và kinh doanh khách sạn
+- Kinh doanh lưu trú, ăn uống và dịch vụ bổ sung
+- Khách của doanh nghiệp khách sạn
+- Sản phẩm khách sạn và đặc điểm sản phẩm dịch vụ khách sạn
+Đặc điểm từng phần trên
 
-Hiểu và phân tích được các khái niệm cơ bản về:
+1.2. Lịch sử hình thành và phát triển ngành khách sạn
 
-khách sạn, kinh doanh khách sạn, kinh doanh lưu
+- Lịch sử phát triển khách sạn trên thế giới
+- Sự phát triển ngành khách sạn tại Việt Nam
+- Xu hướng phát triển ngành thế giới và ở Việt nam
+- Vai trò kinh tế – xã hội của khách sạn  đối với nền kinh tế của một quốc gia
 
-trú, kinh doanh ăn uống, kinh doanh các dịch vụ bổ
 
-sung trong khách sạn, khách của doanh nghiệp
-
-khách sạn, sản phẩm của doanh nghiệp khách sạn
-
-cũng như các đặc điểm của các phạm trù đó trong
-
-quá trình vận hành một doanh nghiệp khách sạn.
-
-II
-
-CLO 1.2
-
-Hiểu và phân tích được lịch sử hình thành và phát
-
-triển của hoạt động kinh doanh khách sạn trên thế
-
-giới và ở Việt nam; các xu hướng phát triển của lĩnh
-
-vực kinh doanh này trên thế giới và ở Việt nam; các
-
-ý nghĩa về kinh tế và xã hội của sự phát triển của
-
-hoạt động kinh doanh khách sạn đối với nền kinh tế
-
-của một quốc gia
-
-II
-
-CLO 1.3
-
-Giải thích được các loại hình khách sạn đang tồn tại
-
-và phát triển trên thế giới và ở Việt Nam theo các
-
-cách tiếp cận khác nhau; các đặc điểm của mỗi loại
-
-hình và khả năng phát triển ở Việt nam cho mỗi
-
-loại, cách phân hạng khách sạn đang tồn tại và phát
 
 triển trên thế giới và ở Việt Nam
-
-IV
-
-G2
+1.3. Phân loại và phân hạng khách sạn
+ theo các cách tiếp cận khác nhau
+- Các loại hình khách sạn
+- Đặc điểm từng loại hình
+- Khả năng phát triển tại Việt Nam
+Các đặc điểm của mỗi loại hình và khả năng phát triển ở Việt nam cho mỗi loại
+- Hệ thống phân hạng khách sạn
+- Phân hạng khách sạn ở Việt Nam và thế giới
 
 CLO 2.1
 
-Phân tích tình hình thực tế phân hạng khách sạn ở
+Phân tích tình hình thực tế phân hạng khách sạn ở Việt Nam trong giai đoạn hiện nay; Nhận biết cácloại hình cơ sở lưu trú ngoài khách sạn trong lĩnh
+2.1. Các loại hình cơ sở lưu trú du lịch
+- Cơ sở lưu trú ngoài khách sạn
+- Đặc điểm của từng loại hình lưu trú
 
-Việt Nam trong giai đoạn hiện nay; Nhận biết các
+2.2. Quản trị cơ sở vật chất kỹ thuật khách sạn
+- Vai trò của cơ sở vật chất kỹ thuật
+- Khai thác và sử dụng hiệu quả tài sản khách sạn
+- Quản lý và bảo dưỡng cơ sở vật chất kỹ thuật
 
-loại hình cơ sở lưu trú ngoài khách sạn trong lĩnh
+2.3. Đầu tư xây dựng và phát triển khách sạn
+- Các hình thức đầu tư khách sạn
+- Quy trình đầu tư xây dựng khách sạn mới
+- Hoạt động phát triển khách sạn
+- Bảo trì và nâng cấp khách sạn
 
-vực kinh doanh lưu trú du lịch và các đặc điểm của
-
-mỗi loại hình.
-
-II
-
-CLO 2.2 Phân tích được vai trò của hoạt động Quản trị cơ sở
-
-vật chất kỹ thuật trong kinh doanh khách sạn để
-
-khai thác và sử dụng cơ sở vật chất kỹ thuật của
-
-khách sạn một cách hiệu quả.
-
-CLO 2.3
-
-Phân tích được hoạt động đầu tư xây dựng và phát
-
-triển trong kinh doanh khách sạn như: các hình thức
-
-đầu tư xây dựng trong khách sạn, quy trình đầu tư
-
-xây dựng khách sạn mới, hoạt động bảo dưỡng cơ
-
-sở vật chất kỹ thuật trong kinh doanh khách sạn.
-
-IV
-
-G3
 
 CLO 3.1
+3.1. Các phương thức đầu tư khách sạn
 
-Vận dụng vào việc phân tích các ưu, nhược điểm
+- Ưu điểm và nhược điểm của từng phương thức
+- So sánh các mô hình đầu tư khách sạn
 
-của các phương thức đầu tư phát triển hoạt động
 
-kinh doanh khách sạn
+CLO 3.2 Vận dụng được các hoạt động quản trị dự án đầu tư xây dựng khách sạn. 
+3.2. Quản trị dự án đầu tư xây dựng khách sạn
+- Nội dung quản trị dự án
+- Tổ chức và kiểm soát dự án
 
-III
+CLO 3.3 Mô tả và áp dụng được các bước tiến hành đầu tư xây dựng và phát triển khách sạn mới. 
+3.3. Quy trình đầu tư xây dựng khách sạn mới
+- Các bước chuẩn bị đầu tư
+- Triển khai xây dựng và đưa vào vận hành
 
-CLO 3.2 Vận dụng được các hoạt động quản trị dự án đầu tư
-
-xây dựng khách sạn. II
-
-CLO 3.3 Mô tả và áp dụng được các bước tiến hành đầu tư
-
-xây dựng và phát triển khách sạn mới. III
-
-CLO 3.4
-
-Vận dụng, thực hiện và hình thành thái độ của nhà
-
-quản trị, cụ thể là: Có thiên hướng thích được làm
-
-việc trong lĩnh vực dịch vụ; Có tính kỷ luật và tinh
-
-thần trách nhiệm khi thực hiện nhiệm vụ được giao;
-
+trị khách sạn chuyên nghiệp.
+3.4. Phẩm chất và kỹ năng của nhà quản trị khách sạn
+- Có thiên hướng thích được làm việc trong lĩnh vực dịch vụ
+Có tính kỷ luật và tinh thần trách nhiệm khi thực hiện nhiệm vụ được giao;
 Có óc sáng tạo, linh hoạt và nhạy bén trong phân
-
 tích vấn đề và liên hệ thực tế; Có thiên hướng vận
 
 dụng hiệu quả các kiến thức được học; Tích cực và
@@ -132,8 +78,6 @@ chủ động trong việc lập kế hoạch cá nhân cho thực
 hiện các bài tập được giao; Hình thành và duy trì
 
 thái độ làm việc theo phong cách của một nhà quản
-
-trị khách sạn chuyên nghiệp.
 
 III
 
