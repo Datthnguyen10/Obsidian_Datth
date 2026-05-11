@@ -22,17 +22,31 @@
             }
           },
           {
+            "id": "c4f03f3954d29107",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "UNI/Quản lý.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Quản lý"
+            }
+          },
+          {
             "id": "2ddeedf38b2cfa86",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "UNI/Interpersonal skills.md",
+                "file": "UNI/NHAP MON.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Interpersonal skills"
+              "title": "NHAP MON"
             }
           },
           {
@@ -62,7 +76,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -129,8 +143,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "eadebd7c45978599",
@@ -234,11 +247,13 @@
   },
   "active": "2ddeedf38b2cfa86",
   "lastOpenFiles": [
-    "Untitled.base",
     "UNI/Interpersonal skills.md",
+    "Untitled 1.md",
+    "Untitled.md",
+    "UNI/Quản lý.md",
     "UNI/NHAP MON.md",
     "WSET.CSM/Tasting notes.md",
-    "Untitled 1.md",
+    "Untitled.base",
     "Untitled 1/KINH TÀI/KINH TẾ.md",
     "Untitled 1/Weekly Review/Goalll AcaraMESSII.md",
     "Pasted image 20260428091520.png",
@@ -262,7 +277,6 @@
     "Untitled 1/ẢNH/Pasted image 20250911071655.png",
     "Untitled 1/ẢNH/Pasted image 20250818161910.png",
     "Untitled 1/ẢNH/Pasted image 20250818161942.png",
-    "UNI/Quản lý.md",
     "Untitled 1/ẢNH/Pasted image 20250911071640.png",
     "Sturdi/Quản lý.md",
     "UNI",
