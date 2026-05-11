@@ -172,7 +172,8 @@ CLO 5.2 Phân tích được tính khả thi về tài chính của dự án
 đầu tư xây dựng khách sạn
 #### ***I.Khái niệm 
 #### 1. Khách hàng của DNKS (CSLT nói chung)
-		Nhu cầu lưu trú ít nhất 24h
+		Nhu cầu lưu trú ít nhất 24h 
+		
 Phân loại 
 - **K Du lịch - TC** (Rời nơi cư trú thường xuyên .... (gtr))
 - Địa phương 
