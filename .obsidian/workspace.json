@@ -75,8 +75,7 @@
               "title": "Release Notes 1.12.7"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -246,15 +245,55 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "2ddeedf38b2cfa86",
+  "floating": {
+    "id": "cea0cbd343b6bdfb",
+    "type": "floating",
+    "children": [
+      {
+        "id": "0a54ea3cf98bee4c",
+        "type": "window",
+        "children": [
+          {
+            "id": "2cb9a3805055f108",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "6a320f2974046375",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "UNI/NM_QTKS ĐC.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "NM_QTKS ĐC"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical",
+        "x": 23,
+        "y": 388,
+        "width": 727,
+        "height": 779,
+        "maximize": false,
+        "zoom": 0
+      }
+    ]
+  },
+  "active": "27cfcab3a6a7526b",
   "lastOpenFiles": [
+    "UNI/NM_QTKS ĐC.md",
+    "UNI/NHAP MON.md",
+    "UNI/QTKD_NH.md",
     "UNI/Interpersonal skills.md",
     "Untitled 1.md",
-    "Untitled.md",
     "UNI/Quản lý.md",
-    "UNI/NHAP MON.md",
     "WSET.CSM/Tasting notes.md",
-    "Untitled.base",
+    "UNI/Untitled.base",
     "Untitled 1/KINH TÀI/KINH TẾ.md",
     "Untitled 1/Weekly Review/Goalll AcaraMESSII.md",
     "Pasted image 20260428091520.png",
@@ -268,7 +307,6 @@
     "Untitled 1/Weekly Review/Review.md",
     "Untitled 1.base",
     "Untitled 2.base",
-    "UNI/QTKD_NH.md",
     "UNI/MICE.md",
     "UNI/Du lịch có trách nhiệm.md",
     "UNI/Destination Management.md",
