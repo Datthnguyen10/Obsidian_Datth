@@ -2,6 +2,174 @@ Owner vs manager
 kinh doanh - customer
 quản lý - nv - internal mkt
 ldshhip vs mnmngt
+
+  Hiểu và phân tích được các khái niệm cơ bản về:
+
+khách sạn, kinh doanh khách sạn, kinh doanh lưu
+
+trú, kinh doanh ăn uống, kinh doanh các dịch vụ bổ
+
+sung trong khách sạn, khách của doanh nghiệp
+
+khách sạn, sản phẩm của doanh nghiệp khách sạn
+
+cũng như các đặc điểm của các phạm trù đó trong
+
+quá trình vận hành một doanh nghiệp khách sạn.
+
+II
+
+CLO 1.2
+
+Hiểu và phân tích được lịch sử hình thành và phát
+
+triển của hoạt động kinh doanh khách sạn trên thế
+
+giới và ở Việt nam; các xu hướng phát triển của lĩnh
+
+vực kinh doanh này trên thế giới và ở Việt nam; các
+
+ý nghĩa về kinh tế và xã hội của sự phát triển của
+
+hoạt động kinh doanh khách sạn đối với nền kinh tế
+
+của một quốc gia
+
+II
+
+CLO 1.3
+
+Giải thích được các loại hình khách sạn đang tồn tại
+
+và phát triển trên thế giới và ở Việt Nam theo các
+
+cách tiếp cận khác nhau; các đặc điểm của mỗi loại
+
+hình và khả năng phát triển ở Việt nam cho mỗi
+
+loại, cách phân hạng khách sạn đang tồn tại và phát
+
+triển trên thế giới và ở Việt Nam
+
+IV
+
+G2
+
+CLO 2.1
+
+Phân tích tình hình thực tế phân hạng khách sạn ở
+
+Việt Nam trong giai đoạn hiện nay; Nhận biết các
+
+loại hình cơ sở lưu trú ngoài khách sạn trong lĩnh
+
+vực kinh doanh lưu trú du lịch và các đặc điểm của
+
+mỗi loại hình.
+
+II
+
+CLO 2.2 Phân tích được vai trò của hoạt động Quản trị cơ sở
+
+vật chất kỹ thuật trong kinh doanh khách sạn để
+
+khai thác và sử dụng cơ sở vật chất kỹ thuật của
+
+khách sạn một cách hiệu quả.
+
+CLO 2.3
+
+Phân tích được hoạt động đầu tư xây dựng và phát
+
+triển trong kinh doanh khách sạn như: các hình thức
+
+đầu tư xây dựng trong khách sạn, quy trình đầu tư
+
+xây dựng khách sạn mới, hoạt động bảo dưỡng cơ
+
+sở vật chất kỹ thuật trong kinh doanh khách sạn.
+
+IV
+
+G3
+
+CLO 3.1
+
+Vận dụng vào việc phân tích các ưu, nhược điểm
+
+của các phương thức đầu tư phát triển hoạt động
+
+kinh doanh khách sạn
+
+III
+
+CLO 3.2 Vận dụng được các hoạt động quản trị dự án đầu tư
+
+xây dựng khách sạn. II
+
+CLO 3.3 Mô tả và áp dụng được các bước tiến hành đầu tư
+
+xây dựng và phát triển khách sạn mới. III
+
+CLO 3.4
+
+Vận dụng, thực hiện và hình thành thái độ của nhà
+
+quản trị, cụ thể là: Có thiên hướng thích được làm
+
+việc trong lĩnh vực dịch vụ; Có tính kỷ luật và tinh
+
+thần trách nhiệm khi thực hiện nhiệm vụ được giao;
+
+Có óc sáng tạo, linh hoạt và nhạy bén trong phân
+
+tích vấn đề và liên hệ thực tế; Có thiên hướng vận
+
+dụng hiệu quả các kiến thức được học; Tích cực và
+
+chủ động trong việc lập kế hoạch cá nhân cho thực
+
+hiện các bài tập được giao; Hình thành và duy trì
+
+thái độ làm việc theo phong cách của một nhà quản
+
+trị khách sạn chuyên nghiệp.
+
+III
+
+G4 CLO 4.1 Thực hiện được các hoạt động thu thập và gạn lọc
+
+thông tin về thị trường của dự án. IV
+
+CLO 4.2 Vận dụng vào việc phân tích và xử lý thông tin về
+
+thị trường cung và cầu của dự án III
+
+CLO 4.3
+
+Phân tích được số phòng còn thiếu hay thừa của thị
+
+trường để khẳng định các quan điểm ý tưởng chủ
+
+đạo của chủ đầu tư khách sạn
+
+IV
+
+G5
+
+CLO 5.1
+
+Thực hiện được các kỹ năng dự báo chi phí của dự
+
+án, dự báo doanh thu của dự án sau khi đưa vào hoạt
+
+động.
+
+III
+
+CLO 5.2 Phân tích được tính khả thi về tài chính của dự án
+
+đầu tư xây dựng khách sạn
 #### ***I.Khái niệm 
 #### 1. Khách hàng của DNKS (CSLT nói chung)
 		Nhu cầu lưu trú ít nhất 24h
