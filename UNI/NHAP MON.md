@@ -3,7 +3,7 @@ kinh doanh - customer
 quản lý - nv - internal mkt
 ldshhip vs mnmngt
 
-  Hiểu và phân tích được các khái niệm cơ bản về:
+Hiểu và phân tích được các khái niệm cơ bản về:
 
 khách sạn, kinh doanh khách sạn, kinh doanh lưu
 
@@ -173,9 +173,10 @@ CLO 5.2 Phân tích được tính khả thi về tài chính của dự án
 #### ***I.Khái niệm 
 #### 1. Khách hàng của DNKS (CSLT nói chung)
 		Nhu cầu lưu trú ít nhất 24h 
+		Là tất cả những ai có nhu cầu tiêu dùng SP của các cơ sở lưu trú DL. Có thể là: khách DL(đoạn thị trường chủ yếu, chiếm tỉ trọng lớn và vai trò qtr), khách tham quan, ng dân địa phương
 		
 Phân loại 
-- **K Du lịch - TC** (Rời nơi cư trú thường xuyên .... (gtr))
+- **K Du lịch - Tinh Chat** (Rời nơi cư trú thường xuyên .... (gtr))
 - Địa phương 
 - Tham quan (prob <24h)
 ##### Nhu cầu của KDL
