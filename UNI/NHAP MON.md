@@ -3,7 +3,8 @@ kinh doanh - customer
 quản lý - nv - internal mkt
 ldshhip vs mnmngt
 
-#### ***I.Khái niệm 
+## ***I.Khái niệm  
+
 #### 1. Khách hàng của DNKS (CSLT nói chung)
 		Nhu cầu lưu trú ít nhất 24h 
 		Là tất cả những ai có nhu cầu tiêu dùng SP của các cơ sở lưu trú DL. Có thể là: khách DL(đoạn thị trường chủ yếu, chiếm tỉ trọng lớn và vai trò qtr), khách tham quan, ng dân địa phương
