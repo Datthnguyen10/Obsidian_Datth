@@ -330,8 +330,6 @@ Yêu cầu dung lượng vốn lớn/ cố định 1 nơi - phát triển bền 
 
 - **Ưu điểm và nhược điểm của từng phương thức**
 - **So sánh các mô hình đầu tư khách sạn**
-
-
 **CLO 3.2 Vận dụng được các hoạt động quản trị dự án đầu tư xây dựng khách sạn.** 
 ## **3.2. Quản trị dự án đầu tư xây dựng khách sạn**
 - **Nội dung quản trị dự án**
