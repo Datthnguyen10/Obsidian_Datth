@@ -156,8 +156,7 @@ DV bs k bb - (3* có bể bơi - ngoài quy định thứ hạng)
 				atmosphere (được kết tinh thành từ vật chất, hoạt động quản lý, nhân viên (con người) - yếu tố bên ngoài), nhân viên..., 
 			- Giá trị ẩn - *'gtri sản phẩm người tiêu dùng **cảm nhận từ sau khi sử dụng***'
 				kết quả dịch vụ - 
-				*15 top expectations*
-
+				
 Take eg - cho sp nhà hàng
 
 **Đặc điểm từng phần trên**
