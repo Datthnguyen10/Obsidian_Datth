@@ -136,31 +136,17 @@ tượng khách, tương xứng với thứ hạng)
 - 1. HÌnh thức tồn tại của sản phẩm cấu thành
 
 
-	- vật chất (hàng hóa) - *sản xuất trước tiêu dùng sau + **trao đổi sở hữu** sau mua bán
-		(cái gì là vật chât nhưng k phải hàng hóa? - chi phí  ) 
-		- đồ ăn thức uống 
-		- souvenir
-		- tiêu dùng thông thường - amenities v facilities
-
-	- Phi vật chất (dịch vụ) - *intangible >< vật chất (cần tiêu chí để đấnh giá) 
-		- DV chính: *(cung cấp thỏa mãn nhu cầu thiết yếu (ăn uống ngủ nghỉ))* phương tiện thực hiện động cơ của chuyến đi
-			- DV cho thuê buồng ngủ 
-			- DV phục vụ ăn uống (inroom)
-		- DV bổ sung (thỏa mãn nhu cầu còn lại - phát sinh trong quá rtrinfh ở điểm đến)
-			- DV bs bắt buộc - 
-			- DV bs k bb -
-	*(đọc thêm chương QTDV - Price strategy (khả năng chi trả cao = yêu cầu cao))
+| vật chất (hàng hóa)                                                                                                                                                                                                                    | Phi vật chất (dịch vụ)                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| *sản xuất trước tiêu dùng sau + **trao đổi sở hữu** sau mua bán<br>		(cái gì là vật chât nhưng k phải hàng hóa? - chi phí  ) <br>		- đồ ăn thức uống <br>		- souvenir<br>		- tiêu dùng thông thường - amenities v facilities<br><br>		 | - *intangible >< vật chất (cần tiêu chí để đấnh giá) <br>		- DV chính: *(cung cấp thỏa mãn nhu cầu thiết yếu (ăn uống ngủ nghỉ))* phương tiện thực hiện động cơ của chuyến đi<br>			- DV cho thuê buồng ngủ <br>			- DV phục vụ ăn uống (inroom)<br>		- DV bổ sung (thỏa mãn nhu cầu còn lại - phát sinh trong quá rtrinfh ở điểm đến)<br>			- DV bs bắt buộc - <br>			- DV bs k bb -<br>	*(đọc thêm chương QTDV - Price strategy (khả năng chi trả cao = yêu cầu cao)) |
+| *sản xuất trước tiêu dùng sau + **trao đổi sở hữu** sau mua bán                                                                                                                                                                        | cần tiêu chí để đấnh giá (sự thỏa mãn (quetstionaire)                                                                                                                                                                                                                                                                                                                                                                                                                   |
+|                                                                                                                                                                                                                                        | feedback = phụ thuộc khách quan chủ quan mỗi ng + kỳ vọng(cus) + mục tiêu(cus)                                                                                                                                                                                                                                                                                                                                                                                          |
+| hard standard                                                                                                                                                                                                                          | soft standard                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| thường bán kèm v dv (HH là 1 phần của DV)                                                                                                                                                                                              |                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+|                                                                                                                                                                                                                                        |                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 
 phần cứng - DV chính +DV bs bắt buộc
 DV bs k bb - (3* có bể bơi - ngoài quy định thứ hạng)
-
-| VC/HH                                                           | DV                                                                             |     |
-| --------------------------------------------------------------- | ------------------------------------------------------------------------------ | --- |
-| *sản xuất trước tiêu dùng sau + **trao đổi sở hữu** sau mua bán | cần tiêu chí để đấnh giá (sự thỏa mãn (quetstionaire)                          |     |
-|                                                                 | feedback = phụ thuộc khách quan chủ quan mỗi ng + kỳ vọng(cus) + mục tiêu(cus) |     |
-| hard standard                                                   | soft standard                                                                  |     |
-| thường bán kèm v dv (HH là 1 phần của DV)                       |                                                                                |     |
-|                                                                 |                                                                                |     |
 	2. Theo quan điểm hệ thống 
 	- [DVKS] - là dịch vụ trọn gói bao gồm 4 yếu tố 
 		*Giá trị vật chất* 
