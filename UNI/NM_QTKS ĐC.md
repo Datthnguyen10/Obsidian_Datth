@@ -266,13 +266,64 @@ công vụ (bao gồm mice)
 - **Vai trò của cơ sở vật chất kỹ thuật**
 - **Khai thác và sử dụng hiệu quả tài sản khách sạn**
 - **Quản lý và bảo dưỡng cơ sở vật chất kỹ thuật**
+### 3.4. Xếp hạng khách sạn (tiêu chuẩn phân hạng VN)
+*Đánh giá chất lượng dịch vụ - tiêu chí csvc - chỉ liệt kê số lượng (không yêu cầu chất lượng - phải tự đánh giá)*
+	Phân loại vs Phân hạng 
+	![[Pasted image 20260428072109.png]]
+	*đỏ - nằm trong yêu cầu của bộ tiêu chuẩn của VN (không ở tiêu chuẩn TG)*
+	==??? Tại sao CDLQG bổ sung 2 yêu tố ***kiến trúc và vệ sinh*** ở trong xếp hạng tiêu chuẩn so với thế giới==
+	==??? Thực trạng của xếp hạng khách sạn VN so với tiêu chuẩn thế giới==
+### 3.5. Đặc điểm của CSVCKT KS
+### **Có mối quan hệ mật thiết và chịu sự phụ thuộc vào tài nguyên du lịch tại nơi xây dựng** 
+	CSVCKT trong kinh doanh khách sạn góp phần làm tăng giá trị, sức hấp dẫn, khả năng khai thác triệt để và toàn diện tài nguyên du lịch tại các trung tâm du lịch 
+
+### 3.6 
+2. Đòi hỏi tính đồng bộ cao trong thiết kế bố trí lắp đặt và khai thác sử dụng 
+	Đông bộ trong thiết kiến trúc bên ngoài của công trình đòi hỏi 
+		Đảm bảo tính hòa quyền và phù hợp ở mức cao nhất với môi trường văn hóa và xã hội xung quanh 
+		Thiết kế CSVCKT - kinh doanh khách sạn phải phù hợp với thể loại tài nguyên và thể loại du lịch phát triển ở đó
+		
+> 	**Điều 18. Điều kiện chung kinh doanh lưu trú du lịch** NĐ CP 92/2007 LUẬT DU LỊCH
+> 	 Cơ sở lưu trú du lịch không được xây dựng trong hoặc liền kề với khu vực thuộc phạm vi quốc phòng, an ninh quản lý, không được cản trở đến không gian của trận địa phòng không quốc gia; phải bảo đảm khoảng cách an toàn đối với trường học, bệnh viện, những nơi gây ô nhiễm hoặc có nguy cơ gây ô nhiễm.
+> 	 
+> 	 Bộ Xây dựng chủ trì, phối hợp với cơ quan quản lý nhà nước về du lịch ở Trung ương và các cơ quan liên quan quy định cụ thể khoảng cách này.
+> 	 
+> 	 Cơ sở lưu trú có cơ sở vật chất, trang thiết bị đạt tiêu chuẩn theo quy định.
+
+
+### 3.7. Một số chỉ tiêu đánh giá hiệu quả sử dụng CSVCKT trong Kinh doanh lưu trú 
+
+![[Pasted image 20260428091401.png]]
+Qhv (t=1) 
+FC = fixed cost
+Pngang - AVC(cf bien doi cho 1 phong/1dem)
+CM (Contribution margin) = do lech Ptb - AVC
+### 3.8 Các chỉ tiêu đánh giá chất lượng của CSVCKT KS (bổ sung trong gtrinh)
+Mức độ tiện nghi ( theo lý thuyết S=P-E)
+	*Sử dụng dịch vụ lưu trú - khả năng chi trả cao - G cần mọi thứ sẵn sàng tiện ích hơn, G trở nên lười biếng hơn* 
+	 *KLTN: Đánh giá định tính (sử dụng tư liệu thực tế) tiện lợi hiện đại trong trang thiết bị tiện nghi*
+Thẩm mỹ (Thuộc về Physical Evidence)
+Vệ sinh 
+An toàn 
+	Thể hiện qua slg thiết bị an toàn 
+	*??? Tại sao yếu tố 3 4 lại ảnh hưởng vào chỉ tiêu đánh giá chất lượng và trải nghiệm G*
+3.9
+Nghiên cứu xu hướng mới - *nguồn: bài báo trên các tạp chí uy tín*
+![[Pasted image 20260428091253.png]]
 
 ## **2.3. Đầu tư xây dựng và phát triển khách sạn**
 - **Các hình thức đầu tư khách sạn**
 - **Quy trình đầu tư xây dựng khách sạn mới**
 - **Hoạt động phát triển khách sạn**
 - **Bảo trì và nâng cấp khách sạn**
-
+### 4. Đầu tư xây dựng và phát triển KS
+??? Tại sao bgom phát triển 
+Yêu cầu dung lượng vốn lớn/ cố định 1 nơi - phát triển bền vững vì dựa vào yếu tố liên quan
+### 4.1 Các phương thức đầu tư 
+1. Sửa chữa nâng cấp hiện đại hóa
+2. Mua lại KS có sẵn
+3. Thuê KS
+4. Xây mới
 
 **CLO 3.1**
 ## **3.1. Các phương thức đầu tư khách sạn**
