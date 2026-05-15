@@ -193,6 +193,7 @@ Tác động của ngành du lịch
 
 ## **1.3. Phân loại và phân hạng khách sạn theo các cách tiếp cận khác nhau**
 - **Các loại hình khách sạn**
+
 - **Đặc điểm từng loại hình**
 - **Khả năng phát triển tại Việt Nam**
 **Các đặc điểm của mỗi loại hình và khả năng phát triển ở Việt nam cho mỗi loại**
