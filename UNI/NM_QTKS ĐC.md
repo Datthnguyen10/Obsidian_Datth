@@ -1,9 +1,25 @@
 ## **1.1. Khái niệm và đặc điểm kinh doanh khách sạn**
-- **Khái niệm khách sạn và kinh doanh khách sạn**
+### **Khái niệm khách sạn và kinh doanh khách sạn**
+ Đặc điểm KDKS (4)
+	KDKS (*DV cho thuê buồng ngủ over9*) phụ thuộc vào các **tài nguyên du lịch** *(tài nguyên du lịch - tạo động cơ/sức hấp dẫn với người ngoài địa phương - rời khỏi nơi lưu trú thường xuyên)*
+		- tạo ra nhu cầu lưu trú 
+		Hoạt động KDKS phụ thuộc vào TNDL như thế nào?  *(gtr - tác động thông số csvckt )*
+			-quy mô và sức chứa của TNDL - quy mô KDKS/CSLT - tính bền vững 
+			-tính chất loại hình du lịch (nghỉ dưỡng/công vụ/tham quan/...)
+				*tài nguyên tự nhiên và văn hóa 
+				(HN as công vụ - trung tâm hành chính)*
+				*dịch vụ bổ sung modified cho từng loại TNDL (nghỉ dưỡng/công vụ)*
+			- Giá trị và sức hấp dẫn TNDL (số lượng khách du lịch bị hấp dẫn tới TNDL/ tầm ảnh hưởng) (refer to kỳ quan/di sản thiên nhiên văn hóa...) - thứ hạng KS *(khả năng chi trả, avg thời gian lưu trú)*
+	KDKS đòi hỏi dung lượng  vốn cơ bản lớn (csvc + ban đầu 
+	KDKS đòi hỏi - FOH lao  động trực tiếp lớn 
+	Mang tính quy luật (gtr bổ sung)
+		Quy luật (cung cầu)
+		Quy luật kinh tế xã hội (kì nghỉ lễ Tết, hè, weekends)
+		Quy luật tâm sinh lý ()`
+		
+### **Kinh doanh lưu trú, ăn uống và dịch vụ bổ sung**
 
-- **Kinh doanh lưu trú, ăn uống và dịch vụ bổ sung**
--
-- **Khách của doanh nghiệp khách sạn**
+###  **Khách của doanh nghiệp khách sạn**
 Là tất cả những ai có nhu cầu tiêu dùng SP của các cơ sở lưu trú DL. Có thể là: khách DL (đoạn thị trường chủ yếu, chiếm tỉ trọng lớn và vai trò qtr), khách tham quan, ng dân địa phương.
 
 Phân loại 
@@ -112,24 +128,70 @@ tượng khách, tương xứng với thứ hạng)
 ⇨ Nâng cao hiệu quả h.động thu hút khách, hiệu quả kinh doanh
 ⇨ Là cơ sở cho công tác phân đoạn thị trường, phân tích dự báo thị trường của các cơ sở lưu trú.
 
-**Sản phẩm khách sạn và đặc điểm sản phẩm dịch vụ khách sạn**
+### **Sản phẩm khách sạn và đặc điểm sản phẩm dịch vụ khách sạn**
 	-> (gtr) Sản phẩm khách sạn là tất cả những dịch vụ và hàng hóa mà khách sạn cung cấp nhằm đáp ứng nhu cầu của khách hàng 
 > kể từ khi họ liên hệ với khách sạn lần đầu để dăng ký buồng cho tới khi tiêu dùng xong và rời khỏi khách sạn
+	
+	##### b. Tiêu chí phân loại 
+- 1. HÌnh thức tồn tại của sản phẩm cấu thành
+	- vật chất (hàng hóa) - *sản xuất trước tiêu dùng sau + **trao đổi sở hữu** sau mua bán
+		(cái gì là vật chât nhưng k phải hàng hóa? - chi phí  ) 
+		- đồ ăn thức uống 
+		- souvenir
+		- tiêu dùng thông thường - amenities v facilities
+
+	- Phi vật chất (dịch vụ) - *intangible >< vật chất (cần tiêu chí để đấnh giá) 
+		- DV chính: *(cung cấp thỏa mãn nhu cầu thiết yếu (ăn uống ngủ nghỉ))* phương tiện thực hiện động cơ của chuyến đi
+			- DV cho thuê buồng ngủ 
+			- DV phục vụ ăn uống (inroom)
+		- DV bổ sung (thỏa mãn nhu cầu còn lại - phát sinh trong quá rtrinfh ở điểm đến)
+			- DV bs bắt buộc - 
+			- DV bs k bb -
+	*(đọc thêm chương QTDV - Price strategy (khả năng chi trả cao = yêu cầu cao))
+
+phần cứng - DV chính +DV bs bắt buộc
+DV bs k bb - (3* có bể bơi - ngoài quy định thứ hạng)
+
+| VC/HH                                                           | DV                                                                             |     |
+| --------------------------------------------------------------- | ------------------------------------------------------------------------------ | --- |
+| *sản xuất trước tiêu dùng sau + **trao đổi sở hữu** sau mua bán | cần tiêu chí để đấnh giá (sự thỏa mãn (quetstionaire)                          |     |
+|                                                                 | feedback = phụ thuộc khách quan chủ quan mỗi ng + kỳ vọng(cus) + mục tiêu(cus) |     |
+| hard standard                                                   | soft standard                                                                  |     |
+| thường bán kèm v dv (HH là 1 phần của DV)                       |                                                                                |     |
+|                                                                 |                                                                                |     |
+	2. Theo quan điểm hệ thống 
+	- [DVKS] - là dịch vụ trọn gói bao gồm 4 yếu tố 
+		*Giá trị vật chất* 
+			- Phương tiện thực hiện dịch vụ - (Điều kiện csvc kĩ thuật - phòng giường...)
+			- Hàng hóa bán kèm - 
+		*Giá trị dịch vụ*
+			- Giá trị hiện *- 'gtri sản phẩm người tiêu dùng **cảm nhận từ trước khi sử dụng***'
+				atmosphere (được kết tinh thành từ vật chất, hoạt động quản lý, nhân viên (con người) - yếu tố bên ngoài), nhân viên..., 
+			- Giá trị ẩn - *'gtri sản phẩm người tiêu dùng **cảm nhận từ sau khi sử dụng***'
+				kết quả dịch vụ - 
+				*15 top expectations*
+
+Take eg - cho sp nhà hàng
 
 **Đặc điểm từng phần trên**
 
-**1.2. Lịch sử hình thành và phát triển ngành khách sạn**
+## **1.2. Lịch sử hình thành và phát triển ngành khách sạn**
 
 - **Lịch sử phát triển khách sạn trên thế giới**
 - **Sự phát triển ngành khách sạn tại Việt Nam**
 - **Xu hướng phát triển ngành thế giới và ở Việt nam**
-- **Vai trò kinh tế – xã hội của khách sạn  đối với nền kinh tế của một quốc gia**
+- **Vai trò kinh tế – xã hội của khách sạn  đối với nền kinh tế của một quốc gia triển trên thế giới và ở Việt Nam**
+III. Phát triển bền vững trong KDKS (Gtr)
 
+ChII. Lịch sử hình thành  (gtr)
+	trên tg và VN
+III. Các tác động của kinh doanh khách sạn 
+1. KT
+2. XH
+Tác động của ngành du lịch
+	Số nhân kinh tế (gtr)
 
-
-**triển trên thế giới và ở Việt Nam**
-**1.3. Phân loại và phân hạng khách sạn**
- **theo các cách tiếp cận khác nhau**
+## **1.3. Phân loại và phân hạng khách sạn theo các cách tiếp cận khác nhau**
 - **Các loại hình khách sạn**
 - **Đặc điểm từng loại hình**
 - **Khả năng phát triển tại Việt Nam**
