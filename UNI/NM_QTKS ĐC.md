@@ -81,8 +81,7 @@ hội có kết hợp SD dịch vụ du lịch => Khách DL thăm thân
 + có xu hướng tăng lên bởi xu hướng tăng cường giao lưu, hợp tác và tiết giảm
 các thủ tục xuất nhập cảnh giữa các nước cũng như các chính sách cho phép
 nhập cư vì mục đích chính trị và nhân đạo của nhiều quốc gia trên thế giới
-Downloaded by ??t Thành (dabblaz0@gmail.com)
-lOMoARcPSD|22078181
+
 + ở những quốc gia có số lượng kiều bào định cư ở nước ngoài đông, các doanh
 nghiệp kinh doanh lưu trú DL sẽ có nhiều cơ hội để khai thác tốt đoạn thị
 trường khách DL thăm thân
@@ -112,7 +111,11 @@ Việc phân loại khách hàng
 tượng khách, tương xứng với thứ hạng)
 ⇨ Nâng cao hiệu quả h.động thu hút khách, hiệu quả kinh doanh
 ⇨ Là cơ sở cho công tác phân đoạn thị trường, phân tích dự báo thị trường của các cơ sở lưu trú.
-- **Sản phẩm khách sạn và đặc điểm sản phẩm dịch vụ khách sạn**
+
+**Sản phẩm khách sạn và đặc điểm sản phẩm dịch vụ khách sạn**
+	-> (gtr) Sản phẩm khách sạn là tất cả những dịch vụ và hàng hóa mà khách sạn cung cấp nhằm đáp ứng nhu cầu của khách hàng 
+> kể từ khi họ liên hệ với khách sạn lần đầu để dăng ký buồng cho tới khi tiêu dùng xong và rời khỏi khách sạn
+
 **Đặc điểm từng phần trên**
 
 **1.2. Lịch sử hình thành và phát triển ngành khách sạn**
