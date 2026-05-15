@@ -2,12 +2,42 @@
 - **Khái niệm khách sạn và kinh doanh khách sạn**
 
 - **Kinh doanh lưu trú, ăn uống và dịch vụ bổ sung**
-- **Khách của doanh nghiệp khách sạn**
 -
+- **Khách của doanh nghiệp khách sạn**
+Là tất cả những ai có nhu cầu tiêu dùng SP của các cơ sở lưu trú DL. Có thể là: khách DL (đoạn thị trường chủ yếu, chiếm tỉ trọng lớn và vai trò qtr), khách tham quan, ng dân địa phương.
+
 Phân loại 
 - **K Du lịch - Tinh Chat** (Rời nơi cư trú thường xuyên .... (gtr))
-- Địa phương 
-- Tham quan (prob <24h)
+	+ chủ yếu là khách DL trong nước và khách DL quốc tế
+	+ tiêu dùng hầu hết các SP như: thuê buồng ngủ, ăn uống và các dịch vụ bổ sung,
+	giải trí khác
+	+ thời gian lưu trú bình quân dài
+	+ khả năng chi trả cao hơn
+	+ tâm lý tiêu dùng tích cực hơn
+	+ các doanh nghiệp kinh doanh lưu trú DL tại các điểm DL nghỉ dưỡng rất chú
+	trọng tới đoạn thị trường này và coi đây là đoạn thị trường chiến lược quyết
+	định sự tồn tại và phát triển lâu dài của mình
+- **Địa phương** 
+		 là người có nơi cư trú và làm việc tại nơi xây dựng KS
+	+ tiêu dùng các SP ăn uống và dịch vụ bổ sung
+	VD: hội nghị hội thảo, dịch vụ thể thao, giải trí
+	+ ít khi SD dịch vụ buồng ngủ, hoặc đa phần là khách mua lẻ với thời gian lưu
+	trú ngắn
+	+ đóng vai trò quan trọng trong việc giúp các cơ sở lưu trú du lịch duy trì hoạt
+	động kinh doanh: tăng doanh thu từ KD dịch vụ ăn uống; tổ chức hội nghị hội
+	thảo nhằm khắc phục tác động bất lợi của sự tăng, giảm của cầu du lịch dưới
+	tác động của những nhân tố có tác động đột biến, bất khả kháng như: thiên tai,
+	dịch bệnh, .
+	Khách ko phải là người địa phương: khách tham quan và khách DL
+- **Tham quan (prob <24h)**
+		- + chiếm tỷ lệ nhỏ trong tiêu dùng SP lưu trú và thời gian thuê buồng của các cơ
+	sở lưu trú DL, hầu như chỉ thuê theo giờ trong ngày mà thôi
+	+ đối tượng chủ yếu mà khách tham quan quan tâm là việc tổ chức bán các dịch
+	vụ ăn uống và 1 số dịch vụ bổ sung
+	+ chiếm tỷ trọng lớn trong tổng thị phần của các cơ sở lưu trú DL có vị trí địa lý
+	tại các trung tâm du lịch ven đô hoặc các trung tâm vui chơi giải trí nằm gần
+	các đô thị lớn, nhưng tuy nhiên, điều kiện csvckt phục vụ lưu trú cho khách
+	còn nghèo nàn.
 ##### Nhu cầu của KDL
 - Du lịch - Nhu cầu thứ yếu 
 	*Slg chuyến = tiêu chuẩn mức sống
@@ -21,7 +51,67 @@ Phân loại
 *-> Đặc điểm tiêu dùng TC
 ->Target Cus (Thời gian lưu trú, khả năng chi trả,...)*
 
-
+ Mục đích của chuyến đi của khách:
+Khách du lịch thuần túy (mục đích nghỉ ngơi, thư giãn, giải trí)
+Khách du lịch công vụ (đi công tác, tham dự sự kiện, hội nghị, hội thảo, hội chợ)
+Khách du lịch thăm thân nhân
+Khách du lịch thể thao, chữa bệnh, mua sắm, du lịch mạo hiểm--
+Khách đi du lịch chỉ với mục đích nghỉ ngơi, thư giãn, giải trí => Khách DL thuần túy
++ đây là đối tượng khách được các doanh nghiệp kinh doanh lưu trú DL tại các
+khu nghỉ dưỡng đặc biệt quan tâm
++ tâm lý tiêu dùng tích cực
++ ngân sách cho tiêu dùng DL cao
++ đối tượng khách hàng này khá khó tính, đòi hỏi khắt khe đvs chất lượng dịch
+vụ của các cơ sở lưu trú DL
++ vì thế, các cơ sở lưu trú DL có thứ hạng cao với mức chất lượng dịch vụ tốt
+thường được họ lựa chọn
+Khách với mục đích chuyến đi để giải quyết công việc => Khách DL công vụ
+VD: đi công tác, đi tham dự hội nghị, hội thảo, đi nghiên cứu thị trường, đi tìm kiếm
+cơ hội đầu tư, tìm đối tác làm ăn, ký hợp đồng, .
++ ngày nay, với sự pt mạnh mẽ của nền kinh tế, xu thế hội nhập toàn cầu trên thế
+giới => tăng mạnh số lượng khách đi tham dự vào các sự kiện, hội thảo, triển
+lãm… => chiếm tỷ trọng lớn trong tổng số lượt khách đi DL vì mục đích công
+vụ
++ du lịch MICE (Meeting Incentive Conference Event) trở thành 1 loại hình DL
+đặc thù
++ thị trường khách DL MICE cũng trở thành thị trường DL đầy tiềm năng đvs các
+doanh nghiệp kinh doanh lưu trú DL ở hầu hết các quốc gia phát triển DL
+Khách đi DL với mục đích thăm người thân, giải quyết các mối quan hệ gia đình và xã
+hội có kết hợp SD dịch vụ du lịch => Khách DL thăm thân
++ có xu hướng tăng lên bởi xu hướng tăng cường giao lưu, hợp tác và tiết giảm
+các thủ tục xuất nhập cảnh giữa các nước cũng như các chính sách cho phép
+nhập cư vì mục đích chính trị và nhân đạo của nhiều quốc gia trên thế giới
+Downloaded by ??t Thành (dabblaz0@gmail.com)
+lOMoARcPSD|22078181
++ ở những quốc gia có số lượng kiều bào định cư ở nước ngoài đông, các doanh
+nghiệp kinh doanh lưu trú DL sẽ có nhiều cơ hội để khai thác tốt đoạn thị
+trường khách DL thăm thân
+Khách đi DL với mục đích khác như tham dự vào các sự kiện thể thao hoặc đi vì mục
+đích chữa bệnh, mua sắm, mạo hiểm => Khách DL thể thao, khách DL chữa bệnh,
+khách DL mua sắm hay khách DL mạo hiểm. Lý do đi DL ngày càng đa dạng vì chất
+lượng cuộc sống ngày càng cao, đời sống tinh thần ngày càng đòi hỏi phải được cải
+thiện ở mức cao hơn.
+● Hình thức tổ chức chuyến đi của khách:
+Khách du lịch đi thông qua tổ chức
+Khách đi không thông qua tổ chức (khách vãng lai hoặc tự tìm hiểu và đăng kí dvụ)--
+Khách tiêu dùng SP của các cơ sở lưu trú DL thông qua sự giúp đỡ của các tổ chức
+trung gian => Khách DL thông qua tổ chức
++ khách hàng đăng ký đặt buồng, SD các SP khác thông qua các đại lý DL, các
+công ty lữ hành
++ có thể thanh toán trước, tiêu dùng theo giá trọn gói
++ khách được phục vụ theo những “đặt hàng” trước
+Khách tự tổ chức tiêu dùng SP của cơ sở lưu trú DL => Khách đi ko thông qua tổ
+chức
++ khách tự tìm hiểu về cơ sở lưu trú DL
++ tự đăng ký đặt buồng trước khi tới hoặc có thể là khách vãng lai đi qua và tình
+cờ rẽ vào thuê buồng ngủ
++ thường là khách lẻ, đi với số lượng nhỏ hoặc là những khách hàng thường
+xuyên trung thành của các cơ sở lưu trú DL
+Việc phân loại khách hàng
+⇨ Xây dựng chính sách sản phẩm (gần vs sự kì vọng, mong muốn tiêu dùng của từng nhóm đối
+tượng khách, tương xứng với thứ hạng)
+⇨ Nâng cao hiệu quả h.động thu hút khách, hiệu quả kinh doanh
+⇨ Là cơ sở cho công tác phân đoạn thị trường, phân tích dự báo thị trường của các cơ sở lưu trú.
 - **Sản phẩm khách sạn và đặc điểm sản phẩm dịch vụ khách sạn**
 **Đặc điểm từng phần trên**
 
