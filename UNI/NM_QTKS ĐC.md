@@ -3,6 +3,7 @@
 
 - **Kinh doanh lưu trú, ăn uống và dịch vụ bổ sung**
 - **Khách của doanh nghiệp khách sạn**
+-
 Phân loại 
 - **K Du lịch - Tinh Chat** (Rời nơi cư trú thường xuyên .... (gtr))
 - Địa phương 
