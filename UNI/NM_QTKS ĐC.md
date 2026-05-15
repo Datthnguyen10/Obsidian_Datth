@@ -200,19 +200,74 @@ Tác động của ngành du lịch
 - **Hệ thống phân hạng khách sạn**
 - **Phân hạng khách sạn ở Việt Nam và thế giới**
 
-**CLO 2.1**
-
-**Phân tích tình hình thực tế phân hạng khách sạn ở Việt Nam trong giai đoạn hiện nay; Nhận biết cácloại hình cơ sở lưu trú ngoài khách sạn trong lĩnh**
-**2.1. Các loại hình cơ sở lưu trú du lịch**
-- **Cơ sở lưu trú ngoài khách sạn**
+**CLO 2.1** 
+**Phân tích tình hình thực tế phân hạng khách sạn ở Việt Nam trong giai đoạn hiện nay; Nhận biết các loại hình cơ sở lưu trú ngoài khách sạn trong lĩnh**
+## **2.1. Các loại hình cơ sở lưu trú du lịch**
+- **Cơ sở lưu trú ngoài khách sạn** 
 - **Đặc điểm của từng loại hình lưu trú**
+	5 8? loại - tiêu chuẩn phân hạng ??
+- Motel - 
+	- TC - Gia đình trẻ, thanh niên - Thanh toán trung bình
+		 - Lái xe - thanh toán thấp
+- Highway hotel vs Motel
+- Làng du lịch (gtr) - cơ sở KD lưu trú du lịch - quần thể khép kín - có quy hoạch -mô hình làng gồm nhiều bungalow (dưới 2 tầng)..., 
+	- Vị trí địa lý - Giàu TNTN
+	- Cách thiết kế xây dựng 
+	- Khách MT (ai? đặc điểm tiêu dùng, thu nhập, chi tiêu bình quân, giới tính, )
+		- Theo đoàn theo tổ chức 
+		- Trung niên - Chi trả cao, tgian lưu trú dài, nhiều tgian rỗi
+	- SP cung cấp 
+	- Giá bán
+	- VD: Làng du lịch hành hương
+- Lều trại
+- Căn hộ DL
+- Biệt thự
+- Nhà nghỉ du lịch 
+- Homestay
+- Các loại khác
+	Làng nghề du lịch - đơn vị hành chính - điểm đến - khai thác kinh doanh (souvenir + nhu cầu phát sinh)
+		vd local guide,  ,homestay
+III. Phân loại 
+5 tiêu chí 
+1. Vị trí địa lý (3 loại theo tiêu chuẩn VN - city, nghỉ dưỡng, quá cảnh)
+	5 loại theo TC mỹ
+	- city hotel 
+	- resort - nghỉ dưỡng 
+	- ven đô (surburban)
+	- ven đường hw
+	- sân bay ap
+công vụ (bao gồm mice)
 
-**2.2. Quản trị cơ sở vật chất kỹ thuật khách sạn**
+2. Theo mức cung cấp dịch vụ (4)
+	Hạng sang - luxry - thiết bị csvc hiện đại
+	Full serservice 
+	Limited Srvice
+	Economy
+3. Phan loại theo giá bán (5)
+		Cao nhất 80 - 100
+		Cao
+		Tbinh
+		bình dân
+		Thấp nhất  (budget)
+4. Theo quy mô phòng (gtr)
+	Nhỏ 
+	Tbinh 
+	Lớn 
+
+5. Hình thức sỡ hữu và quản lý 
+		Tư nhân 
+		nhà nước
+		Liên doanh liên kết 
+		**khách sạn độc lập** một chủ đầu tư (do cá nhân/gia đình sở hữu, tự quản lý hoặc thuê người quản lý, có thể gia nhập các liên minh kinh doanh) 
+		Độc lập tự chủ trong kinh doanh, quản lý, tổ chức hoạt động
+		**khách sạn chuỗi/tập đoàn** (thuộc sở hữu của công ty, hoạt động qua quản lý trực tiếp hoặc thỏa thuận nhượng quyền)
+
+## **2.2. Quản trị cơ sở vật chất kỹ thuật khách sạn**
 - **Vai trò của cơ sở vật chất kỹ thuật**
 - **Khai thác và sử dụng hiệu quả tài sản khách sạn**
 - **Quản lý và bảo dưỡng cơ sở vật chất kỹ thuật**
 
-**2.3. Đầu tư xây dựng và phát triển khách sạn**
+## **2.3. Đầu tư xây dựng và phát triển khách sạn**
 - **Các hình thức đầu tư khách sạn**
 - **Quy trình đầu tư xây dựng khách sạn mới**
 - **Hoạt động phát triển khách sạn**
@@ -220,24 +275,24 @@ Tác động của ngành du lịch
 
 
 **CLO 3.1**
-**3.1. Các phương thức đầu tư khách sạn**
+## **3.1. Các phương thức đầu tư khách sạn**
 
 - **Ưu điểm và nhược điểm của từng phương thức**
 - **So sánh các mô hình đầu tư khách sạn**
 
 
 **CLO 3.2 Vận dụng được các hoạt động quản trị dự án đầu tư xây dựng khách sạn.** 
-**3.2. Quản trị dự án đầu tư xây dựng khách sạn**
+## **3.2. Quản trị dự án đầu tư xây dựng khách sạn**
 - **Nội dung quản trị dự án**
 - **Tổ chức và kiểm soát dự án**
 
 **CLO 3.3 Mô tả và áp dụng được các bước tiến hành đầu tư xây dựng và phát triển khách sạn mới.** 
-**3.3. Quy trình đầu tư xây dựng khách sạn mới**
+## **3.3. Quy trình đầu tư xây dựng khách sạn mới**
 - **Các bước chuẩn bị đầu tư**
 - **Triển khai xây dựng và đưa vào vận hành**
 
 **trị khách sạn chuyên nghiệp.**
-**3.4. Phẩm chất và kỹ năng của nhà quản trị khách sạn**
+## **3.4. Phẩm chất và kỹ năng của nhà quản trị khách sạn**
 - **Có thiên hướng và sự yêu thích làm việc trong lĩnh vực dịch vụ.**
     
 - **Có tính kỷ luật cao và tinh thần trách nhiệm trong việc thực hiện các nhiệm vụ được giao.**
@@ -250,18 +305,18 @@ Tác động của ngành du lịch
     
 - **Hình thành và duy trì thái độ làm việc theo phong cách của một nhà quản trị.**
 
-**4.1. Thu thập và xử lý thông tin thị trường**
+## **4.1. Thu thập và xử lý thông tin thị trường**
 
 - **Nguồn thông tin thị trường**
 - **Phương pháp thu thập và chọn lọc thông tin**
 
-**4.2. Phân tích cung – cầu thị trường khách sạn**
+## **4.2. Phân tích cung – cầu thị trường khách sạn**
 
 - **Phân tích cầu lưu trú**
 - **Phân tích nguồn cung khách sạn**
 - **Xử lý và đánh giá dữ liệu thị trường**
 
-**4.3. Phân tích nhu cầu phòng khách sạn**
+## **4.3. Phân tích nhu cầu phòng khách sạn**
 
 - **Xác định tình trạng thiếu/thừa phòng**
 - **Đánh giá cơ hội đầu tư khách sạn**
@@ -269,13 +324,13 @@ Tác động của ngành du lịch
 - **Phân tích được số phòng còn thiếu hay thừa của thị trường để khẳng định các quan điểm ý tưởng chủ đạo của chủ đầu tư khách sạn**
 
 
-**5.1. Dự báo tài chính dự án khách sạn**
+## **5.1. Dự báo tài chính dự án khách sạn**
 
 - **Dự báo chi phí đầu tư**
 - **Dự báo doanh thu vận hành**
 - **Các yếu tố ảnh hưởng đến doanh thu và chi phí**
 
-**5.2. Phân tích tính khả thi tài chính**
+## **5.2. Phân tích tính khả thi tài chính**
 
 - **Phân tích hiệu quả tài chính dự án**
 - **Đánh giá khả năng sinh lời**
