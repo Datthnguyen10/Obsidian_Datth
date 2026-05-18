@@ -370,3 +370,18 @@ Yêu cầu dung lượng vốn lớn/ cố định 1 nơi - phát triển bền 
 - **Phân tích hiệu quả tài chính dự án**
 - **Đánh giá khả năng sinh lời**
 - **Đánh giá tính khả thi của dự án khách sạn**
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
