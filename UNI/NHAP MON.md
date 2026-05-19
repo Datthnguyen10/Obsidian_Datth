@@ -215,3 +215,16 @@ Yêu cầu dung lượng vốn lớn/ cố định 1 nơi - phát triển bền 
 3. Thuê KS
 4. Xây mới
 
+quản rtij dự án gtr 
+Lý thuyết (gtr)
+Gđ 1 giai đoạn hình thành 
+	báo cáo dự án đầu tư kinh tế kỹ thuật
+gđ 2 thực hiện (tiền thi công)
+	Điều hành quản lý chung 
+	tư vấn tuyern chọn nhà thaaufa thiết kế
+	quản lý hợp đồng tư vấn 
+	triển khai công tác thiest kế khách sạn và thủ tục phê duyệt hiết kế
+	 chuản bị giai đoạn thi công xây dựng ks 
+	 xác định thẩm định dự toán tổng dự toán công trnfh
+	 lập hồ sơ mời thầu, đấu thầu
+gđ 3
