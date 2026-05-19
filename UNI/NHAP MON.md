@@ -210,7 +210,7 @@ Nghiên cứu xu hướng mới - *nguồn: bài báo trên các tạp chí uy t
 Yêu cầu dung lượng vốn lớn/ cố định 1 nơi - phát triển bền vững vì dựa vào yếu tố liên quan
 ## 4.1 Các phương thức đầu tư 
 1. Sửa chữa nâng cấp hiện đại hóa
-(sft legend) - giữ csvc
+(sft legend) - giữ csvc chịu ràng buộc 
 2. Mua lại KS có sẵn - (k sửa)
 3. Thuê KS
 4. Xây mới
