@@ -227,4 +227,17 @@ gđ 2 thực hiện (tiền thi công)
 	 chuản bị giai đoạn thi công xây dựng ks 
 	 xác định thẩm định dự toán tổng dự toán công trnfh
 	 lập hồ sơ mời thầu, đấu thầu
-gđ 3
+gđ 3 thi công xd
+	quản lý chất lượng/ tiến độ/ chi phí/ hợp đồng
+gdd4 kết thúc
+	Nghiệm thu bàn giao 
+	quyết toán
+	bảo hành bảo trì
+
+Các gđ nghiên cứu khả thi - xd ptks
+	1 Nghiên cứu khả thi về thị trường 
+	2 Phân tích tài chính dự kiến
+	3 Giai đoạn phát triển
+	4 
+	5
+	6
