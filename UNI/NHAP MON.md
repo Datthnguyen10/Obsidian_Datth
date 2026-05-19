@@ -236,7 +236,7 @@ gdd4 kết thúc
 
 Các gđ nghiên cứu khả thi - xd ptks
 	1 Nghiên cứu khả thi về thị trường 
-		
+		Thu thập & chọn lọc infor: về thị trường mục tiêu 
 	2 Phân tích tài chính dự kiến
 	3 Giai đoạn phát triển
 	4 thực hiện
