@@ -236,7 +236,7 @@ gdd4 kết thúc
 
 Các gđ nghiên cứu khả thi - xd ptks
 	1 Nghiên cứu khả thi về thị trường 
-		Thu thập & chọn lọc infor: về thị trường mục tiêu 
+		Thu thập & chọn lọc infor: về thị trường mục tiêu + thu thập về cung trước, về KS đối thủ trong tương lai (từ đó suy ra lượng cầu ra sao) + về tất cả các KS tại điểm đến, cùng hạng sao
 	2 Phân tích tài chính dự kiến
 	3 Giai đoạn phát triển
 	4 thực hiện
