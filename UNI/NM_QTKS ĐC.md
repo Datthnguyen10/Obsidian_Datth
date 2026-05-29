@@ -2,6 +2,7 @@
 ### **Khái niệm khách sạn và kinh doanh khách sạn**
  Đặc điểm KDKS (4)
 	KDKS (*DV cho thuê buồng ngủ over9*) phụ thuộc vào các **tài nguyên du lịch** *(tài nguyên du lịch - tạo động cơ/sức hấp dẫn với người ngoài địa phương - rời khỏi nơi lưu trú thường xuyên)*
+	Là h.động kinh doanh của các cơ sở lưu trú DL; dựa trên việc cung cấp các dvu lưu trú, ăn uống, dvu bổ sung, đáp ứng nhu cầu lưu lại tạm thời của khách DL. + nghĩa hẹp: hoạt động cho thuê buồng ngủ phục vụ nhu cầu ngủ nghỉ cho khách vãng lai. + nghĩa rộng: hoạt động KD các dvu là thỏa mãn nhu cầu nghỉ ngơi và ăn uống cho khách hàng từ nơi khác đến.
 		- tạo ra nhu cầu lưu trú 
 		Hoạt động KDKS phụ thuộc vào TNDL như thế nào?  *(gtr - tác động thông số csvckt )*
 			-quy mô và sức chứa của TNDL - quy mô KDKS/CSLT - tính bền vững 
