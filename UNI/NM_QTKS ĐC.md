@@ -22,21 +22,51 @@
 		quy hoạch kiến trúc xây dựng ko phù hợp với đặc điểm của TNDL => làm giá
 		trị và sức hấp dẫn của TNDL tại điểm DL bị giảm đi => lâu dài: ảnh hưởng đến
 		sự pt bền vững của cả vùng DL
-
 			-quy mô và sức chứa của TNDL - quy mô KDKS/CSLT - tính bền vững 
 			-tính chất loại hình du lịch (nghỉ dưỡng/công vụ/tham quan/...)
 				*tài nguyên tự nhiên và văn hóa 
 				(HN as công vụ - trung tâm hành chính)*
 				*dịch vụ bổ sung modified cho từng loại TNDL (nghỉ dưỡng/công vụ)*
 			- Giá trị và sức hấp dẫn TNDL (số lượng khách du lịch bị hấp dẫn tới TNDL/ tầm ảnh hưởng) (refer to kỳ quan/di sản thiên nhiên văn hóa...) - thứ hạng KS *(khả năng chi trả, avg thời gian lưu trú)*
+	**KDKS đòi hỏi dung lượng  vốn cơ bản lớn (csvc + ban đầu** 
+		Tại sao cần vốn lớn? (cả đầu tư và liên tục)
+		Xuất phát từ tính chất lượng cao của sản phẩm của KS (phương tiện thực hiện dvu, hàng
+		hóa bán kèm, gtri hiện, gtri ẩn) + chi phí xây dựng cơ sở hạ tầng (đường sá, hệ thống điện
+		nước, mặt bằng…) +hoạt động duy tu bảo dưỡng.
+		=> cơ quan quản lý nhà nước tính toán số lượng và loại hình KS + chính sách kk đầu tư
+		- Đặc điểm này xuất phát từ nguyên nhân do yêu cầu về tính chất lượng cao của
+		SP mà các CSLT DL cung cấp cho khách, đỏi hỏi các CSLT phải có CLC ngay từ
+		khi bắt đầu xây dựng
+		- Mà chất lg của CSVCKT phụ thuộc vào thứ hạng của chúng, các trang thiết bị
+		bên trong cũng đòi hỏi phải CLC, đẹp, sang trọng
+		- Chi phí ban đầu cao do chi phí xây dựng cơ sở hạ tầng cao, chi phí đất đai để
+		SD,..
+	**KDKS đòi hỏi - FOH lao  động trực tiếp lớn** 
+		- sản phẩm dvu chủ yếu do con ng trực tiếp tạo ra + tính chuyên môn hóa của mỗi khu vực +
+		tính thời vụ (in season, off season, vùng DL, vùng hẻo lánh)
+		- KD KS là lvuc KD dịch vụ => SP dvu của các CSLT du lịch chủ yếu do những
+		nhân viên phục vụ trực tiếp tạo ra
+		- CSLT có thứ hạng cao => dvu được cung cấp phải có CLC, ko cho phép có lỗi
+		(zero defect)
+		- CSLT phân công bố trí cvc cho nhân viên phục vụ theo hướng chuyên môn hóa
+		cao, mỗi người 1 cvc => khả năng thay thế lẫn nhau hầu như là ko thể =>
+		Nhiều nhân viên, số lượng tăng lên cùng mưcs tăng quy mô và thứ hạng CSLT
+		- Tgian lao động là 24/7 đvs các CSLT hoạt động quanh năm. Do đó, các doanh
+		nghiệp SD 1 số lượng lớn lao động phục vụ trong mùa vụ chính. Với đặc điểm
+		này, các DN cũng phải đối mặt với kh2 về việc giảm thiểu hợp lý chi phí lao
+		động trực tiếp vào off season
+		- Vùng sâu cùng xa, cách các trung tâm đo thị lớn => sử dụng lao động là người
+		dân địa phương ko có trình độ chuyên môn => CSLT bỏ ra 1 chi phí lớn cho
+		công tác đào tạo kỹ năng nghề nghiệp chuyên sâu cho người lao động
+	**Mang tính quy luật (gtr bổ sung)**
+		Quy luật nào chi phối h.động nào? Làm sao để khai thác, sử dụng hiệu quả?
+		-Quy luật tự nhiên: (khí hậu)=> có thể dẫn đến thất nghiệp chu kỳ=> cần phải kết hợp nhiều
+		loại hình cơ sở lưu trú DL, thu hút các đoạn thị trường phù hợp, thực hiện các hoạt động làm
+		giảm tác động của tính thời vụ
+		-Quy luật kt-xh: (nhân lực, vốn đầu tư, cơ sở vật chất, quản lí) hiện tượng thất nghiệp hàng
+		loạt theo chu kỳ => tác động xấu đến đs kt-xh
+		-Quy luật tâm lý:
 
-	KDKS đòi hỏi dung lượng  vốn cơ bản lớn (csvc + ban đầu 
-	KDKS đòi hỏi - FOH lao  động trực tiếp lớn 
-	Mang tính quy luật (gtr bổ sung)
-		Quy luật (cung cầu)
-		Quy luật kinh tế xã hội (kì nghỉ lễ Tết, hè, weekends)
-		Quy luật tâm sinh lý ()`
-		
 ### **Kinh doanh lưu trú, ăn uống và dịch vụ bổ sung**
 Kinh doanh lưu trú là hoạt động KD của các cơ sở lưu trú trong việc cung cấp các dvu lưu trú, ăn uống và các dvu bổ sung nhằm thỏa mãn nhu cầu lưu lại tạm thời của khách DL tại 1 tỉnh, 1 vùng, 1 quốc gia.
 + nghĩa hẹp (phạm vi 1 doanh nghiệp): h.động KD dvu cho thuê buồng ngủ
