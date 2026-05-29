@@ -9,8 +9,8 @@
 		– Tài nguyên du lịch là… => tác động mạnh tới quyết định đầu tư và chính sách kinh doanh
 		+ chính sách quản lí, quy hoạch
 		⇨ Cần tuân thủ nguyên tắc phát triển bền vững+ nghiên cứu kĩ đặc thù của tài nguyên DL
-		- Phụ thuộc bởi vì TNDL là yếu tố tạo ra sự thúc đẩy, thôi thúc và thu hút con
-		người rời khỏi nơi cư trú thường xuyên để đi DL => TNDL tác động mạnh đến
+		**- Phụ thuộc bởi vì TNDL là yếu tố tạo ra sự thúc đẩy, thôi thúc và thu hút con**
+		**người rời khỏi nơi cư trú thường xuyên để đi DL** => TNDL tác động mạnh đến
 		quyết định đầu tư và các chính sách kinh doanh của các CSLT
 		- Giá trị và sức hấp dẫn của TNDL quyết định sự lựa chọn thứ hạng và chất
 		lượng dvu của CSLT DL ở điểm đến DL
