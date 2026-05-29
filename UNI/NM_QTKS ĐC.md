@@ -7,12 +7,32 @@
 **ĐẶC ĐIỂM HĐ KDKS**
 		- tạo ra nhu cầu lưu trú 
 		Hoạt động KDKS phụ thuộc vào TNDL như thế nào?  *(gtr - tác động thông số csvckt )*
+			Phụ thuộc vào tài nguyên DL:
+Tại sao phụ thuộc? cái j phụ thuộc cái j?
+– Tài nguyên du lịch là… => tác động mạnh tới quyết định đầu tư và chính sách kinh doanh
++ chính sách quản lí, quy hoạch
+⇨ Cần tuân thủ nguyên tắc phát triển bền vững+ nghiên cứu kĩ đặc thù của tài nguyên DL
+- Phụ thuộc bởi vì TNDL là yếu tố tạo ra sự thúc đẩy, thôi thúc và thu hút con
+người rời khỏi nơi cư trú thường xuyên để đi DL => TNDL tác động mạnh đến
+quyết định đầu tư và các chính sách kinh doanh của các CSLT
+- Giá trị và sức hấp dẫn của TNDL quyết định sự lựa chọn thứ hạng và chất
+lượng dvu của CSLT DL ở điểm đến DL
+- Mặt #: khi các đkien khách quan (tự nhiên, kte, chtr, xh) tác động làm thay đổi
+gtri và sức hấp dẫn của tài nguyên DL của 1 điểm đến sẽ tác động đến cầu DL
+=> CSLT phải điều chỉnh kịp thời chính sách KD cho phù hợp
+- TNDL chịu sự phụ thc vào chính các CSLT đang hoạt động ở đó
+- VD: nếu các CSLT được khai thác quá mức cho phép svs sức chứa của TNDl,
+quy hoạch kiến trúc xây dựng ko phù hợp với đặc điểm của TNDL => làm giá
+trị và sức hấp dẫn của TNDL tại điểm DL bị giảm đi => lâu dài: ảnh hưởng đến
+sự pt bền vững của cả vùng DL
+
 			-quy mô và sức chứa của TNDL - quy mô KDKS/CSLT - tính bền vững 
 			-tính chất loại hình du lịch (nghỉ dưỡng/công vụ/tham quan/...)
 				*tài nguyên tự nhiên và văn hóa 
 				(HN as công vụ - trung tâm hành chính)*
 				*dịch vụ bổ sung modified cho từng loại TNDL (nghỉ dưỡng/công vụ)*
 			- Giá trị và sức hấp dẫn TNDL (số lượng khách du lịch bị hấp dẫn tới TNDL/ tầm ảnh hưởng) (refer to kỳ quan/di sản thiên nhiên văn hóa...) - thứ hạng KS *(khả năng chi trả, avg thời gian lưu trú)*
+
 	KDKS đòi hỏi dung lượng  vốn cơ bản lớn (csvc + ban đầu 
 	KDKS đòi hỏi - FOH lao  động trực tiếp lớn 
 	Mang tính quy luật (gtr bổ sung)
