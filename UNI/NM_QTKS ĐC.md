@@ -504,6 +504,7 @@ Nghiên cứu xu hướng mới - *nguồn: bài báo trên các tạp chí uy t
 ***
 
 ## **2.3. Đầu tư xây dựng và phát triển khách sạn**
+***Là hoạt động sử dụng các nguồn lực (tài chính, lao động, tài nguyên DL, tài sản vật chất trong hiện tại để tiến hành h.động KD các dvu lưu trú, ăn uống, dvu bổ sung, nhằm thu về lợi nhuận và đảm bảo sự phát triển bền vững lâu dài.***
 - **Các hình thức đầu tư khách sạn**
 - **Quy trình đầu tư xây dựng khách sạn mới**
 - **Hoạt động phát triển khách sạn**
@@ -517,7 +518,6 @@ Yêu cầu dung lượng vốn lớn/ cố định 1 nơi - phát triển bền 
 3. Thuê KS
 4. Xây mới
 
-**CLO 3.1**
 ## **3.1. Các phương thức đầu tư khách sạn**
 
 - **Ưu điểm và nhược điểm của từng phương thức**
