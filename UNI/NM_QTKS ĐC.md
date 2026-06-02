@@ -72,10 +72,7 @@ Kinh doanh lưu trú là hoạt động KD của các cơ sở lưu trú trong v
 + nghĩa hẹp (phạm vi 1 doanh nghiệp): h.động KD dvu cho thuê buồng ngủ
 + nghĩa rộng (phạm vi ngành): h.động KD các cslt trong việc cung cấp các dịch vụ lưu trú ăn uống và các dịch vụ bổ sung nhằm thỏa mãn như cầu lưu lại tạm thời của khách du lịch 
 ###  **Khách của doanh nghiệp khách sạn**
-Là tất cả những ai có nhu cầu tiêu dùng SP của các cơ sở lưu trú DL
-
-. 
-Có thể là: khách DL (đoạn thị trường chủ yếu, chiếm tỉ trọng lớn và vai trò qtr), khách tham quan, ng dân địa phương.
+Là tất cả những ai có nhu cầu tiêu dùng SP của các cơ sở lưu trú DL. Có thể là: khách DL (đoạn thị trường chủ yếu, chiếm tỉ trọng lớn và vai trò qtr), khách tham quan, ng dân địa phương
 
 **Phân loại** 
 **Tính chất tiêu dùng và nguồn gốc**
