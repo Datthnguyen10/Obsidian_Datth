@@ -317,13 +317,16 @@ Tác động của ngành du lịch
 - **Hệ thống phân hạng khách sạn**
 - **Phân hạng khách sạn ở Việt Nam và thế giới**
 **2.1. Các loại hình cơ sở lưu trú du lịch**
-So sánh với các loại hình cơ sở lưu trú khác:***
-	5 8? loại - tiêu chuẩn phân hạng ??
-	- Motel - 
-		- TC - Gia đình trẻ, thanh niên - Thanh toán trung bình
-			 - Lái xe - thanh toán thấp
-	- Highway hotel vs Motel
-	- Làng du lịch (gtr) - cơ sở KD lưu trú du lịch - quần thể khép kín - có quy hoạch -mô hình làng gồm nhiều bungalow (dưới 2 tầng)..., 
+**MỘT SỐ LOẠI HÌNH CSLT DL khác ngoài KS**
+**6 loại**
+	**Motel** 
+		KS bên đường motel là KS được xây dựng gần đường giao thông, gắn với việc cung cấp nhiên liệu, bảo dưỡng, sửa chữa phương tiện vận chuyển và cung cấp các dvu cần thiết pvu khách DL
+		- Sản phẩm chủ yếu: dvu buồng ngủ (tự phục vụ), dvu bổ sung (xăng, xe)
+		- Đối tg khách: ng đi lại sử dụng phương tiện vận chuyển trên các đg quốc lộ
+			- TC - Gia đình trẻ, thanh niên - Thanh toán trung bình
+				 - Lái xe - thanh toán thấp
+		- Highway hotel vs Motel
+	Làng du lịch (gtr) - cơ sở KD lưu trú du lịch - quần thể khép kín - có quy hoạch -mô hình làng gồm nhiều bungalow (dưới 2 tầng)..., 
 		- Vị trí địa lý - Giàu TNTN
 		- Cách thiết kế xây dựng 
 		- Khách MT (ai? đặc điểm tiêu dùng, thu nhập, chi tiêu bình quân, giới tính, )
@@ -350,8 +353,6 @@ So sánh với các loại hình cơ sở lưu trú khác:***
 	- ven đô (surburban)
 	- ven đường hw
 	- sân bay ap
-
-
 2. Theo mức cung cấp dịch vụ (4)
 	Hạng sang - luxry - thiết bị csvc hiện đại
 	Full serservice 
@@ -368,14 +369,13 @@ So sánh với các loại hình cơ sở lưu trú khác:***
 	KS lớn
 	KS vừa
 	KS nhỏ
-
 5. Hình thức sỡ hữu và quản lý 
-		Tư nhân 
-		nhà nước
-		Liên doanh liên kết 
 		**khách sạn độc lập** một chủ đầu tư (do cá nhân/gia đình sở hữu, tự quản lý hoặc thuê người quản lý, có thể gia nhập các liên minh kinh doanh) 
 		Độc lập tự chủ trong kinh doanh, quản lý, tổ chức hoạt động
 		**khách sạn chuỗi/tập đoàn** (thuộc sở hữu của công ty, hoạt động qua quản lý trực tiếp hoặc thỏa thuận nhượng quyền)
+		**Chuỗi liên kết sở hữu
+		Chuổi liên kết nhượng quyền
+		Chuỗi hợp đồng quản lý**
 
 
 **CLO 2.1** 
@@ -430,6 +430,13 @@ Xếp hạng KS:
 	● Là căn cứ để chủ đầu tư xét duyệt, quyết định cấp vốn đầu tư, quyết định nâng cấp KS
 	● Là căn cứ để khách hàng biết đc khả năng, mức độ phục vụ của từng hạng KS
 
+
+| Các tiêu chuẩn ở VN                                                                                                                                                                                     | Các tiêu chuẩn ở thế giới                                                                                         |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| Vị trí kiến trúc<br>● Trang thiết bị tiện nghi<br>● Dvu và chất lượng phục vụ<br>● Người quản lí, nhân viên phục vụ<br>● Bảo vệ mội trg, an ninh, phòng chống cháy nổ, an toàn vệ sinh thực<br>phẩm<br> | Kiến trúc KS<br>● Trang thiết bị, tiện nghi<br>● Cán bộ, công nhân viên<br>● Dvu và các mặt hàng<br>phục vụ khách |
+| Phân loại <br>- KS thành phố<br>- KS nghỉ dưỡng<br>- KS nổi<br>- KS bên đường                                                                                                                           |                                                                                                                   |
+|                                                                                                                                                                                                         |                                                                                                                   |
+
 *Đánh giá chất lượng dịch vụ - tiêu chí csvc - chỉ liệt kê số lượng (không yêu cầu chất lượng - phải tự đánh giá)*
 	Phân loại vs Phân hạng 
 	![[Pasted image 20260428072109.png]]
@@ -472,7 +479,10 @@ An toàn
 	*??? Tại sao yếu tố 3 4 lại ảnh hưởng vào chỉ tiêu đánh giá chất lượng và trải nghiệm G*
 3.9
 Nghiên cứu xu hướng mới - *nguồn: bài báo trên các tạp chí uy tín*
+
 ![[Pasted image 20260428091253.png]]
+***CÂU HỎI CH2***
+***
 
 ## **2.3. Đầu tư xây dựng và phát triển khách sạn**
 - **Các hình thức đầu tư khách sạn**
