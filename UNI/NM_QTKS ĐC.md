@@ -266,7 +266,7 @@ DV bs k bb - (3* có bể bơi - ngoài quy định thứ hạng)
 	25/12/2002 Hiệp hội Du lịch Việt Nam
 	31/07/2007: Bộ văn hóa, thể thao và du lịch VN
 	
-	3, Một số xu hướng cơ bản trong phát triển: 7 xu hướng
+	***3, Một số xu hướng cơ bản trong phát triển: 7 xu hướng***
 	- Áp dụng các thành tựu khoa học kĩ thuật để cải tạo, hoàn thiện và hiện đại hóa cơ sở vật chất kĩ thuật =>tăng sức cạnh tranh.
 	- Tăng nhanh về số lượng.
 	- Thay đổi tỷ trọng giữa các loại hình cơ sở lưu trú.
