@@ -340,16 +340,17 @@ So sánh với các loại hình cơ sở lưu trú khác:***
 	- Các loại khác
 		Làng nghề du lịch - đơn vị hành chính - điểm đến - khai thác kinh doanh (souvenir + nhu cầu phát sinh)
 			vd local guide,  ,homestay
-III. Phân loại 
+
+**III. Phân loại** 
 5 tiêu chí 
 1. Vị trí địa lý (3 loại theo tiêu chuẩn VN - city, nghỉ dưỡng, quá cảnh)
 	5 loại theo TC mỹ
-	- city hotel 
+	- KS thành phố (city)/ KS công vụ(bussiness)
 	- resort - nghỉ dưỡng 
 	- ven đô (surburban)
 	- ven đường hw
 	- sân bay ap
-công vụ (bao gồm mice)
+
 
 2. Theo mức cung cấp dịch vụ (4)
 	Hạng sang - luxry - thiết bị csvc hiện đại
@@ -357,15 +358,16 @@ công vụ (bao gồm mice)
 	Limited Srvice
 	Economy
 3. Phan loại theo giá bán (5)
-		Cao nhất 80 - 100
-		Cao
-		Tbinh
-		bình dân
-		Thấp nhất  (budget)
+	KS có mức giá cao nhất (luxury)
+	KS có mức giá cao(up-scale)
+	KS có mức giá TB(mid-price)
+	KS có mức giá bình dân (economy)
+	KS có mức giá thấp nhất (budget)
 4. Theo quy mô phòng (gtr)
-	Nhỏ 
-	Tbinh 
-	Lớn 
+	KS rất lớn
+	KS lớn
+	KS vừa
+	KS nhỏ
 
 5. Hình thức sỡ hữu và quản lý 
 		Tư nhân 
@@ -374,6 +376,7 @@ công vụ (bao gồm mice)
 		**khách sạn độc lập** một chủ đầu tư (do cá nhân/gia đình sở hữu, tự quản lý hoặc thuê người quản lý, có thể gia nhập các liên minh kinh doanh) 
 		Độc lập tự chủ trong kinh doanh, quản lý, tổ chức hoạt động
 		**khách sạn chuỗi/tập đoàn** (thuộc sở hữu của công ty, hoạt động qua quản lý trực tiếp hoặc thỏa thuận nhượng quyền)
+
 
 **CLO 2.1** 
 **Phân tích tình hình thực tế phân hạng khách sạn ở Việt Nam trong giai đoạn hiện nay; Nhận biết các loại hình cơ sở lưu trú ngoài khách sạn trong lĩnh**
@@ -419,6 +422,14 @@ Luật DL - >10 + dvu cần thiết *
 - **Khai thác và sử dụng hiệu quả tài sản khách sạn**
 - **Quản lý và bảo dưỡng cơ sở vật chất kỹ thuật**
 ### 3.4. Xếp hạng khách sạn (tiêu chuẩn phân hạng VN)
+Xếp hạng KS:
+	Mục đích:
+	● Dùng làm cơ sở để xây dựng các tiêu chuẩn định mức (thiết kế KS, trang thiết bị, tiện nghi, nhân
+	viên, vệ sinh…)
+	● Là cơ sở để xác định hệ thống giá cả dvu từng loại
+	● Là căn cứ để chủ đầu tư xét duyệt, quyết định cấp vốn đầu tư, quyết định nâng cấp KS
+	● Là căn cứ để khách hàng biết đc khả năng, mức độ phục vụ của từng hạng KS
+
 *Đánh giá chất lượng dịch vụ - tiêu chí csvc - chỉ liệt kê số lượng (không yêu cầu chất lượng - phải tự đánh giá)*
 	Phân loại vs Phân hạng 
 	![[Pasted image 20260428072109.png]]
