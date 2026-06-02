@@ -280,7 +280,8 @@ III. Các tác động của kinh doanh khách sạn
 2. XH
 Tác động của ngành du lịch
 	Số nhân kinh tế (gtr)
- 
+***
+
 ## *CÂU HỎI CH1*
 1. Hãy chỉ ra những sự thay đổi trong chức năng hoạt động của hoạt động kinh doanh khách sạn theo tiến trình phát triển của hoạt động du lịch trên thế giới?
 
@@ -306,11 +307,9 @@ Tác động của ngành du lịch
 
 12. Hãy phân tích các ý nghĩa kinh tế và ý nghĩa xã hội quan trọng của sự phát triển hoạt động kinh doanh khách sạn đối với các quốc gia phát triển du lịch? Phân tích các tác động tiêu cực về kinh tế của sự phát triển kinh doanh lưu trú du lịch ở các quốc gia có nền kinh tế đang phát triển (lấy Việt Nam làm ví dụ để phân tích)?
 
-
-
+***
 ## **1.3. Phân loại và phân hạng khách sạn theo các cách tiếp cận khác nhau**
 - **Các loại hình khách sạn**
-
 - **Đặc điểm từng loại hình**
 - **Khả năng phát triển tại Việt Nam**
 **Các đặc điểm của mỗi loại hình và khả năng phát triển ở Việt nam cho mỗi loại**
@@ -319,13 +318,41 @@ Tác động của ngành du lịch
 
 **CLO 2.1** 
 **Phân tích tình hình thực tế phân hạng khách sạn ở Việt Nam trong giai đoạn hiện nay; Nhận biết các loại hình cơ sở lưu trú ngoài khách sạn trong lĩnh**
-
-
-## **CHƯƠNG 3. CSVCKT 
-
+*** 
+## **CHƯƠNG 2. CSVCKT 
 2.1. Các loại hình cơ sở lưu trú du lịch
-- **Cơ sở lưu trú ngoài khách sạn** 
-- **Đặc điểm của từng loại hình lưu trú**
+Khái niệm 
+	*Là toàn bộ những tư liệu lao động (công trình và phương tiện vật chất) được dùng để tạo ra và bán các dịch vụ, hàng hóa của cơ sở lưu trú DL, nhằm phục vụ như cầu về nghỉ ngơi, ăn uống, nhu cầu bổ sung (phát sinh trong thời gian lưu tại điểm đến) của khách.*
+	- **Cơ sở lưu trú ngoài khách sạn** 
+	CỤ THỂ bao gồm các công trình bên trong và bên ngoài: 
+	Tòa nhà Các trang thiết bị tiện nghi Máy móc
+	Các phương tiện vận chuyển Hệ thống điện lưới, cấp thoát nước Hệ thống bưu chính viễn thông
+		
+	**Đặc điểm:**
+	● Có mối quan hệ với tài nguyên DL tại nơi xây dựng
+	- CSVCKT làm tăng giá trị, sức hấp dẫn, khả năng khai thác TNDL
+	- chịu sự phục thuộc vào TNDL
+	● Đòi hỏi tính đồng bộ cao trong thiết kế, bố trí, lắp đặt và khai thác sử dụng
+	+ đảm bảo tính hòa quyện và phù hợp vs môi trg, cảnh quan thiên nhiên.
+	+ có thiết kế phù hợp với với thể loại tài nguyên, thể loại DL ở khu vực đó.
+	+có vị trí, thiết kế hợp pháp, phù hợp vs quy hoạch
+	+Quy mô k vượt quá sức chứa của điểm đến
+	+Các khu vực phải có tính gắn kết về chức năng hoạt động, tạo đk hỗ trợ lẫn nhau trong tổ chức
+	thực hiện nhiệm vụ. Trang thiết bị đáp ứng về cả số lượng và chất lượng; đi lại của khách và
+	nhân viên tách biệt.
+	+Phải hài hòa, cân đối, phù hợp vs yêu cầu sử dụng của khách, tối đa hóa mục tiêu kinh doanh
+	(tăng năng suất lao động, tốc độ phục vụ, giảm thiểu hao phí lao động k cần thiết..)
+	● Cơ sở vật chất kĩ thuật trong KD KS có gtri của 1 đơn vị sử dụng cao (mức đầu tư bình quân cho
+	1 buồng lưu trú)
+	Do: sản phẩm dvu trong KD có tính cao cấp+ đặc điểm nhu cầu mang tính tổng hợp của khách
+	DL.
+	● Chất lượng của cơ sở vật chất kĩ thuật trong KDKS quyết định chất lượng của dvu lưu trú
+
+-**Đặc điểm của từng loại hình lưu trú**
+2. ***Khách sạn:***
+***Là cơ sở lưu trú du lịch, có quy mô từ 10 buồng ngủ trở lên, kinh doanh dịch vụ cho thuê buồng ngủ đảm bảo về chất lượng cơ sở vật chất, trang thiết bị và dvu cần thiết để phục vụ khách lưu trú, sử dụng dvu. Chất lượng và sự đa dạng của các loại hình dvu đc cung cấp tùy thuộc vào thứ hạng của KS.***
+***
+So sánh với các loại hình cơ sở lưu trú khác:***
 	5 8? loại - tiêu chuẩn phân hạng ??
 - Motel - 
 	- TC - Gia đình trẻ, thanh niên - Thanh toán trung bình
