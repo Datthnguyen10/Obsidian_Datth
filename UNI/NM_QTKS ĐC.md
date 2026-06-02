@@ -310,11 +310,70 @@ Tác động của ngành du lịch
 ***
 ## **1.3. Phân loại và phân hạng khách sạn theo các cách tiếp cận khác nhau**
 - **Các loại hình khách sạn**
+
 - **Đặc điểm từng loại hình**
 - **Khả năng phát triển tại Việt Nam**
 **Các đặc điểm của mỗi loại hình và khả năng phát triển ở Việt nam cho mỗi loại**
 - **Hệ thống phân hạng khách sạn**
 - **Phân hạng khách sạn ở Việt Nam và thế giới**
+**2.1. Các loại hình cơ sở lưu trú du lịch**
+So sánh với các loại hình cơ sở lưu trú khác:***
+	5 8? loại - tiêu chuẩn phân hạng ??
+	- Motel - 
+		- TC - Gia đình trẻ, thanh niên - Thanh toán trung bình
+			 - Lái xe - thanh toán thấp
+	- Highway hotel vs Motel
+	- Làng du lịch (gtr) - cơ sở KD lưu trú du lịch - quần thể khép kín - có quy hoạch -mô hình làng gồm nhiều bungalow (dưới 2 tầng)..., 
+		- Vị trí địa lý - Giàu TNTN
+		- Cách thiết kế xây dựng 
+		- Khách MT (ai? đặc điểm tiêu dùng, thu nhập, chi tiêu bình quân, giới tính, )
+			- Theo đoàn theo tổ chức 
+			- Trung niên - Chi trả cao, tgian lưu trú dài, nhiều tgian rỗi
+		- SP cung cấp 
+		- Giá bán
+		- VD: Làng du lịch hành hương
+	- Lều trại
+	- Căn hộ DL
+	- Biệt thự
+	- Nhà nghỉ du lịch 
+	- Homestay
+	- Các loại khác
+		Làng nghề du lịch - đơn vị hành chính - điểm đến - khai thác kinh doanh (souvenir + nhu cầu phát sinh)
+			vd local guide,  ,homestay
+III. Phân loại 
+5 tiêu chí 
+1. Vị trí địa lý (3 loại theo tiêu chuẩn VN - city, nghỉ dưỡng, quá cảnh)
+	5 loại theo TC mỹ
+	- city hotel 
+	- resort - nghỉ dưỡng 
+	- ven đô (surburban)
+	- ven đường hw
+	- sân bay ap
+công vụ (bao gồm mice)
+
+2. Theo mức cung cấp dịch vụ (4)
+	Hạng sang - luxry - thiết bị csvc hiện đại
+	Full serservice 
+	Limited Srvice
+	Economy
+3. Phan loại theo giá bán (5)
+		Cao nhất 80 - 100
+		Cao
+		Tbinh
+		bình dân
+		Thấp nhất  (budget)
+4. Theo quy mô phòng (gtr)
+	Nhỏ 
+	Tbinh 
+	Lớn 
+
+5. Hình thức sỡ hữu và quản lý 
+		Tư nhân 
+		nhà nước
+		Liên doanh liên kết 
+		**khách sạn độc lập** một chủ đầu tư (do cá nhân/gia đình sở hữu, tự quản lý hoặc thuê người quản lý, có thể gia nhập các liên minh kinh doanh) 
+		Độc lập tự chủ trong kinh doanh, quản lý, tổ chức hoạt động
+		**khách sạn chuỗi/tập đoàn** (thuộc sở hữu của công ty, hoạt động qua quản lý trực tiếp hoặc thỏa thuận nhượng quyền)
 
 **CLO 2.1** 
 **Phân tích tình hình thực tế phân hạng khách sạn ở Việt Nam trong giai đoạn hiện nay; Nhận biết các loại hình cơ sở lưu trú ngoài khách sạn trong lĩnh**
