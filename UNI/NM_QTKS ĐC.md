@@ -263,6 +263,7 @@ DV bs k bb - (3* có bể bơi - ngoài quy định thứ hạng)
 	09/04/1990: Tổng công ty Du lịch VN
 	31/12/1990: Sáp nhập vào bộ văn hóa- thông tin-thể thao và du lịch, rồi vào bộ Thương mại =>
 	Th11/ 1992: Tổng cục Du lịch (trực thuộc Chính phủ)
+	25/12/2002 Hiệp hội Du lịch Việt Nam
 	31/07/2007: Bộ văn hóa, thể thao và du lịch VN
 	
 	3, Một số xu hướng cơ bản trong phát triển:
