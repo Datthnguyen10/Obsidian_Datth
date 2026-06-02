@@ -266,16 +266,15 @@ DV bs k bb - (3* có bể bơi - ngoài quy định thứ hạng)
 	25/12/2002 Hiệp hội Du lịch Việt Nam
 	31/07/2007: Bộ văn hóa, thể thao và du lịch VN
 	
-	3, Một số xu hướng cơ bản trong phát triển:
-	- Áp dụng các thành tựu khoa học kĩ thuật để cải tạo, hoàn thiện và hiện đại hóa cơ sở vật chất kĩ
-	thuật =>tăng sức cạnh tranh.
+	3, Một số xu hướng cơ bản trong phát triển: 7 xu hướng
+	- Áp dụng các thành tựu khoa học kĩ thuật để cải tạo, hoàn thiện và hiện đại hóa cơ sở vật chất kĩ thuật =>tăng sức cạnh tranh.
 	- Tăng nhanh về số lượng.
 	- Thay đổi tỷ trọng giữa các loại hình cơ sở lưu trú.
 	- Tăng số lượng các KS có thứ hạng TB.
-	- Sự cạnh tranh gay gắt giữa các nc có truyền thống KD KS và các nc mới.
+	- Sự cạnh tranh gay gắt giữa các nc có truyền thống KD KS và các nc mới phát triển
 	- Sự tăng lên của xu hướng liên kết ngang trong nội bộ ngành.
-	- Sự cạnh tranh giữa các loại hình cơ sở lưu trú
-	- Sự gia tăng của các loại hình cơ sở lưu trú di động.
+	- Sự cạnh tranh giữa các loại hình cơ sở lưu trú 
+	
 
 III. Các tác động của kinh doanh khách sạn 
 1. KT
