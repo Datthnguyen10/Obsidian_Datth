@@ -327,10 +327,10 @@ Khái niệm
 	Tòa nhà Các trang thiết bị tiện nghi Máy móc
 	Các phương tiện vận chuyển Hệ thống điện lưới, cấp thoát nước Hệ thống bưu chính viễn thông
 **Đặc điểm:**
-	● Có mối quan hệ với tài nguyên DL tại nơi xây dựng
-	- CSVCKT làm tăng giá trị, sức hấp dẫn, khả năng khai thác TNDL
-	- chịu sự phục thuộc vào TNDL
-	● Đòi hỏi tính đồng bộ cao trong thiết kế, bố trí, lắp đặt và khai thác sử dụng
+	**- Có mối quan hệ với tài nguyên DL tại nơi xây dựng**
+	CSVCKT làm tăng giá trị, sức hấp dẫn, khả năng khai thác TNDL
+	chịu sự phục thuộc vào TNDL
+	**- Đòi hỏi tính đồng bộ cao trong thiết kế, bố trí, lắp đặt và khai thác sử dụng**
 	+ đảm bảo tính hòa quyện và phù hợp vs môi trg, cảnh quan thiên nhiên.
 	+ có thiết kế phù hợp với với thể loại tài nguyên, thể loại DL ở khu vực đó.
 	+có vị trí, thiết kế hợp pháp, phù hợp vs quy hoạch
@@ -340,11 +340,11 @@ Khái niệm
 	nhân viên tách biệt.
 	+Phải hài hòa, cân đối, phù hợp vs yêu cầu sử dụng của khách, tối đa hóa mục tiêu kinh doanh
 	(tăng năng suất lao động, tốc độ phục vụ, giảm thiểu hao phí lao động k cần thiết..)
-	● Cơ sở vật chất kĩ thuật trong KD KS có gtri của 1 đơn vị sử dụng cao (mức đầu tư bình quân cho
+	**Cơ sở vật chất kĩ thuật trong KD KS có gtri của 1 đơn vị sử dụng cao (mức đầu tư bình quân cho**
 	1 buồng lưu trú)
 	Do: sản phẩm dvu trong KD có tính cao cấp+ đặc điểm nhu cầu mang tính tổng hợp của khách
 	DL.
-	● Chất lượng của cơ sở vật chất kĩ thuật trong KDKS quyết định chất lượng của dvu lưu trú
+	 **Chất lượng của cơ sở vật chất kĩ thuật trong KDKS quyết định chất lượng của dvu lưu trú**
 
 -**Đặc điểm của từng loại hình lưu trú**
 2. ***Khách sạn:***
