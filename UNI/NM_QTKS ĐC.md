@@ -320,15 +320,13 @@ Tác động của ngành du lịch
 **Phân tích tình hình thực tế phân hạng khách sạn ở Việt Nam trong giai đoạn hiện nay; Nhận biết các loại hình cơ sở lưu trú ngoài khách sạn trong lĩnh**
 *** 
 ## **CHƯƠNG 2. CSVCKT 
-2.1. Các loại hình cơ sở lưu trú du lịch
 Khái niệm 
 	*Là toàn bộ những tư liệu lao động (công trình và phương tiện vật chất) được dùng để tạo ra và bán các dịch vụ, hàng hóa của cơ sở lưu trú DL, nhằm phục vụ như cầu về nghỉ ngơi, ăn uống, nhu cầu bổ sung (phát sinh trong thời gian lưu tại điểm đến) của khách.*
 	- **Cơ sở lưu trú ngoài khách sạn** 
 	CỤ THỂ bao gồm các công trình bên trong và bên ngoài: 
 	Tòa nhà Các trang thiết bị tiện nghi Máy móc
 	Các phương tiện vận chuyển Hệ thống điện lưới, cấp thoát nước Hệ thống bưu chính viễn thông
-		
-	**Đặc điểm:**
+**Đặc điểm:**
 	● Có mối quan hệ với tài nguyên DL tại nơi xây dựng
 	- CSVCKT làm tăng giá trị, sức hấp dẫn, khả năng khai thác TNDL
 	- chịu sự phục thuộc vào TNDL
@@ -352,6 +350,7 @@ Khái niệm
 2. ***Khách sạn:***
 ***Là cơ sở lưu trú du lịch, có quy mô từ 10 buồng ngủ trở lên, kinh doanh dịch vụ cho thuê buồng ngủ đảm bảo về chất lượng cơ sở vật chất, trang thiết bị và dvu cần thiết để phục vụ khách lưu trú, sử dụng dvu. Chất lượng và sự đa dạng của các loại hình dvu đc cung cấp tùy thuộc vào thứ hạng của KS.***
 ***
+2.1. Các loại hình cơ sở lưu trú du lịch
 So sánh với các loại hình cơ sở lưu trú khác:***
 	5 8? loại - tiêu chuẩn phân hạng ??
 - Motel - 
