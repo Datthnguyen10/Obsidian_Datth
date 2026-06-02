@@ -66,7 +66,6 @@
 		-Quy luật kt-xh: (nhân lực, vốn đầu tư, cơ sở vật chất, quản lí) hiện tượng thất nghiệp hàng
 		loạt theo chu kỳ => tác động xấu đến đs kt-xh
 		-Quy luật tâm lý:
-
 ### **Kinh doanh lưu trú, ăn uống và dịch vụ bổ sung**
 Kinh doanh lưu trú là hoạt động KD của các cơ sở lưu trú trong việc cung cấp các dvu lưu trú, ăn uống và các dvu bổ sung nhằm thỏa mãn nhu cầu lưu lại tạm thời của khách DL tại 1 tỉnh, 1 vùng, 1 quốc gia.
 + nghĩa hẹp (phạm vi 1 doanh nghiệp): h.động KD dvu cho thuê buồng ngủ
@@ -75,7 +74,7 @@ Kinh doanh lưu trú là hoạt động KD của các cơ sở lưu trú trong v
 *Là tất cả những ai có nhu cầu tiêu dùng SP của các cơ sở lưu trú DL. Có thể là: khách DL (đoạn thị trường chủ yếu, chiếm tỉ trọng lớn và vai trò qtr), khách tham quan, ng dân địa phương*
 
 **Phân loại** 
-**Tính chất tiêu dùng và nguồn gốc**
+***Tính chất tiêu dùng và nguồn gốc 2 LOẠI***
 	**Địa phương** 
 		là người có nơi cư trú và làm việc tại nơi xây dựng KS
 		+ tiêu dùng các SP ăn uống và dịch vụ bổ sung
@@ -99,15 +98,14 @@ Kinh doanh lưu trú là hoạt động KD của các cơ sở lưu trú trong v
 		trọng tới đoạn thị trường này và coi đây là đoạn thị trường chiến lược quyết
 		định sự tồn tại và phát triển lâu dài của mình
 	- **Tham quan (prob <24h)**
-			- + chiếm tỷ lệ nhỏ trong tiêu dùng SP lưu trú và thời gian thuê buồng của các cơ
-		sở lưu trú DL, hầu như chỉ thuê theo giờ trong ngày mà thôi
+			- + chiếm tỷ lệ nhỏ trong tiêu dùng SP lưu trú và thời gian thuê buồng của các cơ 		sở lưu trú DL, hầu như chỉ thuê theo giờ trong ngày mà thôi
 		+ đối tượng chủ yếu mà khách tham quan quan tâm là việc tổ chức bán các dịch
 		vụ ăn uống và 1 số dịch vụ bổ sung
 		+ chiếm tỷ trọng lớn trong tổng thị phần của các cơ sở lưu trú DL có vị trí địa lý
 		tại các trung tâm du lịch ven đô hoặc các trung tâm vui chơi giải trí nằm gần
 		các đô thị lớn, nhưng tuy nhiên, điều kiện csvckt phục vụ lưu trú cho khách
 		còn nghèo nàn.
-		##### Nhu cầu của KDL
+		Nhu cầu của KDL
 		- Du lịch - Nhu cầu thứ yếu 
 			*Slg chuyến = tiêu chuẩn mức sống
 			thời gian nhàn rỗi ~ kcach chuyến đi ~ chi phí
@@ -116,14 +114,13 @@ Kinh doanh lưu trú là hoạt động KD của các cơ sở lưu trú trong v
 			- cao cấp
 			- đồng bộ
 			- tổng hợp
-		
-		*-> Đặc điểm tiêu dùng TC
+		-> Đặc điểm tiêu dùng TC
 		->Target Cus (Thời gian lưu trú, khả năng chi trả,...)
-**Mục đích của chuyến đi của khách:**
-	Khách du lịch thuần túy (mục đích nghỉ ngơi, thư giãn, giải trí)
-	Khách du lịch công vụ (đi công tác, tham dự sự kiện, hội nghị, hội thảo, hội chợ)
-	Khách du lịch thăm thân nhân
-	Khách du lịch thể thao, chữa bệnh, mua sắm, du lịch mạo hiểm--
+***Mục đích của chuyến đi của khách:* 4 LOẠI**
+	**Khách du lịch thuần túy (mục đích nghỉ ngơi, thư giãn, giải trí)**
+	**Khách du lịch công vụ (đi công tác, tham dự sự kiện, hội nghị, hội thảo, hội chợ)**
+	**Khách du lịch thăm thân nhân**
+	**Khách du lịch thể thao, chữa bệnh, mua sắm, du lịch mạo hiểm--**
 	Khách đi du lịch chỉ với mục đích nghỉ ngơi, thư giãn, giải trí => Khách DL thuần túy
 	+ đây là đối tượng khách được các doanh nghiệp kinh doanh lưu trú DL tại các
 	khu nghỉ dưỡng đặc biệt quan tâm
@@ -158,7 +155,7 @@ Kinh doanh lưu trú là hoạt động KD của các cơ sở lưu trú trong v
 	khách DL mua sắm hay khách DL mạo hiểm. Lý do đi DL ngày càng đa dạng vì chất
 	lượng cuộc sống ngày càng cao, đời sống tinh thần ngày càng đòi hỏi phải được cải
 	thiện ở mức cao hơn.
-**Hình thức tổ chức chuyến đi của khách:**
+**Hình thức tổ chức chuyến đi của khách:** **2 loại**
 	Khách du lịch đi thông qua tổ chức
 	Khách đi không thông qua tổ chức (khách vãng lai hoặc tự tìm hiểu và đăng kí dvụ)--
 	Khách tiêu dùng SP của các cơ sở lưu trú DL thông qua sự giúp đỡ của các tổ chức
