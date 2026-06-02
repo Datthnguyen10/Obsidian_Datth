@@ -356,7 +356,7 @@ Nam tư - >15
 Pháp - được xếp hạng có buông ngủ + tiện nghi thỏa mãn như cầu tạm thời
 Luật DL - >10 + dvu cần thiết *
 ***
-2.1. Các loại hình cơ sở lưu trú du lịch
+**2.1. Các loại hình cơ sở lưu trú du lịch**
 So sánh với các loại hình cơ sở lưu trú khác:***
 	5 8? loại - tiêu chuẩn phân hạng ??
 - Motel - 
