@@ -200,14 +200,13 @@ DV bs k bb - (3* có bể bơi - ngoài quy định thứ hạng)
 	Là dịch vụ trọn gói bao gồm 4 yếu tố 
 		*Giá trị vật chất* 
 			- Phương tiện thực hiện dịch vụ - (Điều kiện csvc kĩ thuật - phòng giường...)
-			- Hàng hóa bán kèm - 
+			- Hàng hóa bán kèm - VD: trong dvu lưu trú, hh bán kèm là các vật phẩm đặt sẵn trong buồng ngủ, buồng tắm và khách đc SD: trà, cafe, xà fog,..
 		*Giá trị dịch vụ*
 			- Giá trị hiện *- 'gtri sản phẩm người tiêu dùng **cảm nhận từ trước khi sử dụng***'
 				atmosphere (được kết tinh thành từ vật chất, hoạt động quản lý, nhân viên (con người) - yếu tố bên ngoài), nhân viên..., 
 			- Giá trị ẩn - *'gtri sản phẩm người tiêu dùng **cảm nhận từ sau khi sử dụng***'
-				kết quả dịch vụ - 
+				Ví dụ: cảm giác an toàn, cảm giác hài lòng.
 				
-Take eg - cho sp nhà hàng
 
 **Đặc điểm từng phần trên**
 
