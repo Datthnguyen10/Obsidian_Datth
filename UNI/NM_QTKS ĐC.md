@@ -381,7 +381,7 @@ Tác động của ngành du lịch
 **CLO 2.1** 
 **Phân tích tình hình thực tế phân hạng khách sạn ở Việt Nam trong giai đoạn hiện nay; Nhận biết các loại hình cơ sở lưu trú ngoài khách sạn trong lĩnh**
 *** 
-## **CHƯƠNG 2. CSVCKT 
+## **CHƯƠNG 3. CSVCKT 
 Khái niệm 
 	*Là toàn bộ những tư liệu lao động (công trình và phương tiện vật chất) được dùng để tạo ra và bán các dịch vụ, hàng hóa của cơ sở lưu trú DL, nhằm phục vụ như cầu về nghỉ ngơi, ăn uống, nhu cầu bổ sung (phát sinh trong thời gian lưu tại điểm đến) của khách.*
 	- **Cơ sở lưu trú ngoài khách sạn** 
