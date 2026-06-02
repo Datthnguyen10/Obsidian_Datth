@@ -176,7 +176,7 @@ Kinh doanh lưu trú là hoạt động KD của các cơ sở lưu trú trong v
 	⇨ Là cơ sở cho công tác phân đoạn thị trường, phân tích dự báo thị trường của các cơ sở lưu trú.
 
 ### **Sản phẩm khách sạn và đặc điểm sản phẩm dịch vụ khách sạn**
-	-> (gtr) Sản phẩm khách sạn là tất cả những dịch vụ và hàng hóa mà khách sạn cung cấp nhằm đáp ứng nhu cầu của khách hàng 
+	-> (gtr) Sản phẩm khách sạn là tất cả những dịch vụ và hàng hóa mà khách sạn cung cấp nhằm đáp ứng nhu cầu của khách hàng về lưu trú ăn uống và nhu cầu bổ sung khác nhằm thu lợi nhuận
 > kể từ khi họ liên hệ với khách sạn lần đầu để dăng ký buồng cho tới khi tiêu dùng xong và rời khỏi khách sạn
 	
 	##### b. Tiêu chí phân loại 
