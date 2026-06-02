@@ -152,12 +152,10 @@ Kinh doanh lưu trú là hoạt động KD của các cơ sở lưu trú trong v
 	trường khách DL thăm thân
 	Khách đi DL với mục đích khác như tham dự vào các sự kiện thể thao hoặc đi vì mục
 	đích chữa bệnh, mua sắm, mạo hiểm => Khách DL thể thao, khách DL chữa bệnh,
-	khách DL mua sắm hay khách DL mạo hiểm. Lý do đi DL ngày càng đa dạng vì chất
-	lượng cuộc sống ngày càng cao, đời sống tinh thần ngày càng đòi hỏi phải được cải
-	thiện ở mức cao hơn.
+	khách DL mua sắm hay khách DL mạo hiểm. Lý do đi DL ngày càng đa dạng vì chất lượng cuộc sống ngày càng cao, đời sống tinh thần ngày càng đòi hỏi phải được cải thiện ở mức cao hơn.
 **Hình thức tổ chức chuyến đi của khách:** **2 loại**
-	Khách du lịch đi thông qua tổ chức
-	Khách đi không thông qua tổ chức (khách vãng lai hoặc tự tìm hiểu và đăng kí dvụ)--
+	**Khách du lịch đi thông qua tổ chức**
+	**Khách đi không thông qua tổ chức (khách vãng lai hoặc tự tìm hiểu và đăng kí dvụ)**
 	Khách tiêu dùng SP của các cơ sở lưu trú DL thông qua sự giúp đỡ của các tổ chức
 	trung gian => Khách DL thông qua tổ chức
 	+ khách hàng đăng ký đặt buồng, SD các SP khác thông qua các đại lý DL, các
