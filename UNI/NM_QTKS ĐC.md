@@ -208,7 +208,43 @@ DV bs k bb - (3* có bể bơi - ngoài quy định thứ hạng)
 				Ví dụ: cảm giác an toàn, cảm giác hài lòng.
 				
 
-**Đặc điểm từng phần trên**
+**Đặc điểm từng phần trên** ***8 Đặc diểm***
+	**Tính vô hình:**
+	K kiểm tra được trước khi mua & bán (do chúng vô hình, ko tồn tại dưới dạng vật chất)
+	Ko thể vận chuyển
+	Gây khó khăn trong việc đánh giá chính xác định lượng kết quả thực hiện cvc của nhân
+	viên => khó khăn đánh giá và phân lượng kết quả thực hiện cvc của nhân viên
+	Khó đánh giá chất lượng (nhân viên) => khó định giá
+	Mang tính cá biệt hóa cao
+	**● Không thể lưu kho cất trữ**
+	Qtr sx và tiêu dùng các dvu gần như là trùng nhau về ko gian và tgian => Tính tươi
+	sống cao => giống SP của ngành hàng ko
+	VD: mỗi đêm KS có những buồng ko có khách thuê => KS bị ế số lượng buồng trống
+	đó => ko thể bán bù trong đêm khác được => KS luôn tìm mọi biện pháp làm tăng
+	tối đa số lượng buồng bán ra qua mỗi ngày hoạt động
+	**● Tính không đồng nhất:**
+	Phụ thuộc nhiều vào yếu tố con người (khách hàng, nhân viên, nhà quản trị)
+	Phụ thuộc vào nhiều yếu tố khác khách quan, khó kiểm soát (đk tự nhiên, đk xã hội)
+	**● Sản xuất và tiêu dùng đồng thời:**
+	K thể sx hàng loạt
+	Có sự tham gia trực tiếp của khách hàng
+	Khách hàng và nhân viên phục vụ t.động qua lại trực tiếp
+	**● Tính dễ hỏng:**
+	K thể để dành, đầu cơ tích trữ
+	K thể trả hay đổi lại
+	K cho phép làm lại, làm thử
+	**● Tính cao cấp:**
+	Luôn đòi hỏi tính chất lượng cao (do khách của các CSLT chủ yếu là khách DL, là những
+	người có khả năng thanh toán và chi trả => yêu cầu đòi hỏi về chất lượng cao)
+	K có “sản phẩm phế phẩm”, k mắc lỗi
+	**● Tính tổng hợp:**
+	Cơ cấu sản phẩm KS đa dạng (dvu bổ sung, core service) => tăng tính cạnh tranh
+	**● Chỉ được thực hiện trong đk cơ sở vật chất nhất định:**
+	Để có đủ đk KD, các CSLT phải đảm bảo các đk đặc thù về CSVCKT (cái tùy thuộc vào
+	quy định của mỗi qgia cho từng loại, hạng CSLT, tùy thuộc vào mức độ pt của hoạt động
+	KDKS)
+	Ở VN, tuân thủ theo quy định của Luật DL VN và các tiêu chuẩn trong bộ tiêu chuẩn
+	quốc gia về phân hạng CSLT do Tổng cục DL VN ban hành
 
 ## **1.2. Lịch sử hình thành và phát triển ngành khách sạn**
 
