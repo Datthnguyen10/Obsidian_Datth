@@ -282,7 +282,32 @@ Tác động của ngành du lịch
 	Số nhân kinh tế (gtr)
  
 ## *CÂU HỎI CH1*
-	
+1. Hãy chỉ ra những sự thay đổi trong chức năng hoạt động của hoạt động kinh doanh khách sạn theo tiến trình phát triển của hoạt động du lịch trên thế giới?
+
+2. Hãy phân tích các chức năng hoạt động của kinh doanh khách sạn?
+
+3. Hãy phân biệt sự giống và khác nhau của hoạt động ăn uống công cộng và kinh doanh ăn uống du lịch? Và phân tích các chức năng hoạt động của kinh doanh ăn uống du lịch?
+
+4. Trình bày và phân biệt các khái niệm “kinh doanh khách sạn”, “kinh doanh lưu trú du lịch”, “kinh doanh ăn uống du lịch”?
+
+5. Hãy trình bày khái niệm khách hàng của các doanh nghiệp kinh doanh khách sạn? Phân tích vai trò của thị trường khách du lịch đối với các cơ sở lưu trú du lịch?
+
+6. Hãy phân loại đoạn thị trường khách hàng của các doanh nghiệp kinh doanh lưu trú là khách du lịch theo các tiêu chí khác nhau?
+
+7. Cho biết các đặc điểm trong nhu cầu tiêu dùng sản phẩm lưu trú của khách của các cơ sở lưu trú du lịch?
+
+8. Anh (Chị) trình bày khái niệm “sản phẩm trong kinh doanh khách sạn” theo hai cách tiếp cận khác nhau?
+
+9. Hãy phân tích các đặc điểm của hoạt động kinh doanh khách sạn và liên hệ với thực tế kinh doanh khách sạn ở Việt Nam?
+
+10. Hãy cho biết lịch sử hình thành và phát triển của hoạt động kinh doanh khách sạn trên thế giới? Anh/chị biết gì về lịch sử phát triển của kinh doanh khách sạn ở Việt Nam?
+
+11. Hãy phân tích những xu hướng phát triển của hoạt động kinh doanh khách sạn trên thế giới? Hãy liên hệ với xu hướng phát triển của kinh doanh lưu trú du lịch ở nước ta?
+
+12. Hãy phân tích các ý nghĩa kinh tế và ý nghĩa xã hội quan trọng của sự phát triển hoạt động kinh doanh khách sạn đối với các quốc gia phát triển du lịch? Phân tích các tác động tiêu cực về kinh tế của sự phát triển kinh doanh lưu trú du lịch ở các quốc gia có nền kinh tế đang phát triển (lấy Việt Nam làm ví dụ để phân tích)?
+
+
+
 ## **1.3. Phân loại và phân hạng khách sạn theo các cách tiếp cận khác nhau**
 - **Các loại hình khách sạn**
 
