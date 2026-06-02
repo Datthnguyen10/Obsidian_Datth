@@ -72,10 +72,22 @@ Kinh doanh lưu trú là hoạt động KD của các cơ sở lưu trú trong v
 + nghĩa hẹp (phạm vi 1 doanh nghiệp): h.động KD dvu cho thuê buồng ngủ
 + nghĩa rộng (phạm vi ngành): h.động KD các cslt trong việc cung cấp các dịch vụ lưu trú ăn uống và các dịch vụ bổ sung nhằm thỏa mãn như cầu lưu lại tạm thời của khách du lịch 
 ###  **Khách của doanh nghiệp khách sạn**
-Là tất cả những ai có nhu cầu tiêu dùng SP của các cơ sở lưu trú DL. Có thể là: khách DL (đoạn thị trường chủ yếu, chiếm tỉ trọng lớn và vai trò qtr), khách tham quan, ng dân địa phương
+*Là tất cả những ai có nhu cầu tiêu dùng SP của các cơ sở lưu trú DL. Có thể là: khách DL (đoạn thị trường chủ yếu, chiếm tỉ trọng lớn và vai trò qtr), khách tham quan, ng dân địa phương*
 
 **Phân loại** 
 **Tính chất tiêu dùng và nguồn gốc**
+	**Địa phương** 
+		là người có nơi cư trú và làm việc tại nơi xây dựng KS
+		+ tiêu dùng các SP ăn uống và dịch vụ bổ sung
+		VD: hội nghị hội thảo, dịch vụ thể thao, giải trí
+		+ ít khi SD dịch vụ buồng ngủ, hoặc đa phần là khách mua lẻ với thời gian lưu
+		trú ngắn
+		+ đóng vai trò quan trọng trong việc giúp các cơ sở lưu trú du lịch duy trì hoạt
+		động kinh doanh: tăng doanh thu từ KD dịch vụ ăn uống; tổ chức hội nghị hội
+		thảo nhằm khắc phục tác động bất lợi của sự tăng, giảm của cầu du lịch dưới
+		tác động của những nhân tố có tác động đột biến, bất khả kháng như: thiên tai,
+		dịch bệnh, .
+	**Khách ko phải là người địa phương: khách tham quan và khách DL**
 	- **K Du lịch - Tinh Chat** (Rời nơi cư trú thường xuyên .... (gtr))
 		+ chủ yếu là khách DL trong nước và khách DL quốc tế
 		+ tiêu dùng hầu hết các SP như: thuê buồng ngủ, ăn uống và các dịch vụ bổ sung,
@@ -86,18 +98,6 @@ Là tất cả những ai có nhu cầu tiêu dùng SP của các cơ sở lưu 
 		+ các doanh nghiệp kinh doanh lưu trú DL tại các điểm DL nghỉ dưỡng rất chú
 		trọng tới đoạn thị trường này và coi đây là đoạn thị trường chiến lược quyết
 		định sự tồn tại và phát triển lâu dài của mình
-	- **Địa phương** 
-			 là người có nơi cư trú và làm việc tại nơi xây dựng KS
-		+ tiêu dùng các SP ăn uống và dịch vụ bổ sung
-		VD: hội nghị hội thảo, dịch vụ thể thao, giải trí
-		+ ít khi SD dịch vụ buồng ngủ, hoặc đa phần là khách mua lẻ với thời gian lưu
-		trú ngắn
-		+ đóng vai trò quan trọng trong việc giúp các cơ sở lưu trú du lịch duy trì hoạt
-		động kinh doanh: tăng doanh thu từ KD dịch vụ ăn uống; tổ chức hội nghị hội
-		thảo nhằm khắc phục tác động bất lợi của sự tăng, giảm của cầu du lịch dưới
-		tác động của những nhân tố có tác động đột biến, bất khả kháng như: thiên tai,
-		dịch bệnh, .
-		Khách ko phải là người địa phương: khách tham quan và khách DL
 	- **Tham quan (prob <24h)**
 			- + chiếm tỷ lệ nhỏ trong tiêu dùng SP lưu trú và thời gian thuê buồng của các cơ
 		sở lưu trú DL, hầu như chỉ thuê theo giờ trong ngày mà thôi
