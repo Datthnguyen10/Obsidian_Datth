@@ -275,7 +275,6 @@ DV bs k bb - (3* có bể bơi - ngoài quy định thứ hạng)
 	- Sự tăng lên của xu hướng liên kết ngang trong nội bộ ngành.
 	- Sự cạnh tranh giữa các loại hình cơ sở lưu trú 
 	
-
 III. Các tác động của kinh doanh khách sạn 
 1. KT
 2. XH
