@@ -252,10 +252,30 @@ DV bs k bb - (3* có bể bơi - ngoài quy định thứ hạng)
 - **Sự phát triển ngành khách sạn tại Việt Nam**
 - **Xu hướng phát triển ngành thế giới và ở Việt nam**
 - **Vai trò kinh tế – xã hội của khách sạn  đối với nền kinh tế của một quốc gia triển trên thế giới và ở Việt Nam**
-III. Phát triển bền vững trong KDKS (Gtr)
+	1, Các giai đoạn phát triển:
+	1960- 1975 (Đất nc bị chia cắt)
+	1975- 1990
+	1990 đến nay (Đất nc đổi mới)
 
-ChII. Lịch sử hình thành  (gtr)
-	trên tg và VN
+	2, Các tên gọi:
+	09/07/1960: Công ty Du lịch Việt Nam (trực thuộc bộ Ngoại thương)
+	27/06/ 1978: Tổng cục Du lịch VN (trực thuộc Hội đồng chính phủ)
+	09/04/1990: Tổng công ty Du lịch VN
+	31/12/1990: Sáp nhập vào bộ văn hóa- thông tin-thể thao và du lịch, rồi vào bộ Thương mại =>
+	Th11/ 1992: Tổng cục Du lịch (trực thuộc Chính phủ)
+	31/07/2007: Bộ văn hóa, thể thao và du lịch VN
+	
+	3, Một số xu hướng cơ bản trong phát triển:
+	- Áp dụng các thành tựu khoa học kĩ thuật để cải tạo, hoàn thiện và hiện đại hóa cơ sở vật chất kĩ
+	thuật =>tăng sức cạnh tranh.
+	- Tăng nhanh về số lượng.
+	- Thay đổi tỷ trọng giữa các loại hình cơ sở lưu trú.
+	- Tăng số lượng các KS có thứ hạng TB.
+	- Sự cạnh tranh gay gắt giữa các nc có truyền thống KD KS và các nc mới.
+	- Sự tăng lên của xu hướng liên kết ngang trong nội bộ ngành.
+	- Sự cạnh tranh giữa các loại hình cơ sở lưu trú
+	- Sự gia tăng của các loại hình cơ sở lưu trú di động.
+
 III. Các tác động của kinh doanh khách sạn 
 1. KT
 2. XH
@@ -273,7 +293,11 @@ Tác động của ngành du lịch
 
 **CLO 2.1** 
 **Phân tích tình hình thực tế phân hạng khách sạn ở Việt Nam trong giai đoạn hiện nay; Nhận biết các loại hình cơ sở lưu trú ngoài khách sạn trong lĩnh**
-## **2.1. Các loại hình cơ sở lưu trú du lịch**
+
+
+## **CHƯƠNG 3. CSVCKT 
+
+2.1. Các loại hình cơ sở lưu trú du lịch
 - **Cơ sở lưu trú ngoài khách sạn** 
 - **Đặc điểm của từng loại hình lưu trú**
 	5 8? loại - tiêu chuẩn phân hạng ??
