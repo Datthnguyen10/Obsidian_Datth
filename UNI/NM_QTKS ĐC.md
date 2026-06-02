@@ -280,7 +280,9 @@ III. Các tác động của kinh doanh khách sạn
 2. XH
 Tác động của ngành du lịch
 	Số nhân kinh tế (gtr)
-
+ 
+## *CÂU HỎI CH1*
+	
 ## **1.3. Phân loại và phân hạng khách sạn theo các cách tiếp cận khác nhau**
 - **Các loại hình khách sạn**
 
