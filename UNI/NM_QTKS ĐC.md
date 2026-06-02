@@ -482,6 +482,25 @@ Nghiên cứu xu hướng mới - *nguồn: bài báo trên các tạp chí uy t
 
 ![[Pasted image 20260428091253.png]]
 ***CÂU HỎI CH2***
+**Câu hỏi ôn tập và thảo luận chương 2**
+	1. Hãy trình bày nhận thức của anh (chị) về khái niệm cơ sở vật chất kỹ thuật của khách sạn?
+	
+	2. Anh (chị) hiểu thế nào về từ “khách sạn”? Khái niệm khách sạn có phụ thuộc vào quá trình phát triển của loại hình khách sạn không? Hãy giải thích rõ?
+	
+	3. Anh (chị) hãy phân biệt ba loại hình cơ sở lưu trú cơ bản ngoài khách sạn trong lĩnh vực kinh doanh khách sạn?
+	
+	4. Các khách sạn có thể tồn tại trên thực tế dưới những hình thức nào?
+	
+	5. Tại sao phải phân hạng khách sạn? Phân hạng khách sạn ở Việt Nam có gì khác so với phân hạng khách sạn trên thế giới?
+	
+	6. Hãy cho biết xây dựng dự án khách sạn cần phải tiến hành những công việc gì?
+	
+	7. Anh (chị) hãy tìm hiểu một dự án xây dựng khách sạn đã thực hiện, rồi so sánh với cơ sở lý luận? Hãy nhận xét dự án xây dựng khách sạn đó?
+	
+	8. Để đánh giá hiệu quả sử dụng cơ sở vật chất kỹ thuật của một khách sạn cần dựa trên những tiêu chí nào?
+	
+	9. Hãy cho biết nguyên tắc trong việc bố trí sắp xếp các khu vực chức năng trong một khách sạn?
+
 ***
 
 ## **2.3. Đầu tư xây dựng và phát triển khách sạn**
