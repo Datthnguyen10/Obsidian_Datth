@@ -442,36 +442,25 @@ Xếp hạng KS:
 	*đỏ - nằm trong yêu cầu của bộ tiêu chuẩn của VN (không ở tiêu chuẩn TG)*
 	==??? Tại sao CDLQG bổ sung 2 yêu tố ***kiến trúc và vệ sinh*** ở trong xếp hạng tiêu chuẩn so với thế giới==
 	==??? Thực trạng của xếp hạng khách sạn VN so với tiêu chuẩn thế giới==
-### 3.5. Đặc điểm của CSVCKT KS
-### **Có mối quan hệ mật thiết và chịu sự phụ thuộc vào tài nguyên du lịch tại nơi xây dựng** 
+## 3.5. Đặc điểm của CSVCKT KS
+
+**Có mối quan hệ mật thiết và chịu sự phụ thuộc vào tài nguyên du lịch tại nơi xây dựng**
 	CSVCKT trong kinh doanh khách sạn góp phần làm tăng giá trị, sức hấp dẫn, khả năng khai thác triệt để và toàn diện tài nguyên du lịch tại các trung tâm du lịch 
-
 **Đòi hỏi tính đồng bộ cao trong thiết kế bố trí lắp đặt và khai thác sử dụng** 
-	Đông bộ trong thiết kiến trúc bên ngoài của công trình đòi hỏi 
-		Đảm bảo tính hòa quyền và phù hợp ở mức cao nhất với môi trường văn hóa và xã hội xung quanh 
-		Thiết kế CSVCKT - kinh doanh khách sạn phải phù hợp với thể loại tài nguyên và thể loại du lịch phát triển ở đó
-		
-> 	**Điều 18. Điều kiện chung kinh doanh lưu trú du lịch** NĐ CP 92/2007 LUẬT DU LỊCH
-> 	 Cơ sở lưu trú du lịch không được xây dựng trong hoặc liền kề với khu vực thuộc phạm vi quốc phòng, an ninh quản lý, không được cản trở đến không gian của trận địa phòng không quốc gia; phải bảo đảm khoảng cách an toàn đối với trường học, bệnh viện, những nơi gây ô nhiễm hoặc có nguy cơ gây ô nhiễm.
-> 	 
-> 	 Bộ Xây dựng chủ trì, phối hợp với cơ quan quản lý nhà nước về du lịch ở Trung ương và các cơ quan liên quan quy định cụ thể khoảng cách này.
-> 	 
-> 	 Cơ sở lưu trú có cơ sở vật chất, trang thiết bị đạt tiêu chuẩn theo quy định.
+		Đông bộ trong thiết kiến trúc bên ngoài của công trình đòi hỏi 
+			Đảm bảo tính hòa quyền và phù hợp ở mức cao nhất với môi trường văn hóa và xã hội xung quanh 
+			Thiết kế CSVCKT - kinh doanh khách sạn phải phù hợp với thể loại tài nguyên và thể loại du lịch phát triển ở đó
+> 		**Điều 18. Điều kiện chung kinh doanh lưu trú du lịch** NĐ CP 92/2007 LUẬT DU LỊCH
+> 		 Cơ sở lưu trú du lịch không được xây dựng trong hoặc liền kề với khu vực thuộc phạm vi quốc phòng, an ninh quản lý, không được cản trở đến không gian của trận địa phòng không quốc gia; phải bảo đảm khoảng cách an toàn đối với trường học, bệnh viện, những nơi gây ô nhiễm hoặc có nguy cơ gây ô nhiễm.
+> 		 
+> 		 Bộ Xây dựng chủ trì, phối hợp với cơ quan quản lý nhà nước về du lịch ở Trung ương và các cơ quan liên quan quy định cụ thể khoảng cách này.
+> 		 
+> 		 Cơ sở lưu trú có cơ sở vật chất, trang thiết bị đạt tiêu chuẩn theo quy định.
 
-● Đòi hỏi tính đồng bộ cao trong thiết kế, bố trí, lắp đặt và khai thác sử dụng
-+ đảm bảo tính hòa quyện và phù hợp vs môi trg, cảnh quan thiên nhiên.
-+ có thiết kế phù hợp với với thể loại tài nguyên, thể loại DL ở khu vực đó.
-+có vị trí, thiết kế hợp pháp, phù hợp vs quy hoạch
-+Quy mô k vượt quá sức chứa của điểm đến
-+Các khu vực phải có tính gắn kết về chức năng hoạt động, tạo đk hỗ trợ lẫn nhau trong tổ chức
-thực hiện nhiệm vụ. Trang thiết bị đáp ứng về cả số lượng và chất lượng; đi lại của khách và
-nhân viên tách biệt.
-+Phải hài hòa, cân đối, phù hợp vs yêu cầu sử dụng của khách, tối đa hóa mục tiêu kinh doanh
-(tăng năng suất lao động, tốc độ phục vụ, giảm thiểu hao phí lao động k cần thiết..)
-● Cơ sở vật chất kĩ thuật trong KD KS có gtri của 1 đơn vị sử dụng cao (mức đầu tư bình quân cho
-1 buồng lưu trú)
-Do: sản phẩm dvu trong KD có tính cao cấp+ đặc điểm nhu cầu mang tính tổng hợp của khách DL.
-● Chất lượng của cơ sở vật chất kĩ thuật trong KDKS quyết định chất lượng của dvu lưu trú
+	● Cơ sở vật chất kĩ thuật trong KD KS có gtri của 1 đơn vị sử dụng cao (mức đầu tư bình quân cho
+	1 buồng lưu trú)
+	Do: sản phẩm dvu trong KD có tính cao cấp+ đặc điểm nhu cầu mang tính tổng hợp của khách DL.
+	● Chất lượng của cơ sở vật chất kĩ thuật trong KDKS quyết định chất lượng của dvu lưu trú
 
 ### 3.7. Một số chỉ tiêu đánh giá hiệu quả sử dụng CSVCKT trong Kinh doanh lưu trú 
 
