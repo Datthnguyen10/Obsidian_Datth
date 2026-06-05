@@ -446,8 +446,7 @@ Xếp hạng KS:
 ### **Có mối quan hệ mật thiết và chịu sự phụ thuộc vào tài nguyên du lịch tại nơi xây dựng** 
 	CSVCKT trong kinh doanh khách sạn góp phần làm tăng giá trị, sức hấp dẫn, khả năng khai thác triệt để và toàn diện tài nguyên du lịch tại các trung tâm du lịch 
 
-### 3.6 
-2. Đòi hỏi tính đồng bộ cao trong thiết kế bố trí lắp đặt và khai thác sử dụng 
+**Đòi hỏi tính đồng bộ cao trong thiết kế bố trí lắp đặt và khai thác sử dụng** 
 	Đông bộ trong thiết kiến trúc bên ngoài của công trình đòi hỏi 
 		Đảm bảo tính hòa quyền và phù hợp ở mức cao nhất với môi trường văn hóa và xã hội xung quanh 
 		Thiết kế CSVCKT - kinh doanh khách sạn phải phù hợp với thể loại tài nguyên và thể loại du lịch phát triển ở đó
@@ -459,6 +458,20 @@ Xếp hạng KS:
 > 	 
 > 	 Cơ sở lưu trú có cơ sở vật chất, trang thiết bị đạt tiêu chuẩn theo quy định.
 
+● Đòi hỏi tính đồng bộ cao trong thiết kế, bố trí, lắp đặt và khai thác sử dụng
++ đảm bảo tính hòa quyện và phù hợp vs môi trg, cảnh quan thiên nhiên.
++ có thiết kế phù hợp với với thể loại tài nguyên, thể loại DL ở khu vực đó.
++có vị trí, thiết kế hợp pháp, phù hợp vs quy hoạch
++Quy mô k vượt quá sức chứa của điểm đến
++Các khu vực phải có tính gắn kết về chức năng hoạt động, tạo đk hỗ trợ lẫn nhau trong tổ chức
+thực hiện nhiệm vụ. Trang thiết bị đáp ứng về cả số lượng và chất lượng; đi lại của khách và
+nhân viên tách biệt.
++Phải hài hòa, cân đối, phù hợp vs yêu cầu sử dụng của khách, tối đa hóa mục tiêu kinh doanh
+(tăng năng suất lao động, tốc độ phục vụ, giảm thiểu hao phí lao động k cần thiết..)
+● Cơ sở vật chất kĩ thuật trong KD KS có gtri của 1 đơn vị sử dụng cao (mức đầu tư bình quân cho
+1 buồng lưu trú)
+Do: sản phẩm dvu trong KD có tính cao cấp+ đặc điểm nhu cầu mang tính tổng hợp của khách DL.
+● Chất lượng của cơ sở vật chất kĩ thuật trong KDKS quyết định chất lượng của dvu lưu trú
 
 ### 3.7. Một số chỉ tiêu đánh giá hiệu quả sử dụng CSVCKT trong Kinh doanh lưu trú 
 
