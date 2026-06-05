@@ -98,18 +98,14 @@ Kinh doanh lưu trú là hoạt động KD của các cơ sở lưu trú trong v
 		trọng tới đoạn thị trường này và coi đây là đoạn thị trường chiến lược quyết
 		định sự tồn tại và phát triển lâu dài của mình
 	- **Tham quan (prob <24h)**
-			- + chiếm tỷ lệ nhỏ trong tiêu dùng SP lưu trú và thời gian thuê buồng của các cơ 		sở lưu trú DL, hầu như chỉ thuê theo giờ trong ngày mà thôi
+		+ chiếm tỷ lệ nhỏ trong tiêu dùng SP lưu trú và thời gian thuê buồng của các cơ sở lưu trú DL, hầu như chỉ thuê theo giờ trong ngày mà thôi
 		+ đối tượng chủ yếu mà khách tham quan quan tâm là việc tổ chức bán các dịch
 		vụ ăn uống và 1 số dịch vụ bổ sung
 		+ chiếm tỷ trọng lớn trong tổng thị phần của các cơ sở lưu trú DL có vị trí địa lý
 		tại các trung tâm du lịch ven đô hoặc các trung tâm vui chơi giải trí nằm gần
 		các đô thị lớn, nhưng tuy nhiên, điều kiện csvckt phục vụ lưu trú cho khách
 		còn nghèo nàn.
-		Nhu cầu của KDL
-		- Du lịch - Nhu cầu thứ yếu 
-			*Slg chuyến = tiêu chuẩn mức sống
-			thời gian nhàn rỗi ~ kcach chuyến đi ~ chi phí
-		- Phân biệt nhu cầu DL và nhu cầu khác (ktdl)
+		
 			
 ***Mục đích của chuyến đi của khách:* 4 LOẠI**
 	**Khách du lịch thuần túy (mục đích nghỉ ngơi, thư giãn, giải trí)**
