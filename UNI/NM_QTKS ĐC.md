@@ -306,33 +306,6 @@ Tác động của ngành du lịch
 - **Hệ thống phân hạng khách sạn**
 - **Phân hạng khách sạn ở Việt Nam và thế giới**
 **2.1. Các loại hình cơ sở lưu trú du lịch**
-**MỘT SỐ LOẠI HÌNH CSLT DL khác ngoài KS**
-**6 loại**
-	**Motel** 
-		KS bên đường motel là KS được xây dựng gần đường giao thông, gắn với việc cung cấp nhiên liệu, bảo dưỡng, sửa chữa phương tiện vận chuyển và cung cấp các dvu cần thiết pvu khách DL
-		- Sản phẩm chủ yếu: dvu buồng ngủ (tự phục vụ), dvu bổ sung (xăng, xe)
-		- Đối tg khách: ng đi lại sử dụng phương tiện vận chuyển trên các đg quốc lộ
-			- TC - Gia đình trẻ, thanh niên - Thanh toán trung bình
-				 - Lái xe - thanh toán thấp
-		- Highway hotel vs Motel
-	Làng du lịch (gtr) - cơ sở KD lưu trú du lịch - quần thể khép kín - có quy hoạch -mô hình làng gồm nhiều bungalow (dưới 2 tầng)..., 
-		- Vị trí địa lý - Giàu TNTN
-		- Cách thiết kế xây dựng 
-		- Khách MT (ai? đặc điểm tiêu dùng, thu nhập, chi tiêu bình quân, giới tính, )
-			- Theo đoàn theo tổ chức 
-			- Trung niên - Chi trả cao, tgian lưu trú dài, nhiều tgian rỗi
-		- SP cung cấp 
-		- Giá bán
-		- VD: Làng du lịch hành hương
-	- Lều trại
-	- Căn hộ DL
-	- Biệt thự
-	- Nhà nghỉ du lịch 
-	- Homestay
-	- Các loại khác
-		Làng nghề du lịch - đơn vị hành chính - điểm đến - khai thác kinh doanh (souvenir + nhu cầu phát sinh)
-			vd local guide,  ,homestay
-
 **III. Phân loại** 
 5 tiêu chí 
 1. Vị trí địa lý (3 loại theo tiêu chuẩn VN - city, nghỉ dưỡng, quá cảnh)
@@ -365,7 +338,33 @@ Tác động của ngành du lịch
 		**Chuỗi liên kết sở hữu
 		Chuổi liên kết nhượng quyền
 		Chuỗi hợp đồng quản lý**
-
+		
+**MỘT SỐ LOẠI HÌNH CSLT DL khác ngoài KS**
+**6 loại** + 1
+	**Motel** 
+		KS bên đường motel là KS được xây dựng gần đường giao thông, gắn với việc cung cấp nhiên liệu, bảo dưỡng, sửa chữa phương tiện vận chuyển và cung cấp các dvu cần thiết pvu khách DL
+		- Sản phẩm chủ yếu: dvu buồng ngủ (tự phục vụ), dvu bổ sung (xăng, xe)
+		- Đối tg khách: ng đi lại sử dụng phương tiện vận chuyển trên các đg quốc lộ
+			- TC - Gia đình trẻ, thanh niên - Thanh toán trung bình
+				 - Lái xe - thanh toán thấp
+		- Highway hotel vs Motel
+	Làng du lịch (gtr) - cơ sở KD lưu trú du lịch - quần thể khép kín - có quy hoạch -mô hình làng gồm nhiều bungalow (dưới 2 tầng)..., 
+		- Vị trí địa lý - Giàu TNTN
+		- Cách thiết kế xây dựng 
+		- Khách MT (ai? đặc điểm tiêu dùng, thu nhập, chi tiêu bình quân, giới tính, )
+			- Theo đoàn theo tổ chức 
+			- Trung niên - Chi trả cao, tgian lưu trú dài, nhiều tgian rỗi
+		- SP cung cấp 
+		- Giá bán
+		- VD: Làng du lịch hành hương
+	- Lều trại
+	- Căn hộ DL
+	- Biệt thự
+	- Nhà nghỉ du lịch 
+	- Homestay
+	- Các loại khác
+		Làng nghề du lịch - đơn vị hành chính - điểm đến - khai thác kinh doanh (souvenir + nhu cầu phát sinh)
+			vd local guide,  ,homestay
 
 **CLO 2.1** 
 **Phân tích tình hình thực tế phân hạng khách sạn ở Việt Nam trong giai đoạn hiện nay; Nhận biết các loại hình cơ sở lưu trú ngoài khách sạn trong lĩnh**
@@ -410,6 +409,7 @@ Luật DL - >10 + dvu cần thiết *
 - **Vai trò của cơ sở vật chất kỹ thuật**
 - **Khai thác và sử dụng hiệu quả tài sản khách sạn**
 - **Quản lý và bảo dưỡng cơ sở vật chất kỹ thuật**
+
 ### 3.4. Xếp hạng khách sạn (tiêu chuẩn phân hạng VN)
 Xếp hạng KS:
 	Mục đích:
