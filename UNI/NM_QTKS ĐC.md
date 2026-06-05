@@ -184,7 +184,6 @@ Kinh doanh lưu trú là hoạt động KD của các cơ sở lưu trú trong v
 ***Sản phẩm trong KDKS là dịch vụ và HĐ KDKS thuộc lĩnh vực kinh doanh dịch vụ***
 
 phần cứng - DV chính +DV bs bắt buộc
-DV bs k bb - (3* có bể bơi - ngoài quy định thứ hạng)
 
 
 2. **Theo quan điểm hệ thống** 
