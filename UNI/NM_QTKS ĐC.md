@@ -110,12 +110,7 @@ Kinh doanh lưu trú là hoạt động KD của các cơ sở lưu trú trong v
 			*Slg chuyến = tiêu chuẩn mức sống
 			thời gian nhàn rỗi ~ kcach chuyến đi ~ chi phí
 		- Phân biệt nhu cầu DL và nhu cầu khác (ktdl)
-			- Đặc biệt 
-			- cao cấp
-			- đồng bộ
-			- tổng hợp
-		-> Đặc điểm tiêu dùng TC
-		->Target Cus (Thời gian lưu trú, khả năng chi trả,...)
+			
 ***Mục đích của chuyến đi của khách:* 4 LOẠI**
 	**Khách du lịch thuần túy (mục đích nghỉ ngơi, thư giãn, giải trí)**
 	**Khách du lịch công vụ (đi công tác, tham dự sự kiện, hội nghị, hội thảo, hội chợ)**
