@@ -3,6 +3,15 @@ kinh doanh - customer
 quản lý - nv - internal mkt
 ldshhip vs mnmngt
 
+Phân loại các loại hình CSLT khác ngoài khách sạn 
+	- Vị trí địa lý - Giàu TNTN
+	- Cách thiết kế xây dựng 
+	- Khách MT (ai? đặc điểm tiêu dùng, thu nhập, chi tiêu bình quân, giới tính, )
+		- Theo đoàn theo tổ chức 
+		- Trung niên - Chi trả cao, tgian lưu trú dài, nhiều tgian rỗi
+	- SP cung cấp 
+	- Giá bán
+	- VD: Làng du lịch hành hương
 ## ***I.Khái niệm  
 
 

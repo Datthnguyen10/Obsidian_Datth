@@ -347,21 +347,39 @@ Tác động của ngành du lịch
 		- Đối tg khách: ng đi lại sử dụng phương tiện vận chuyển trên các đg quốc lộ
 			- TC - Gia đình trẻ, thanh niên - Thanh toán trung bình
 				 - Lái xe - thanh toán thấp
-		- Highway hotel vs Motel
-	Làng du lịch (gtr) - cơ sở KD lưu trú du lịch - quần thể khép kín - có quy hoạch -mô hình làng gồm nhiều bungalow (dưới 2 tầng)..., 
-		- Vị trí địa lý - Giàu TNTN
-		- Cách thiết kế xây dựng 
-		- Khách MT (ai? đặc điểm tiêu dùng, thu nhập, chi tiêu bình quân, giới tính, )
-			- Theo đoàn theo tổ chức 
-			- Trung niên - Chi trả cao, tgian lưu trú dài, nhiều tgian rỗi
-		- SP cung cấp 
-		- Giá bán
-		- VD: Làng du lịch hành hương
-	- Lều trại
-	- Căn hộ DL
-	- Biệt thự
-	- Nhà nghỉ du lịch 
-	- Homestay
+	**Làng du lịch**
+		- Nằm tại các điểm DL nghỉ dưỡng, nơi giàu tài nguyên DL
+		- Gồm: biệt thự/ bungalow 1 tầng (có cấu trúc gọn nhẹ, vật liệu nhẹ, mang
+		tính địa phương) chia thành các khu riêng biệt (khu lưu trú, ăn uống, thương mại, thể thao, bãi đỗ)
+		- Sản phẩm chủ yếu: dvu lưu trú, dv bổ sung
+		- Đối tượng khách: nhiều đối tượng (đa số có khả năng chi trả cao, đi theo
+		đoàn, đi riêng lẻ theo tổ chức)
+		Làng DL tourist village là CSLT gồm tập hợp các biệt thự hoặc 1 số CSLT
+		khac khác như căn hộ, bungalow, bãi cắm trại được xây dựng ở nơi có
+		TNDL, cảnh quan thiên nhiên đẹp, có hệ thống dvu gồm các nhà hàng, quầy
+		bar, CH mua sắm, khu vui chơi giải trí, thể thao và các tiện ích #
+		Bungalow là nhà thấp tầng được xây dựng đơn chiếc hoặc thành dãy, cụm
+		riêng biệt với các tiện nghi pvu khách DL
+	**- Lều trại**
+		-Nằm tại những nơi giàu tài nguyên thiên nhiên (cảnh quan đẹp)
+		- Gồm: không gian mở được quy hoạch thành nhiều khu vực (nơi đón tiếp, cắm
+		trại, thương mại, thể thao giải trí, nấu ăn tự phục vụ)
+		- Sản phẩm chủ yếu: dvu lưu trú tự phục vụ, các dvu bổ sung
+		- Đối tượng khách: thanh niên, học sinh, sinh viên
+		Bãi cắm trại tourist camping site là kvuc được quy hoạch ở nơi có cảnh
+		quan thiên nhiên đẹp, có kết cấu hạ tầng, có CSVC kỹ thuật DL và dvu cần
+		thiết pvu khách cắm trại
+		Đơn vị trại camping unit là 1 khoảnh đất dựng lều cho 2 người hoặc cho 1
+		phòng ngủ di động caravan cho 4 người hoặc 1 phòng ngủ trong nhà xây cố
+		định tại bãi cắm trại
+	**- Căn hộ DL**
+		Là những căn hộ có trang thiết bị, tiện nghi cho khách DL thuê, có thể tự phục vụ trong tgian lưu trú. Đgl cụm biệt thự DL khi có từ 3 biệt thự DL trở lên
+	**- Biệt thự**
+		Là những CSLT có trang thiết bị, tiện nghi cho khách DL thuê, có thể tự phục vụ trong tgian lưu trú. Đgl khu căn hộ DL khi có từ 10 căn hộ DL trở lên
+	**- Nhà nghỉ du lịch** 
+		Nhà nghỉ DL tourist guest house là CSLT có trang thiết bị, tiện nghi cần thiết pvu khách DL như KS nhưng ko đạt tiêu chuẩn xếp hạng KS
+		Nhà ở có phòng cho khách thuê là nơi sinh sống của người sở hữu nhà hoặc SD hợp pháp trong tgian cho thuê lưu trú, có trang thiết bị, tiện nghi cho khách DL thuê lưu trú, có thể có dvu # theo khả năng đáp ứng của chủ nhà
+	**- Homestay**
 	- Các loại khác
 		Làng nghề du lịch - đơn vị hành chính - điểm đến - khai thác kinh doanh (souvenir + nhu cầu phát sinh)
 			vd local guide,  ,homestay
