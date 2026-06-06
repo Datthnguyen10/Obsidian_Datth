@@ -378,12 +378,8 @@ Tác động của ngành du lịch
 		Là những CSLT có trang thiết bị, tiện nghi cho khách DL thuê, có thể tự phục vụ trong tgian lưu trú. Đgl khu căn hộ DL khi có từ 10 căn hộ DL trở lên
 	**- Nhà nghỉ du lịch** 
 		Nhà nghỉ DL tourist guest house là CSLT có trang thiết bị, tiện nghi cần thiết pvu khách DL như KS nhưng ko đạt tiêu chuẩn xếp hạng KS
-		Nhà ở có phòng cho khách thuê là nơi sinh sống của người sở hữu nhà hoặc SD hợp pháp trong tgian cho thuê lưu trú, có trang thiết bị, tiện nghi cho khách DL thuê lưu trú, có thể có dvu # theo khả năng đáp ứng của chủ nhà
 	**- Homestay**
-	- Các loại khác
-		Làng nghề du lịch - đơn vị hành chính - điểm đến - khai thác kinh doanh (souvenir + nhu cầu phát sinh)
-			vd local guide,  ,homestay
-
+		Nhà ở có phòng cho khách thuê là nơi sinh sống của người sở hữu nhà hoặc SD hợp pháp trong tgian cho thuê lưu trú, có trang thiết bị, tiện nghi cho khách DL thuê lưu trú, có thể có dvu # theo khả năng đáp ứng của chủ nhà
 **CLO 2.1** 
 **Phân tích tình hình thực tế phân hạng khách sạn ở Việt Nam trong giai đoạn hiện nay; Nhận biết các loại hình cơ sở lưu trú ngoài khách sạn trong lĩnh**
 *** 
