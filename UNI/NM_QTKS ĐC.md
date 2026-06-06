@@ -509,20 +509,23 @@ Nghiên cứu xu hướng mới - *nguồn: bài báo trên các tạp chí uy t
 ***
 
 ## **2.3. Đầu tư xây dựng và phát triển khách sạn**
+
 ***Là hoạt động sử dụng các nguồn lực (tài chính, lao động, tài nguyên DL, tài sản vật chất trong hiện tại để tiến hành h.động KD các dvu lưu trú, ăn uống, dvu bổ sung, nhằm thu về lợi nhuận và đảm bảo sự phát triển bền vững lâu dài.***
-- **Các hình thức đầu tư khách sạn**
-- **Quy trình đầu tư xây dựng khách sạn mới**
-- **Hoạt động phát triển khách sạn**
-- **Bảo trì và nâng cấp khách sạn**
-### 4. Đầu tư xây dựng và phát triển KS
-??? Tại sao bgom phát triển 
-Yêu cầu dung lượng vốn lớn/ cố định 1 nơi - phát triển bền vững vì dựa vào yếu tố liên quan
+**Đặc điểm:**
+● Dung lượng vốn đầu tư lớn ngay từ đầu
+● Thời hạn đầu tư và khai thác kéo dài
+● Lợi ích nằm ở: lợi ích tài chính (kte- lợi nhuận), xã hội (chỉ tiêu kt-xh), môi trường (chỉ tiêu bảo vệ môi trg)
+
 ### 4.1 Các phương thức đầu tư 
 1. Sửa chữa nâng cấp hiện đại hóa
 2. Mua lại KS có sẵn
 3. Thuê KS
 4. Xây mới
 
+- **Các hình thức đầu tư khách sạn**
+- **Quy trình đầu tư xây dựng khách sạn mới**
+- **Hoạt động phát triển khách sạn**
+- **Bảo trì và nâng cấp khách sạn**
 ## **3.1. Các phương thức đầu tư khách sạn**
 
 - **Ưu điểm và nhược điểm của từng phương thức**
