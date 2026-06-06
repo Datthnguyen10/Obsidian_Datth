@@ -410,7 +410,7 @@ Luật DL - >10 + dvu cần thiết *
 - **Khai thác và sử dụng hiệu quả tài sản khách sạn**
 - **Quản lý và bảo dưỡng cơ sở vật chất kỹ thuật**
 2.2.3 GTR
-### 3.4. Xếp hạng khách sạn (tiêu chuẩn phân hạng VN)
+### 3.4. Xếp hạng khách sạn 
 Xếp hạng KS:
 	Mục đích:
 	● Dùng làm cơ sở để xây dựng các tiêu chuẩn định mức (thiết kế KS, trang thiết bị, tiện nghi, nhân
