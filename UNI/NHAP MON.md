@@ -224,7 +224,7 @@ Yêu cầu dung lượng vốn lớn/ cố định 1 nơi - phát triển bền 
 3. Thuê KS
 4. Xây mới
 
-quản rtij dự án gtr 
+quản trị dự án gtr 
 Lý thuyết (gtr)
 Gđ 1 giai đoạn hình thành 
 	báo cáo dự án đầu tư kinh tế kỹ thuật
