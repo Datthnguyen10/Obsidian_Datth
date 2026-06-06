@@ -460,9 +460,7 @@ Xếp hạng KS:
 > 		 Bộ Xây dựng chủ trì, phối hợp với cơ quan quản lý nhà nước về du lịch ở Trung ương và các cơ quan liên quan quy định cụ thể khoảng cách này.
 > 		 
 > 		 Cơ sở lưu trú có cơ sở vật chất, trang thiết bị đạt tiêu chuẩn theo quy định.
-
-	● Cơ sở vật chất kĩ thuật trong KD KS có gtri của 1 đơn vị sử dụng cao (mức đầu tư bình quân cho
-	1 buồng lưu trú)
+	● Cơ sở vật chất kĩ thuật trong KD KS có gtri của 1 đơn vị sử dụng cao (mức đầu tư bình quân cho 1 buồng lưu trú)
 	Do: sản phẩm dvu trong KD có tính cao cấp+ đặc điểm nhu cầu mang tính tổng hợp của khách DL.
 	● Chất lượng của cơ sở vật chất kĩ thuật trong KDKS quyết định chất lượng của dvu lưu trú
 
