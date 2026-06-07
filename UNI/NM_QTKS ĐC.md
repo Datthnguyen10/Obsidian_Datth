@@ -576,9 +576,48 @@ Nghiên cứu xu hướng mới - *nguồn: bài báo trên các tạp chí uy t
 - **Đánh giá khả năng sinh lời**
 - **Đánh giá tính khả thi của dự án khách sạn**
 
+**Câu 2 (3 điểm):** Anh/Chị hãy trình bày rõ quy trình và các yêu cầu đối với giai đoạn phân tích tính khả thi về thị trường của một dự án đầu tư xây dựng và phát triển khách sạn mới?
+Ý tưởng → Tiền → Pháp lý → Xây dựng → Khai trương → Bảo dưỡng
 
-
-
+1, Khẳng định các
+quan điểm, ý tưởng
+của chủ đầu tư (phân
+tích tính khả thi của
+thị trường)
+- Thu thập & chọn lọc infor: về thị trường mục tiêu + thu thập về cung
+trước, về KS đối thủ trong tương lai (từ đó suy ra lượng cầu ra sao) + về tất cả
+các KS tại điểm đến, cùng hạng sao
+- Phân tích, chứng minh infor: lập bảng (có các thông tin cơ bản, đoạn
+thị trường mục tiêu, mức giá, quy mô, hình thức sở hữu quản lí, công suất sử
+dụng buồng TB)
+- Khẳng định ý tưởng: vị trí KS + Quy mô (số phòng, sức chứa) + Các ý
+tưởng khác (thứ hạng, tên, hình thức sở hữu, giá TB, dvu bổ sung, mức chất
+lượng dvu) + Các yếu tố kte, môi trường, xã hội.
+2, Đánh giá tính khả thi
+về tài chính của dự án
+- Dự báo tổng chi phí: chi phí đầu tư xây dựng (tư vấn, xây dựng, lắp đặt,
+amenities, đưa KS vào h.động), chi phí KD (sau khai trương)
+- Dự báo tổng doanh thu: 3 công thức
+- Dự báo thời hạn thu hồi vốn: T =
+𝑇ổ𝑛𝑔 𝑣ố𝑛 đầ𝑢 𝑡ư
+𝐿ợ𝑖 𝑛ℎ𝑢ậ𝑛 𝑣à 𝑘ℎá𝑢 ℎ𝑎𝑜 𝑏ì𝑛ℎ 𝑞𝑢â𝑛
+- Giá trị hiện tại ròng: NPV=tổng số chi ban đầu+ tổng trị giá thu nhập tại k
+3, Đàm phán & cam kết Đàm phán về đất đai, môi trg, thiết kế xây dựng…
+4, Xét duyệt thiết kế,
+tiến hành thi công,
+chuẩn bị đưa KS vào
+h.động
+Các yêu cầu về thiết kế: độc đáo, hòa nhập cảnh quan…
+Công tác chuẩn bị kịp thời
+5, Khai trương, đưa KS
+vào h.động
+Sự chuẩn bị phải đúng thời hạn
+Quy trình phục vụ trơn tru, trôi chảy
+6, Bảo dưỡng KS Là hoạt động can thiệp mang tính kỹ thuật nhằm duy trì hiệu quả hoạt động
+Phụ thuộc vào nhiều yếu tố: cách tổ chức, chuyên môn công nhân, khả năng
+tài chính, quy mô KS, thiết kế ban đầu, đk tự nhiên môi trường.
+Các loại hình bảo dưỡng: theo mức độ (bảo dưỡng, sửa chữa, thay mới, nâng
+cấp), theo thời gian (đột xuất, định kỳ)
 
 
 
