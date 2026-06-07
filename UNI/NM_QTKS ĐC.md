@@ -63,8 +63,7 @@
 		-Quy luật tự nhiên: (khí hậu)=> có thể dẫn đến thất nghiệp chu kỳ=> cần phải kết hợp nhiều
 		loại hình cơ sở lưu trú DL, thu hút các đoạn thị trường phù hợp, thực hiện các hoạt động làm
 		giảm tác động của tính thời vụ
-		-Quy luật kt-xh: (nhân lực, vốn đầu tư, cơ sở vật chất, quản lí) hiện tượng thất nghiệp hàng
-		loạt theo chu kỳ => tác động xấu đến đs kt-xh
+		-Quy luật kt-xh: (nhân lực, vốn đầu tư, cơ sở vật chất, quản lí) hiện tượng thất nghiệp hàng loạt theo chu kỳ => tác động xấu đến đs kt-xh
 		-Quy luật tâm lý:
 ### **Kinh doanh lưu trú, ăn uống và dịch vụ bổ sung**
 Kinh doanh lưu trú là hoạt động KD của các cơ sở lưu trú trong việc cung cấp các dvu lưu trú, ăn uống và các dvu bổ sung nhằm thỏa mãn nhu cầu lưu lại tạm thời của khách DL tại 1 tỉnh, 1 vùng, 1 quốc gia.
