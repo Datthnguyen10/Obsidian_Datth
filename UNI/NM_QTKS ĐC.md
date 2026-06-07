@@ -397,8 +397,8 @@ Khái niệm
 	**- Đòi hỏi tính đồng bộ cao trong thiết kế, bố trí, lắp đặt và khai thác sử dụng**
 	+ đảm bảo tính hòa quyện và phù hợp vs môi trg, cảnh quan thiên nhiên.
 	+ có thiết kế phù hợp với với thể loại tài nguyên, thể loại DL ở khu vực đó.
-	+có vị trí, thiết kế hợp pháp, phù hợp vs quy hoạch
-	+Quy mô k vượt quá sức chứa của điểm đến
+		+có vị trí, thiết kế hợp pháp, phù hợp vs quy hoạch
+		+Quy mô k vượt quá sức chứa của điểm đến
 	+Các khu vực phải có tính gắn kết về chức năng hoạt động, tạo đk hỗ trợ lẫn nhau trong tổ chức
 	thực hiện nhiệm vụ. Trang thiết bị đáp ứng về cả số lượng và chất lượng; đi lại của khách và
 	nhân viên tách biệt.
