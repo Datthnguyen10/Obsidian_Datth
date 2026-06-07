@@ -410,6 +410,9 @@ Khái niệm
 
 2. ***Khách sạn:***
 ***Là cơ sở lưu trú du lịch, có quy mô từ 10 buồng ngủ trở lên, kinh doanh dịch vụ cho thuê buồng ngủ đảm bảo về chất lượng cơ sở vật chất, trang thiết bị và dvu cần thiết để phục vụ khách lưu trú, sử dụng dvu. Chất lượng và sự đa dạng của các loại hình dvu đc cung cấp tùy thuộc vào thứ hạng của KS.***
+	Tiện nghi và thuận tiện 
+	slg dịch vụ phong phú - chất lượng dvu cao
+	quy mô thứ hạng - đáp ứng nhiều đoạn thi trường
 
 *Khái niệm điều kiện
 Bỉ - 10 15 buồng ngủ + vs
