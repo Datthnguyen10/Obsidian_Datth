@@ -309,8 +309,8 @@ Tác động của ngành du lịch
 **III. Phân loại** 
 5 tiêu chí 
 1. Vị trí địa lý 
-   *(4 loại theo tiêu chuẩn VN - 4 loại: (1) Khách sạn thành phố; (2) Khách sạn nghỉ dưỡng; (3) Khách sạn nổi; (4) Khách sạn bên đường)*
-	5 loại theo TC mỹ
+   *(4 loại theo tiêu chuẩn VN - 4 loại: (1) Khách sạn thành phố; (2) Khách sạn nghỉ dưỡng; (3) Khách sạn nổi; (4) Khách sạn bên đường hw)* ***city rs hw nổi***
+	5 loại theo TC mỹ ***city rs hw ap sbb***
 	- KS thành phố (city)/ KS công vụ(bussiness)
 	- resort - nghỉ dưỡng 
 	- ven đô (surburban)
