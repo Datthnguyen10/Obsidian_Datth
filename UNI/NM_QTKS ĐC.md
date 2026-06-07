@@ -399,9 +399,7 @@ Khái niệm
 	+ có thiết kế phù hợp với với thể loại tài nguyên, thể loại DL ở khu vực đó.
 		+có vị trí, thiết kế hợp pháp, phù hợp vs quy hoạch
 		+Quy mô k vượt quá sức chứa của điểm đến
-	+Các khu vực phải có tính gắn kết về chức năng hoạt động, tạo đk hỗ trợ lẫn nhau trong tổ chức
-	thực hiện nhiệm vụ. Trang thiết bị đáp ứng về cả số lượng và chất lượng; đi lại của khách và
-	nhân viên tách biệt.
+		+Các khu vực phải có tính gắn kết về chức năng hoạt động, tạo đk hỗ trợ lẫn nhau trong tổ chức 	thực hiện nhiệm vụ. Trang thiết bị đáp ứng về cả số lượng và chất lượng; đi lại của khách và nhân viên tách biệt.
 	+Phải hài hòa, cân đối, phù hợp vs yêu cầu sử dụng của khách, tối đa hóa mục tiêu kinh doanh
 	(tăng năng suất lao động, tốc độ phục vụ, giảm thiểu hao phí lao động k cần thiết..)
 	**Cơ sở vật chất kĩ thuật trong KD KS có gtri của 1 đơn vị sử dụng cao (mức đầu tư bình quân cho**
