@@ -593,6 +593,8 @@ dụng buồng TB)
 - Khẳng định ý tưởng: vị trí KS + Quy mô (số phòng, sức chứa) + Các ý
 tưởng khác (thứ hạng, tên, hình thức sở hữu, giá TB, dvu bổ sung, mức chất
 lượng dvu) + Các yếu tố kte, môi trường, xã hội.
+
+
 2, Đánh giá tính khả thi
 về tài chính của dự án
 - Dự báo tổng chi phí: chi phí đầu tư xây dựng (tư vấn, xây dựng, lắp đặt,
