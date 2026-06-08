@@ -623,10 +623,25 @@ cấp), theo thời gian (đột xuất, định kỳ)
 
 
 
+**Câu hỏi CH3
 
-
-
-
+1. Hãy trình bày nhận thức của anh (chị) về khái niệm đầu tư trong kinh doanh khách sạn?
+    
+2. Anh (chị) hiểu thế nào về các phương thức đầu tư trong kinh doanh khách sạn?
+    
+3. Hãy phân tích ưu, nhược điểm của từng phương thức đầu tư trong kinh doanh khách sạn? Vận dụng để đánh giá sự lựa chọn đầu tư của một dự án đầu tư trong kinh doanh khách sạn ở địa phương của anh (chị)?
+    
+4. Trình bày khái niệm dự án đầu tư xây dựng khách sạn?
+    
+5. Phân tích sự cần thiết của công tác quản lý dự án đầu tư xây dựng khách sạn?
+    
+6. Trình bày sự hiểu biết của anh (chị) về vòng đời của dự án đầu tư xây dựng khách sạn?
+    
+7. Trình bày các giai đoạn của hoạt động quản lý dự án đầu tư xây dựng khách sạn?
+    
+8. Trình bày nội dung của nghiên cứu khả thi dự án đầu tư xây dựng khách sạn?
+    
+9. Anh (chị) hãy tìm hiểu một dự án xây dựng khách sạn đã thực hiện, đối chiếu so với cơ sở lý luận? Hãy nhận xét dự án xây dựng khách sạn đó?**
 
 
 
