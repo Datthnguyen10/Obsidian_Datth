@@ -339,7 +339,7 @@ Tác động của ngành du lịch
 		Chuỗi hợp đồng quản lý**
 		
 **MỘT SỐ LOẠI HÌNH CSLT DL khác ngoài KS**
-**6 loại** + 1
+**6 loại** + 2
 	**Motel** 
 		KS bên đường motel là KS được xây dựng gần đường giao thông, gắn với việc cung cấp nhiên liệu, bảo dưỡng, sửa chữa phương tiện vận chuyển và cung cấp các dvu cần thiết pvu khách DL
 		- Sản phẩm chủ yếu: dvu buồng ngủ (tự phục vụ), dvu bổ sung (xăng, xe)
