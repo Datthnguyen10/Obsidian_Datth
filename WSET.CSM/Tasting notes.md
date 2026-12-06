@@ -106,3 +106,55 @@ Buổi học chia 7 dòng vang thành 4 lượt nếm (Flights) theo nguyên t�
 5. **Mẹo đọc nhãn & Mua rượu ngon giá hời [[23:23](https://www.youtube.com/watch?v=mzHLbZeAIp8&t=1403)]:**
 * **Mỹ vs. Châu Âu:** Nhãn vang Mỹ ghi tên **giống nho**; nhãn vang Châu Âu ghi **tên vùng địa lý** (hãy tìm ký hiệu *DOC/DOCG* ở Ý hoặc *AOC/AOP* ở Pháp thay vì chỉ nhìn hình vẽ trang trí) [[23:23](https://www.youtube.com/watch?v=mzHLbZeAIp8&t=1403)].
 * **Công thức mua rượu "Ngôi sao vàng" [[50:08](https://www.youtube.com/watch?v=mzHLbZeAIp8&t=3008)]:** Tìm chai trong tầm giá **$15 – $25** [[50:15](https://www.youtube.com/watch?v=mzHLbZeAIp8&t=3015)]; tránh các vùng quá nổi tiếng đắt đỏ (Napa, Bordeaux) để chọn vùng lân cận (Paso Robles, Santa Ynez, Washington, Tây Ban Nha, Chile, Nam Phi) [[50:30](https://www.youtube.com/watch?v=mzHLbZeAIp8&t=3030)]; và chọn điểm đánh giá từ **87–89 điểm trở lên** từ các tổ chức uy tín (*Wine Advocate, Wine Spectator, Wine Enthusiast*) [[51:25](https://www.youtube.com/watch?v=mzHLbZeAIp8&t=3085)].
+  
+  Here is a concise **4-Step Wine Tasting Cheat Sheet** based on the [Wine Folly](http://www.youtube.com/watch?v=qMN9k6zO7dw) method:
+
+---
+
+### 1. Look (Visual Clues)
+
+* **Setup:** Neutral space (no perfumes/candles), hold by the stem, tilt over a white background.
+* **Color & Meniscus (Edge):**
+* *Hue:* Deep purple (young Syrah/Malbec), brick red (Sangiovese), garnet/brown edges (aged wine); straw yellow to gold (whites).
+* *Opacity:* Translucent (Pinot Noir) vs. opaque (Cabernet Sauvignon).
+
+
+* **Tears / Wine Legs (Swirl):** Thicker, slower-moving tears indicate **higher alcohol** and a **warmer/sunnier climate**.
+
+---
+
+### 2. Smell (Aromatics)
+
+* **Technique:** Swirl to aerate; hover nose over the glass. Lower in the glass reveals heavier fruit/meaty notes; higher reveals floral/herbal notes. Aim to identify **5 distinct aromas**.
+* **Fruit Profile (Climate/Vintage Clue):**
+* *Color:* Red fruits (raspberry, cranberry $\rightarrow$ Pinot Noir, Garnacha) vs. black/blue fruits (blackberry, blueberry $\rightarrow$ Syrah, Pinotage).
+* *Ripeness:* Under-ripe (cool climate) vs. ripe vs. baked/jammy (warm climate).
+
+
+* **Non-Fruit Aromas (Origin & Winemaking Clues):**
+* *Floral/Herbal:* Violet, rose, oregano, mint.
+* *Spice/Oak:* Vanilla and baking spices (cinnamon, clove) point to **new oak barrel aging**; black pepper points to specific varieties like Syrah.
+* *Earth:* Crushed gravel, forest floor, mushroom.
+
+
+
+---
+
+### 3. Taste (Structure & Texture)
+
+* **Technique:** Take a teaspoon-sized sip, swish across your palate, spit/swallow, then breathe in slowly through your mouth and out through your nose (**retronasal olfaction**).
+* **The 4 Structural Traits:**
+1. **Sweetness:** Dry, off-dry, or sweet (distinguish true residual sugar from sweet-smelling fruitiness).
+2. **Acidity:** Measured by how quickly and intensely your mouth waters (ranges from Greek yogurt to lemonade).
+3. **Tannin (Red Wines):** Press tongue to the roof of your mouth—feels like fine-grit sandpaper (medium) vs. intense grip that sticks lips to teeth (high).
+4. **Alcohol:** Felt as a warming/burning sensation in the back of the throat; pairs with wine legs to gauge ABV.
+
+
+
+---
+
+### 4. Think (Quality Assessment)
+
+* **Balance:** Do acidity, tannin, and alcohol harmonize from start to finish without one overpowering the others?
+* **Taste Profile:** Observe how the flavor evolves on the palate (e.g., Nebbiolo builds gradually; Syrah bursts upfront and softens quickly).
+* **Finish:** How long do pleasant flavors linger? (Herbal/bitter notes are normal; wet hay, gerbil cage, or harsh sourness signal flaws).
