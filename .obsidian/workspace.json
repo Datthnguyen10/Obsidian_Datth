@@ -4,51 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "b13ee1204f6edd11",
+        "id": "256607f1754e435b",
         "type": "tabs",
         "children": [
           {
-            "id": "27cfcab3a6a7526b",
+            "id": "1febb7f67f906523",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "UNI/NHAP MON.md",
+                "file": "WSET.CSM/Tasting notes.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "NHAP MON"
-            }
-          },
-          {
-            "id": "6a320f2974046375",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "UNI/NM_QTKS ĐC.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "NM_QTKS ĐC"
-            }
-          },
-          {
-            "id": "c24315b8c70901c0",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.13.7"
-              },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.13.7"
+              "title": "Tasting notes"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -68,7 +41,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -115,8 +90,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "eadebd7c45978599",
@@ -218,8 +192,9 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "c24315b8c70901c0",
+  "active": "1febb7f67f906523",
   "lastOpenFiles": [
+    "Untitled.base",
     "UNI/NHAP MON.md",
     "UNI/NM_QTKS ĐC.md",
     "Untitled.md",
@@ -264,7 +239,6 @@
     "Untitled 1",
     "Sturdi",
     "Weekly Review/May_WEEK3.md",
-    "Weekly Review/Note - Braindump.md",
     "Untitled 1/ẢNH",
     "Untitled.canvas",
     "Untitled 1.canvas"

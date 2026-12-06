@@ -4,3 +4,7 @@ Mineralty - High Acidity
 Terrior 
 - Cool 
 - High altitude/ near coast 
+
+
+DRAFT 
+
