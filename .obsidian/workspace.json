@@ -34,9 +34,21 @@
               "icon": "lucide-file",
               "title": "NM_QTKS ĐC"
             }
+          },
+          {
+            "id": "c24315b8c70901c0",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.13.7"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.13.7"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -206,7 +218,7 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "6a320f2974046375",
+  "active": "c24315b8c70901c0",
   "lastOpenFiles": [
     "UNI/NHAP MON.md",
     "UNI/NM_QTKS ĐC.md",
