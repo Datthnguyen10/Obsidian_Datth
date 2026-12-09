@@ -6,12 +6,7 @@ Terrior
 - High altitude/ near coast 
 
 
-DRAFT 
-
-Dưới đây là bản **Cheat Sheet** tổng hợp toàn bộ các giống nho được nếm thử và đề cập trong video **[Free Wine 101 Online Class at the Wine School of Philadelphia](http://www.youtube.com/watch?v=mzHLbZeAIp8)** do giảng viên Alana Zerbe hướng dẫn, kèm theo các chủ đề và kiến thức cốt lõi của buổi học.
-
-
-Buổi học chia 7 dòng vang thành 4 lượt nếm (Flights) theo nguyên tắc **Progressive Tasting** (từ trắng sang đỏ, từ nhẹ đến đậm) 
+Nguyên tắc **Progressive Tasting** (từ trắng sang đỏ, từ nhẹ đến đậm) 
 
 ### 1. Sauvignon Blanc (Vang trắng - Flight 1) [[05:28](https://www.youtube.com/watch?v=mzHLbZeAIp8&t=328)]
 
