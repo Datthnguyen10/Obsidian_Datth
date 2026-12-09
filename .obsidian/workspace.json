@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "WSET.CSM/Tasting notes.md",
+                "file": "WSET.CSM/JAPAN.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Tasting notes"
+              "title": "JAPAN"
             }
           }
         ],
@@ -209,10 +209,11 @@
   },
   "active": "c9f9ae95f82e30e5",
   "lastOpenFiles": [
-    "WSET.CSM/SERVICES.md",
     "WSET.CSM/TABLE MANNERS.md",
-    "Untitled.base",
+    "WSET.CSM/JAPAN.md",
+    "WSET.CSM/SERVICES.md",
     "WSET.CSM/Tasting notes.md",
+    "Untitled.base",
     "Untitled.md",
     "Pasted image 20260428091253.png",
     "Pasted image 20260428072109.png",
@@ -252,7 +253,6 @@
     "Sturdi/MICE.md",
     "Sturdi/Du lịch có trách nhiệm.md",
     "Untitled 1/ẢNH/Pasted image 20250828091656.png",
-    "AI Research.md",
     "Untitled 1",
     "Sturdi",
     "Untitled.canvas",
