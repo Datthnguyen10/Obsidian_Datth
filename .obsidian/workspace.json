@@ -25,12 +25,14 @@
             "id": "c9f9ae95f82e30e5",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
+              "type": "markdown",
               "state": {
-                "currentVersion": "1.15.1"
+                "file": "WSET.CSM/TABLE MANNERS.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.15.1"
+              "icon": "lucide-file",
+              "title": "TABLE MANNERS"
             }
           }
         ],
