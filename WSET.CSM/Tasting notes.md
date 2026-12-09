@@ -5,7 +5,7 @@ Terrior
 - Cool 
 - High altitude/ near coast 
 
-
+![[Pasted image 20261209233410.png|0]]![[Pasted image 20261209233443.png|0]]
 Nguyên tắc **Progressive Tasting** (từ trắng sang đỏ, từ nhẹ đến đậm) 
 
 ### 1. Sauvignon Blanc (Vang trắng - Flight 1) [[05:28](https://www.youtube.com/watch?v=mzHLbZeAIp8&t=328)]
